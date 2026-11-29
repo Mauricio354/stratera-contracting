@@ -26161,6 +26161,191 @@ SStatera ContractingTalk Through Your Cabinet ChoicesContact Statera Contracting
       },
     ],
   },
+  {
+    slug: "exterior-entry-lighting",
+    title: "Exterior Entry Lighting: How to Plan a Front Door That Works After Dark",
+    excerpt: "Good exterior entry lighting does three jobs at once: it lets you find the lock, it lets you see who is at the door, and it makes the house look finished.",
+    date: "2026-11-29",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1795485873238_Calgary-front-entry-lit-by-paired-wall-fixtures.jpeg",
+    coverAlt: "Exterior Entry Lighting: How to Plan a Front Door That Works After Dark",
+    category: "Industry News",
+    readingTime: "13 min read",
+    metaTitle: "Exterior Entry Lighting: How to Plan a Front Door That Works After Dark",
+    metaDescription: "Plan exterior entry lighting for a Calgary home: fixture placement, sizing, brightness, warm colour temperature, weather ratings and when a permit applies.",
+    content: [
+      {
+        type: "html",
+        html: `<p>Good exterior entry lighting does three jobs at once: it lets you find the lock, it lets you see who is at the door, and it makes the house look finished. The way to get there is to plan the entry as a whole, with a matched pair of fixtures at the door, light overhead on a covered porch, and low light on the steps and path, rather than hanging one bright fixture and hoping. In Calgary, where winter evenings are long, that plan matters more than the fixture’s style. If the lighting is part of a bigger project, such as a new porch, a home addition or an exterior renovation, it is cheapest and cleanest to decide it before the walls are finished. That is how we plan it at Statera Contracting.</p>
+Statera ContractingPlan Entry Lighting Into Your RenovationStatera Contracting handles exterior work, home additions and renovations in Calgary and surrounding areas, where lighting plans can be part of the project.<a href="https://stateracontracting.com/">Visit</a>
+<h2>TL;DR</h2>
+<ul>
+<li>Layer the light: fixtures beside the door for faces and the lock, overhead light on a covered porch, and low light for steps and the path.</li>
+<li>Mount a matched pair of wall fixtures about 65 to 70 inches above the ground, and choose warm 2700K to 3000K bulbs.</li>
+<li>Size lanterns to the door, aim for roughly 600 to 1,600 lumens in total, and pick a damp- or wet-rated fixture to match how exposed the entry is.</li>
+<li>In Calgary, swapping a fixture does not need an electrical permit, but new or extended wiring does.</li>
+<li>Decide the wiring and fixture locations before siding, stucco or porch work closes the walls.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#what-the-light-at-your-front-door-needs-to-do">What the light at your front door needs to do</a></li>
+<li><a href="#where-to-put-the-fixtures">Where to put the fixtures</a></li>
+<li><a href="#choosing-the-fixture">Choosing the fixture</a></li>
+<li><a href="#calgary-rules-to-check-first">Calgary rules to check first</a></li>
+<li><a href="#a-worked-example-a-typical-calgary-front-entry">A worked example: a typical Calgary front entry</a></li>
+<li><a href="#front-porch-lighting-ideas-that-look-good-and-work">Front porch lighting ideas that look good and work</a></li>
+<li><a href="#when-lighting-belongs-inside-a-bigger-project">When lighting belongs inside a bigger project</a></li>
+<li><a href="#our-perspective">Our perspective</a></li>
+<li><a href="#planning-a-renovation-that-includes-your-entry">Planning a renovation that includes your entry?</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>What the light at your front door needs to do</h2>
+<p>Before choosing a style, it helps to list the jobs. <a href="https://www.thisoldhouse.com/lighting/exterior-lighting-right-where-you-need-it" rel="nofollow noopener noreferrer" target="_blank">This Old House</a> says front-door lighting should help visitors find the entry, steps, doorbell and keyhole, and should let you see who is standing there. That is a practical brief, and it rules out a few common mistakes:</p>
+<ul>
+<li><strong>A single bright bulb above the door.</strong> It throws harsh light and heavy shadows on faces, and it glares into the eyes of anyone approaching.</li>
+<li><strong>Decorative fixtures that give off almost no light.</strong> They look fine in the showroom but leave the keyhole in the dark.</li>
+<li><strong>Fixtures that only light the door.</strong> The step edge and the walkway are where people trip.</li>
+</ul>
+<p>A layered plan fixes all three. A <a href="https://www.lamps.com/pages/buying-guide/porch-lighting-guide" rel="nofollow noopener noreferrer" target="_blank">porch lighting guide from lamps.com</a> describes it as light at the door for faces and the lock, overhead light for the covered-porch ambience, and ground-level light for steps and the approach. True Shine Lighting makes the same point in an October 2026 article: combine door sconces or a pendant with path lights, step lights and selective accents rather than relying on one fixture.</p>
+<h2>Where to put the fixtures</h2>
+<p>Placement is where most entries go wrong, so it deserves the most attention.</p>
+<h3>Beside the door</h3>
+<p>A matched pair of wall fixtures, one on each side of the door, gives even light on faces and the lock. A <a href="https://artika.ca/blogs/inspiration/outdoor-wall-lighting-ideas" rel="nofollow noopener noreferrer" target="_blank">Canadian outdoor-lighting guide from Artika</a> recommends mounting the pair 65 to 70 inches above the ground. <a href="https://www.thisoldhouse.com/lighting/exterior-lighting-right-where-you-need-it" rel="nofollow noopener noreferrer" target="_blank">This Old House</a> suggests mounting lanterns along the upper third of the door, which lands in a similar range for a standard door.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1795485904471_Paired-and-single-front-door-fixture-placement.jpeg" alt="Paired and single front door fixture placement" /></p>
+<p>If the wall space is tight or the door sits off to one side, a single fixture on the doorknob side works. The point is that the light falls on the person and the lock, not on the top of the frame.</p>
+<h3>Over a covered porch</h3>
+<p>A covered porch needs some ambient light overhead. <a href="https://www.riverbendhome.com/blogs/advice-ideas/door-entrance-lighting-ideas-tips" rel="nofollow noopener noreferrer" target="_blank">Riverbend Home’s door-lighting guide</a> says pendants, chandeliers and flush mounts can all light a covered porch, while wall sconces handle the faces and the knob. For larger porches, Artika suggests adding fixtures on walls or columns about 8 to 10 feet apart.</p>
+<p>A small or low entry usually suits a flush or semi-flush ceiling fixture. Pendants suit taller porches, but lamps.com notes they can sway in wind on an exposed porch. Alberta wind is not a minor detail, and Riverbend also recommends flush mounts over hanging lights where the entry is small or exposed to strong wind. If your porch faces the prevailing wind, choose the fixed fixture.</p>
+<h3>On the steps and path</h3>
+<p>Low light is what keeps a winter visit safe. Steps and landings can ice over, and the edge of a step is hard to read in flat light. True Shine recommends spacing path lights about 6 to 10 feet apart, and keeping the colour consistent with the entry light. Lighting built into the step risers or the side wall of the stairs puts the light where the foot lands and keeps it out of the eyes.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1795485859061_Low-lights-mark-snowy-Calgary-entry-steps.jpeg" alt="Low lights mark snowy Calgary entry steps" /></p>
+<p>For low-voltage lights along steps and decks, a <a href="https://deckkingdom.co.uk/deck-lighting-ideas" target="_blank" rel="nofollow noopener noreferrer">12V deck lighting guide</a> shows how small fixtures can be laid out so the whole run reads as one even line.</p>
+<h2>Choosing the fixture</h2>
+<h3>Style that fits the house</h3>
+<p>The lamps.com guide pairs fixture styles with house styles:</p>
+<table>
+<thead>
+<tr>
+<th>House style</th>
+<th>Fixture that suits it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Traditional or Colonial</td>
+<td>Wall lanterns</td>
+</tr>
+<tr>
+<td>Farmhouse</td>
+<td>Gooseneck or cage lights</td>
+</tr>
+<tr>
+<td>Modern</td>
+<td>Geometric fixtures</td>
+</tr>
+<tr>
+<td>Craftsman</td>
+<td>Mission-style lanterns</td>
+</tr>
+</tbody>
+</table>
+<p>Most Calgary homes are some mix of these, so the safer rule is to repeat one finish and one shape across every exterior fixture: door pair, garage lights and porch light. Matching finishes also tie the lighting to the door hardware and house numbers.</p>
+<h3>Scale</h3>
+<p>A fixture that is too small looks lost on the wall. <a href="https://www.thisoldhouse.com/lighting/all-about-front-entry-lighting" rel="nofollow noopener noreferrer" target="_blank">This Old House</a> gives a simple rule for a double door arrangement: each double sconce should be about one-quarter of the door height plus the casing. For a single standard door, hold the fixture against the wall before you buy and judge it from the street.</p>
+<h3>Brightness</h3>
+<p>Brightness is measured in lumens, which is the amount of light a bulb produces (watts only tell you how much power it uses). The published guidance varies a little, which tells you there is a range rather than one right number:</p>
+<ul>
+<li>This Old House suggests 600 to 1,600 total lumens for a typical entry.</li>
+<li>Artika recommends 700 to 1,000 lumens per fixture for a front-door pair.</li>
+<li>Riverbend suggests 200 to 500 lumens for a single doorway fixture, or about 200 from each when you use several.</li>
+</ul>
+<p>A practical reading: a pair of fixtures at 700 to 800 lumens each gives a bright, even door. Choose a dimmable or smart control so you can lower the level late at night, when light is more likely to bother neighbours.</p>
+<h3>Colour temperature</h3>
+<p>Colour temperature, measured in kelvins (K), describes whether light looks warm or cold. Both lamps.com and True Shine point to 2700K to 3000K at the entry. That is the warm white range, and it is kind to skin tones and brick, wood and stone. Cooler bulbs read as clinical against most Calgary exteriors. Buy every bulb at the entry in the same temperature, because mismatched bulbs are very noticeable side by side.</p>
+<h3>Glare</h3>
+<p>Shielded lenses and frosted or coloured glass reduce glare, as This Old House notes. Glare matters twice: it makes the entry harder to see, and it can shine into a neighbour’s windows.</p>
+<h3>Weather rating</h3>
+<p>Calgary fixtures face freeze-thaw cycles, driven snow and chinook swings. Choose by exposure:</p>
+<ul>
+<li><strong>Damp-rated</strong> is for fixtures under a covered porch, protected from direct rain and snow.</li>
+<li><strong>Wet-rated</strong> is for fixtures on an open wall or anywhere that precipitation reaches them directly.</li>
+</ul>
+<p>The <a href="https://artika.ca/blogs/inspiration/outdoor-wall-lighting-ideas" rel="nofollow noopener noreferrer" target="_blank">Artika guide</a> uses ingress protection (IP) ratings, recommending IP44 for splash-resistant covered-porch spots and IP67 or higher for ground-level areas that may be temporarily submerged, such as low step lights where melting snow pools. When in doubt, go up one level of protection.</p>
+<h2>Calgary rules to check first</h2>
+<p>This is the part that surprises homeowners, and the answer is better than many expect.</p>
+<p>According to the City of Calgary’s <a href="https://www.calgary.ca/development/home-building/trades-permits.html" rel="nofollow noopener noreferrer" target="_blank">homeowner electrical permit page</a>, an electrical permit is required for new wiring and for extending or altering an existing branch circuit, but not when you are only replacing fixtures. So swapping an old porch light for a new lantern on the existing wiring is not a permit job. Adding a new light where there was no wiring, moving a switch or running a new cable to a post is.</p>
+<p>A few other points from the City’s <a href="https://www.calgary.ca/content/dam/www/pda/pd/documents/brochures/homeowner-electrical-wiring-guide.pdf" rel="nofollow noopener noreferrer" target="_blank">homeowner electrical wiring guide</a> (September 2026):</p>
+<ul>
+<li>Use equipment approved by a certification body recognized by the Standards Council of Canada, so look for the certification mark on the fixture and its box.</li>
+<li>Contractors must obtain their own permits, and homeowners cannot obtain permits for concealed wiring.</li>
+<li>Homeowner electrical permits require rough and final inspections.</li>
+<li>Exterior outlets within 2.5 metres of finished grade need GFCI protection (a device that cuts power quickly if current leaks), with stated exceptions for automotive-heater and charging outlets. If your plan includes a receptacle for holiday lights, that applies.</li>
+</ul>
+<p>The guide is not an official interpretation of the code, so confirm your specific job with the City or a licensed electrician before work starts. If you want a plain explanation of who applies for what, our article on <a href="https://stateracontracting.com/blog/who-pulls-permits-calgary" target="_blank" rel="noopener">who pulls permits in Calgary</a> walks through it, and the one on <a href="https://stateracontracting.com/blog/renovation-permits-calgary" target="_blank" rel="noopener">checking renovation permits before demolition</a> covers the wider picture.</p>
+<h2>A worked example: a typical Calgary front entry</h2>
+<p>Take a bungalow with a covered 6-foot-wide porch, a standard door and three concrete steps.</p>
+<ol>
+<li><strong>Door:</strong> a matched pair of lanterns, one on each side, mounted 65 to 70 inches above the ground, about 700 to 800 lumens each, 2700K, wet-rated with frosted glass.</li>
+<li><strong>Porch ceiling:</strong> one flush-mount fixture at around 300 to 400 lumens, damp-rated, on a dimmer. Flush because the porch is low and the wind comes straight down the street.</li>
+<li><strong>Steps:</strong> low-voltage lights in the side wall or risers, warm white, with a protection rating suited to snow melt.</li>
+<li><strong>Path:</strong> two or three path lights spaced 6 to 10 feet apart, keeping the same colour temperature.</li>
+<li><strong>Controls:</strong> a photocell or timer for dusk to dawn so the entry is lit without anyone remembering to flip a switch.</li>
+</ol>
+<p>The door pair stays within the 600 to 1,600 total lumens range, and no single fixture glares. If the existing porch has no ceiling box or no wiring to the steps, the electrical work moves from a weekend swap to a permit job, and that is the point at which it should be planned with the rest of the renovation.</p>
+<h2>Front porch lighting ideas that look good and work</h2>
+<p>A few combinations that suit Calgary homes:</p>
+<ul>
+<li><strong>Matched lanterns with a flush ceiling light.</strong> Classic, and suits most traditional and craftsman exteriors.</li>
+<li><strong>Slim modern sconces with step lights.</strong> Clean lines for newer infill homes, with the light kept low and warm.</li>
+<li><strong>Gooseneck lights above a garage door and a matching pair at the entry.</strong> A good pairing for farmhouse-style and rustic looks.</li>
+<li><strong>Column-mounted fixtures on a larger porch.</strong> Spaced 8 to 10 feet apart so there are no dark pockets.</li>
+<li><strong>Selective accents.</strong> A light on a stone feature or a column adds depth, but only after the functional lighting is done.</li>
+</ul>
+<p>Whatever the look, keep the finish consistent and the light warm, and let function drive the position.</p>
+<h2>When lighting belongs inside a bigger project</h2>
+<p>Exterior entry lighting is simplest when it is not an afterthought. If you are building a porch, adding a room, replacing siding or reworking the front elevation, the cable runs, boxes and switch locations are easy to place while the walls are open and awkward afterwards. Our <a href="https://stateracontracting.com/services/home-additions-calgary" target="_blank" rel="noopener">home additions</a> include design, and a new entry is a natural place to decide where light goes before framing and finishing close it in. A deck or porch also has its own permit questions, which we cover in our <a href="https://stateracontracting.com/blog/deck-permit-calgary" target="_blank" rel="noopener">deck permit guide for Calgary</a>.</p>
+<h2>Our perspective</h2>
+<blockquote>
+<p>We think of entry lighting as part of the front elevation, not a product you add at the end. Homeowners often fall in love with a lantern, buy it, and only then find the box is in the wrong place or the wall has no wiring.</p>
+<p>Our approach is to settle the plan early: where the door pair sits, what the porch ceiling needs, how the steps will be lit, and whether the work needs a permit. We are a family-owned team, we are licensed and insured, and we manage permits and code compliance as part of a project, so the lighting plan fits the build instead of fighting it.</p>
+<p>Design is included with our builds, and we talk with you daily during the project. For an entry, that means you see the layout of fixtures before anything is closed up.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Planning a renovation that includes your entry?</h2>
+<p>If you are renovating or adding on, we can plan the entry lighting together with the rest of the exterior. Statera Contracting is a Calgary renovation company that also serves nearby areas such as Okotoks, Cochrane and Airdrie, and permit handling and design are part of how we work. Tell us what you are planning on our <a href="https://stateracontracting.com" target="_blank" rel="noopener">Calgary renovation site</a> and we will talk through it with you.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<h2>FAQ</h2>
+<h3>How high should I mount exterior lights beside the front door?</h3>
+<p>About 65 to 70 inches above the ground for a matched pair, according to Artika’s Canadian guide. This Old House suggests the upper third of the door, which is a similar height. Hold the fixture up before drilling to check it against the door and the siding lines.</p>
+<h3>What colour of bulb is best for a front porch?</h3>
+<p>Warm white, 2700K to 3000K. It flatters brick, wood and stone and makes faces easier to read. Use the same temperature in every fixture at the entry so they match.</p>
+<h3>Do I need a permit to replace my porch light in Calgary?</h3>
+<p>Not when you are only replacing a fixture, according to the City of Calgary. New wiring, or extending or altering a circuit, does need an electrical permit, and contractors must pull their own. Check the City’s current requirements before starting.</p>
+<h3>How bright should my entry lights be?</h3>
+<p>The published guidance runs from about 600 to 1,600 total lumens for a typical entry. For a pair of fixtures, 700 to 800 lumens each is a reasonable target, ideally on a dimmer.</p>
+<h3>Are hanging pendants a good idea on a Calgary porch?</h3>
+<p>They suit taller covered porches, but they can sway in wind on exposed ones. On a small or windy entry, a flush or semi-flush fixture is the steadier choice.</p>
+Statera ContractingTalk About Your Entry RenovationContact Statera Contracting to discuss an exterior renovation, home addition or other project for your Calgary-area home.SStatera Contracting<a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">Call us+1-403-512-8755</a><a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">statera.contracting@gmail.com</a>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.calgary.ca/development/home-building/trades-permits.html" rel="nofollow noopener noreferrer" target="_blank">City of Calgary: homeowner electrical and plumbing permits</a></li>
+<li><a href="https://www.calgary.ca/content/dam/www/pda/pd/documents/brochures/homeowner-electrical-wiring-guide.pdf" rel="nofollow noopener noreferrer" target="_blank">City of Calgary: homeowners electrical wiring guide</a></li>
+<li><a href="https://www.thisoldhouse.com/lighting/exterior-lighting-right-where-you-need-it" rel="nofollow noopener noreferrer" target="_blank">This Old House: exterior lighting right where you need it</a></li>
+<li><a href="https://www.thisoldhouse.com/lighting/all-about-front-entry-lighting" rel="nofollow noopener noreferrer" target="_blank">This Old House: exterior light fixtures, choose your style and finish</a></li>
+<li><a href="https://artika.ca/blogs/inspiration/outdoor-wall-lighting-ideas" rel="nofollow noopener noreferrer" target="_blank">Artika: outdoor wall lighting</a></li>
+<li><a href="https://www.lamps.com/pages/buying-guide/porch-lighting-guide" rel="nofollow noopener noreferrer" target="_blank">Lamps.com: porch lighting guide</a></li>
+<li><a href="https://www.riverbendhome.com/blogs/advice-ideas/door-entrance-lighting-ideas-tips" rel="nofollow noopener noreferrer" target="_blank">Riverbend Home: door entrance lighting ideas and tips</a></li>
+<li>True Shine Lighting: outdoor lighting ideas for front entrances</li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/kitchen-lighting-plan" target="_blank" rel="noopener">Contractor Ready Kitchen Lighting Plan: 70–100 lm/sq ft, Three Layer System</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
