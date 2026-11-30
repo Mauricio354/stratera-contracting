@@ -26346,6 +26346,193 @@ Statera ContractingTalk About Your Entry RenovationContact Statera Contracting t
       },
     ],
   },
+  {
+    slug: "wet-room-bathroom",
+    title: "Wet Room Bathrooms: Design, Waterproofing and Cost in Calgary",
+    excerpt: "A wet room is a bathroom where the shower has no tray, curb or enclosure. Here is how the waterproofing and floor slope work, what one costs, and what to settle before you hire.",
+    date: "2026-11-30",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1795574128568_Curbless-wet-room-with-tiled-floor-and-linear-drain.jpeg",
+    coverAlt: "Wet Room Bathrooms: Design, Waterproofing and Cost in Calgary",
+    category: "Industry News",
+    readingTime: "12 min read",
+    metaTitle: "Wet Room Bathrooms: Design, Waterproofing and Cost in Calgary",
+    metaDescription: "What a wet room is, how waterproofing and floor slope work, what it costs in Canada and what to plan before a Calgary renovation. A practical homeowner guide.",
+    content: [
+      {
+        type: "html",
+        html: `<p>A wet room is a bathroom where the shower has no tray, curb or enclosure. The whole floor is waterproofed and slopes gently to a drain, so the shower area is simply part of the room. It looks clean and opens up a small space. It also asks more of the person building it than a standard bathroom does, because every surface that can get wet has to be sealed and the floor has to be shaped correctly before any tile goes down. Here is how a wet room works, what it costs, and what to settle before you hire. We build bathrooms across Calgary, Okotoks, Cochrane and Airdrie, and we handle design and permits as part of a build.</p>
+Statera Contractingstateracontracting.comPlan a Calgary Wet RoomStatera Contracting renovates bathrooms across Calgary and nearby communities, with design and permits handled as part of the build.<a href="https://stateracontracting.com/">Visit</a>
+<h2>TL;DR</h2>
+<ul>
+<li>A wet room is a fully waterproofed bathroom with a level-entry, curbless shower and a floor sloped to a drain, often a linear drain.</li>
+<li>A common planning slope is about 1/4 inch per foot (roughly 2%). That is a design convention, so your contractor confirms it against the code edition and the drain system in use.</li>
+<li>Planning ranges in a July 2026 Canadian guide run from CAD $18,000 to $50,000 or more, depending on size and how much structural work the floor needs.</li>
+<li>Waterproofing must run across the whole floor, up the walls and around the drain and every penetration. This is where wet rooms succeed or fail.</li>
+<li>Alberta’s current building code is the National Building Code 2023 Alberta Edition, in force since May 1, 2024. Permits and inspections are part of the job.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#what-a-wet-room-is-and-how-it-differs-from-a-standard-bathroom">What a wet room is, and how it differs from a standard bathroom</a></li>
+<li><a href="#wet-room-or-regular-shower-which-suits-your-home">Wet room or regular shower: which suits your home</a></li>
+<li><a href="#how-wet-room-waterproofing-works">How wet room waterproofing works</a></li>
+<li><a href="#floor-slope-and-linear-drains-in-a-curbless-shower">Floor slope and linear drains in a curbless shower</a></li>
+<li><a href="#what-a-wet-room-costs-in-calgary-and-canada">What a wet room costs in Calgary and Canada</a></li>
+<li><a href="#building-code-and-permits-in-alberta">Building code and permits in Alberta</a></li>
+<li><a href="#planning-checklist-before-you-hire">Planning checklist before you hire</a></li>
+<li><a href="#our-perspective">Our perspective</a></li>
+<li><a href="#planning-a-wet-room-in-calgary">Planning a wet room in Calgary</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>What a wet room is, and how it differs from a standard bathroom</h2>
+<p>In a standard bathroom, water stays inside a tub, a shower tray or a glass enclosure. In a wet room, the <a href="https://www.warmup.ca/blog/wet-room-floor" rel="nofollow noopener noreferrer" target="_blank">floor and walls are fully waterproofed and the shower has no curb or tray</a>, and the floor slopes toward a floor drain so water flows straight into it.</p>
+<p>There are two common versions:</p>
+<ul>
+<li><strong>Fully open wet room:</strong> the whole bathroom is waterproofed and the shower zone has no screen or only a partial one.</li>
+<li><strong>Curbless shower in a conventional bathroom:</strong> the shower floor is level with the bathroom floor, and the waterproofing covers the shower area and the surrounding zone that can get splashed.</li>
+</ul>
+<p>Most Calgary homeowners who ask us about a wet room are really choosing between these two. The second is often easier to fit into an existing floor plan and budget, and it gives much of the same look and ease of access.</p>
+<h2>Wet room or regular shower: which suits your home</h2>
+<p>A wet room suits you if you want a bathroom that is easy to move around in, easy to keep looking uncluttered, or ready for changing mobility needs. It also suits small bathrooms, where removing a tub or enclosure frees up floor space.</p>
+<p>Some points to weigh:</p>
+<ul>
+<li><strong>Accessibility.</strong> Wet rooms give <a href="https://www.sarcsarcan.ca/2018/09/06/what-makes-a-bathroom-accessible/" rel="nofollow noopener noreferrer" target="_blank">more room to manoeuvre and to assist someone</a> without shower enclosures in the way, and everyone in the household can use them. If this is your main reason, our guide to <a href="https://stateracontracting.com/blog/barrier-free-requirements-alberta" target="_blank" rel="noopener">barrier-free requirements in Alberta</a> covers what to plan.</li>
+<li><strong>Humidity and cleaning.</strong> The same source notes that wet rooms hold more humidity and need ongoing cleaning, so good ventilation is part of the design, and towels or electrical items may be better stored outside the room.</li>
+<li><strong>Splash control.</strong> In an open layout, <a href="https://www.livingetc.com/advice/is-a-wet-room-a-good-idea" rel="nofollow noopener noreferrer" target="_blank">the toilet, basin and towels can get wet</a> if the room is not large enough or the shower zone is not contained. A fixed glass panel is a simple way to keep spray where it belongs.</li>
+<li><strong>Cost.</strong> Full waterproofing and drainage work make wet rooms cost more. One expert quoted by a design publication puts the <a href="https://www.livingetc.com/advice/is-a-wet-room-a-good-idea" rel="nofollow noopener noreferrer" target="_blank">extra at about 20%</a> over a conventional bathroom.</li>
+</ul>
+<p>If you want the pros and cons of the curbless shower alone, we cover them in <a href="https://stateracontracting.com/blog/curbless-shower-pros-cons" target="_blank" rel="noopener">our curbless shower plan for Canadian renovators</a>.</p>
+<h2>How wet room waterproofing works</h2>
+<p>Tile is not waterproof. Grout and tile let moisture through, so <a href="https://cyberbox-bi-medias.s3.ca-central-1.amazonaws.com/schluter/2025/Documents/GUI_shower-system-installation-handbook_EN_2025.pdf" rel="nofollow noopener noreferrer" target="_blank">tile and stone coverings must be installed over a waterproofing system</a> in wet areas. In a wet room, that system is the thing protecting your subfloor, joists and the ceiling of the room below.</p>
+<p>A sound waterproofing layout covers:</p>
+<ol>
+<li><strong>The full floor.</strong> Not just the shower area. In a fully open wet room the membrane covers the whole room.</li>
+<li><strong>The walls.</strong> The membrane turns up the walls, and in the shower zone it generally runs to full height.</li>
+<li><strong>Corners and joints.</strong> These are the weak points and are sealed with the manufacturer’s components.</li>
+<li><strong>The drain.</strong> The membrane has to connect properly to the drain flange.</li>
+<li><strong>Penetrations.</strong> Pipes, valves, niches and fasteners that pass through the membrane are sealed individually.</li>
+</ol>
+<p>A Canadian guide published in July 2026 describes the same pattern: <a href="https://www.bathify.ca/blogs/inspo/wet-room-bathroom-canada-guide" rel="nofollow noopener noreferrer" target="_blank">continuous coverage, sealed corners and penetrations, and drain integration</a>, followed by a flood test before tiling. That guide is the author’s recommendation, not an Alberta code checklist, so treat it as good practice and let your permit and inspection set the legal baseline.</p>
+<p>One more point matters a great deal. Waterproofing and drain components are meant to be installed as a coordinated system, following the manufacturer’s instructions for the chosen assembly. <a href="https://cyberbox-bi-medias.s3.ca-central-1.amazonaws.com/schluter/2025/Documents/GUI_shower-system-installation-handbook_EN_2025.pdf" rel="nofollow noopener noreferrer" target="_blank">Schluter’s handbook</a> says the same, and mixing products from different systems is a common way for a good-looking shower to leak later. The membrane is covered by tile within days, so a mistake only shows up as a stain or a mould smell months afterwards.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1795574157626_Waterproof-membrane-installed-around-a-shower-drain.jpeg" alt="Waterproof membrane installed around a shower drain" /></p>
+<h2>Floor slope and linear drains in a curbless shower</h2>
+<p>Water only drains if the floor falls toward the drain, so the slope is the heart of the design.</p>
+<p>The usual planning figure is <a href="https://www.bathify.ca/blogs/inspo/wet-room-bathroom-canada-guide" rel="nofollow noopener noreferrer" target="_blank">about 1/4 inch per foot, roughly 2%</a>. That is a design convention rather than a numeric minimum written for a house shower in the Alberta plumbing provisions that guide discusses. So the right way to think about it is this: 1/4 inch per foot is the starting point, and the final figure depends on the tile size, the drain type and what your inspector accepts.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1795574207738_Floor-slope-and-linear-drains-in-a-curbless-shower.jpeg" alt="Floor slope and linear drains in a curbless shower" /></p>
+<p>A worked example. A curbless shower drains toward a drain 3 feet from the high edge of the shower floor. At 1/4 inch per foot, the floor must drop about 3/4 inch across that run. In a new build you can frame that into the floor. In an existing home, the floor under the shower often has to be re-framed or built up, so a finished floor that stays level with the rest of the bathroom may mean lowering the structure in that zone. This is why structural work is one of the largest cost variables.</p>
+<h3>Linear drain or centre drain</h3>
+<ul>
+<li><strong>Centre drain:</strong> the floor slopes to a point from all sides, so there are four slopes to form. Small tiles follow those angles more easily.</li>
+<li><strong>Linear drain:</strong> a long, narrow drain along a wall or at the entry. The floor slopes in one plane toward it, which is simpler to form and allows large-format tile. This is a common choice in curbless showers.</li>
+</ul>
+<p>Whichever you pick, the drain, membrane and slope should be planned together, and the drain position decided before the framing is touched. Moving a drain in an existing floor means opening the floor and sometimes the ceiling below.</p>
+<h2>What a wet room costs in Calgary and Canada</h2>
+<p>We do not publish fixed prices for wet rooms, because the structure under your floor decides much of the figure. For planning only, a July 2026 Canadian guide gives these ranges, which are editorial estimates and not Calgary quotes:</p>
+<table>
+<thead>
+<tr>
+<th>Wet room type</th>
+<th>Planning range (CAD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Partial, small wet room</td>
+<td>$18,000 to $25,000</td>
+</tr>
+<tr>
+<td>Standard full wet room</td>
+<td>$25,000 to $35,000</td>
+</tr>
+<tr>
+<td>Large ensuite</td>
+<td>$35,000 to $50,000 or more</td>
+</tr>
+</tbody>
+</table>
+<p>The same <a href="https://www.bathify.ca/blogs/inspo/wet-room-bathroom-canada-guide" rel="nofollow noopener noreferrer" target="_blank">guide’s cost breakdown</a> estimates the following additions over a conventional bathroom:</p>
+<table>
+<thead>
+<tr>
+<th>Added item</th>
+<th>Estimate (CAD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Whole-floor waterproofing</td>
+<td>$2,000 to $5,000</td>
+</tr>
+<tr>
+<td>Structural work to create slope</td>
+<td>$2,000 to $8,000 or more</td>
+</tr>
+<tr>
+<td>Linear drain and drainage rework</td>
+<td>$800 to $2,500</td>
+</tr>
+</tbody>
+</table>
+<p>Other drivers it lists include heating, ventilation, tile and fixtures, glass, the room’s location and what demolition uncovers behind walls and under floors. Our own breakdowns are in the <a href="https://stateracontracting.com/blog/curbless-shower-cost-calgary" target="_blank" rel="noopener">curbless shower cost guide for Calgary</a> and the <a href="https://stateracontracting.com/blog/bathroom-renovation-calgary-cost-2026" target="_blank" rel="noopener">Calgary bathroom renovation cost guide</a>. Those explain what moves a Calgary price and why a fixed-price agreement, written after the site is assessed, gives you a number you can plan around.</p>
+<h2>Building code and permits in Alberta</h2>
+<p>The current edition is the National Building Code, 2023 Alberta Edition, which <a href="https://open.alberta.ca/dataset/01db3b9a-680d-4559-a8f2-6c5cd7c2f213/resource/02a4cf89-5989-4e63-a2b9-b55c255823d9/download/ma-23-bce-001-errata.pdf" rel="nofollow noopener noreferrer" target="_blank">came into force on May 1, 2024</a>. Alberta also issued errata that month to correct technical errors in the published code. The national code is a model code, and <a href="https://publications.gc.ca/collections/collection_2024/cnrc-nrc/NR24-28-7-2023-eng.pdf" rel="nofollow noopener noreferrer" target="_blank">provinces can adopt it unchanged or with changes</a> to suit local needs. Plumbing falls under the National Plumbing Code of Canada 2020, listed as a complementary publication in that same Alberta edition.</p>
+<p>Province-wide interpretations and variances are called STANDATA. Alberta states that they <a href="https://open.alberta.ca/publications/standata-bulletin-building-national-building-code-2023-alberta-edition" rel="nofollow noopener noreferrer" target="_blank">apply to the code edition they accompany</a> and remain relevant for renovations and retrofits. In practice, a wet room involves plumbing, drainage and often structural changes, so it should be permitted and inspected. Reworking a floor and drain without a permit can cause trouble at resale or in an insurance claim.</p>
+<p>If you are planning one, read how we approach <a href="https://stateracontracting.com/blog/bathroom-permit-calgary" target="_blank" rel="noopener">Calgary bathroom permits</a> so that the application is complete the first time.</p>
+<h2>Planning checklist before you hire</h2>
+<p>Bring these questions to the first meeting:</p>
+<ul>
+<li><strong>What is under the floor?</strong> Joist direction, depth and any ductwork or plumbing decide how the slope is formed.</li>
+<li><strong>Where does the drain go?</strong> Keep it near the existing drain line if you can.</li>
+<li><strong>How much of the room is waterproofed?</strong> Decide between a full wet room and a curbless shower zone.</li>
+<li><strong>Which waterproofing system?</strong> One manufacturer’s system, installed to its instructions.</li>
+<li><strong>Ventilation and heat.</strong> A strong exhaust fan and in-floor heating keep a wet room dry and comfortable underfoot.</li>
+<li><strong>Glass and layout.</strong> A fixed panel placed to protect the toilet and vanity.</li>
+<li><strong>Permit and inspections.</strong> Who applies, and when does the inspector see the membrane?</li>
+</ul>
+<h2>Our perspective</h2>
+<blockquote>
+<p>A wet room is a bathroom where the work you cannot see matters more than the tile you can. When we plan one, the questions we ask first are about the floor structure, the drain location and the waterproofing, because those determine whether the room stays dry for decades.</p>
+<p>We are a family-owned team and we manage each project directly, which means the person who talks to you about the slope is the person responsible for how it is built. Our builds include design, we are licensed and insured, and we manage permits so the work meets building code.</p>
+<p>We also keep you informed daily. Wet room decisions come in a particular order (drain, slope, membrane, tile), and a change made late costs far more than one made at the start. Talking through each step as it happens keeps the project calm and on a fixed-price footing.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Planning a wet room in Calgary</h2>
+<p>If you are thinking about a wet room or a curbless shower, our <a href="https://stateracontracting.com/services/bathroom-renovation-calgary" target="_blank" rel="noopener">bathroom renovation service</a> covers design, permits and the build under one fixed-price agreement, for homes in Calgary, Okotoks, Cochrane and Airdrie. We offer a free consultation to look at your floor and talk through the options.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<p>For a wider look at layouts and finishes, see our <a href="https://stateracontracting.com/blog/bathroom-remodel-ideas-your-2026-alberta-guide" target="_blank" rel="noopener">2026 Alberta bathroom remodel ideas</a>.</p>
+<h2>FAQ</h2>
+<h3>What is the minimum slope for a curbless shower floor?</h3>
+<p>The common planning slope is about 1/4 inch per foot, or roughly 2%. This is a design convention, not a figure we would treat as a universal code minimum, so the final slope is confirmed against the code edition, the drain type and the inspector’s requirements.</p>
+<h3>Is a wet room worth it compared with a regular shower?</h3>
+<p>If you want easy access, a more open look or a smaller bathroom that feels larger, yes. It costs more than a conventional bathroom because of full waterproofing and drainage work, but it removes the tray, curb and enclosure that make a shower harder to use and clean around.</p>
+<h3>Does a wet room need a linear drain?</h3>
+<p>No. A centre drain works too. A linear drain slopes the floor in one direction, which makes forming the slope simpler and works well with large tiles, so it is a popular choice for curbless showers.</p>
+<h3>Can I add a wet room to an existing Calgary home?</h3>
+<p>Yes, in most homes. The main question is the floor structure, since the shower area often has to be re-framed to form the slope. A site visit tells you what is involved before any price is set.</p>
+SStatera ContractingDiscuss Your Wet Room PlansReach out to discuss your bathroom renovation in Calgary or nearby communities and ask about design, permits, and the build.<a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">statera.contracting@gmail.com</a>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.warmup.ca/blog/wet-room-floor" rel="nofollow noopener noreferrer" target="_blank">Best Wet Room Flooring &amp; Radiant Heat Solutions, Warmup Canada</a></li>
+<li><a href="https://www.sarcsarcan.ca/2018/09/06/what-makes-a-bathroom-accessible/" rel="nofollow noopener noreferrer" target="_blank">What Makes a Bathroom Accessible? SARC</a></li>
+<li><a href="https://www.livingetc.com/advice/is-a-wet-room-a-good-idea" rel="nofollow noopener noreferrer" target="_blank">Is a wet room a good idea? Livingetc</a></li>
+<li><a href="https://www.bathify.ca/blogs/inspo/wet-room-bathroom-canada-guide" rel="nofollow noopener noreferrer" target="_blank">Wet Room Bathrooms: Are They a Good Fit for Canadian Homes?</a></li>
+<li><a href="https://cyberbox-bi-medias.s3.ca-central-1.amazonaws.com/schluter/2025/Documents/GUI_shower-system-installation-handbook_EN_2025.pdf" rel="nofollow noopener noreferrer" target="_blank">Schluter-Shower System Installation Handbook, 2025</a></li>
+<li><a href="https://open.alberta.ca/dataset/01db3b9a-680d-4559-a8f2-6c5cd7c2f213/resource/02a4cf89-5989-4e63-a2b9-b55c255823d9/download/ma-23-bce-001-errata.pdf" rel="nofollow noopener noreferrer" target="_blank">23-BCE-001 Errata, Government of Alberta</a></li>
+<li><a href="https://publications.gc.ca/collections/collection_2024/cnrc-nrc/NR24-28-7-2023-eng.pdf" rel="nofollow noopener noreferrer" target="_blank">National Building Code, 2023 Alberta Edition</a></li>
+<li><a href="https://open.alberta.ca/publications/standata-bulletin-building-national-building-code-2023-alberta-edition" rel="nofollow noopener noreferrer" target="_blank">STANDATA bulletin: building, National Building Code 2023 Alberta Edition</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/bathroom-renovation-calgary-cost-2026" target="_blank" rel="noopener">Bathroom Renovation Calgary 2026 Cost Guide</a></li>
+<li><a href="https://stateracontracting.com/blog/bathroom-remodel-ideas-your-2026-alberta-guide" target="_blank" rel="noopener">Bathroom Remodel Ideas: Your 2026 Alberta Guide</a></li>
+<li><a href="https://stateracontracting.com/blog/curbless-shower-cost-calgary" target="_blank" rel="noopener">Curbless Shower Cost in Calgary: What Drives the Price</a></li>
+<li><a href="https://stateracontracting.com/blog/tile-shower-cost-calgary" target="_blank" rel="noopener">Calgary Tile Shower Costs: $1,800–$4,500, What Contractors Insist On</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
