@@ -26533,6 +26533,218 @@ SStatera ContractingDiscuss Your Wet Room PlansReach out to discuss your bathroo
       },
     ],
   },
+  {
+    slug: "remove-load-bearing-wall-steps",
+    title: "Removing a Load-Bearing Wall: The Steps, in Order",
+    excerpt: "Removing a load-bearing wall in Calgary follows a fixed order: confirm the wall, get an engineer's design, pull the permit, shore, install the beam, then pass inspection. Here is each step and where it goes wrong.",
+    date: "2026-12-03",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1795831618377_New-beam-and-posts-spanning-an-opened-wall.jpeg",
+    coverAlt: "Removing a Load-Bearing Wall: The Steps, in Order",
+    category: "Industry News",
+    readingTime: "13 min read",
+    metaTitle: "Removing a Load-Bearing Wall: The Steps, in Order",
+    metaDescription: "The steps to remove a load-bearing wall in Calgary: confirm the wall, engineer's design, permit, temporary support, beam, inspection, and what each stage costs.",
+    content: [
+      {
+        type: "html",
+        html: `<p>Removing a load-bearing wall in Calgary follows a fixed order: confirm the wall is structural, get an engineer’s assessment and beam design, obtain the building permit, support the structure temporarily, install the beam and posts, then pass inspection before anything is closed up. Skip or reorder a step and the cost goes up fast. At Statera Contracting we run this sequence on residential projects in Calgary, Airdrie, Cochrane and Okotoks, and we manage the permit side as part of the job.</p>
+Statera ContractingPlan Your Calgary RenovationStatera Contracting handles home renovations in Calgary and nearby communities, including projects that reshape interior spaces.<a href="https://stateracontracting.com/">Visit</a>
+<h2>TL;DR</h2>
+<ul>
+<li>A wall that carries floors, roof or point loads cannot simply be cut out. The beam that replaces it has to be designed for your actual loads, including Calgary’s snow load.</li>
+<li>In Calgary, a <a href="https://tamcrete-eng.com/complete-guide-load-bearing-wall-removal-calgary/" rel="nofollow noopener noreferrer" target="_blank">structural engineer’s</a> stamped drawings go in with the building permit application, and the permit is needed whatever the size of the opening.</li>
+<li>The order matters: assessment, drawings, permit, temporary shoring, beam, final inspection, then finishing.</li>
+<li>Budget for the engineer’s work separately from the beam, labour and finishing. Typical Calgary assessment and drawing costs are listed below.</li>
+<li>Homes built before 1990 may also need asbestos testing before demolition starts.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#step-1-confirm-the-wall-is-actually-load-bearing">Step 1: Confirm the wall is actually load-bearing</a></li>
+<li><a href="#step-2-get-the-structural-assessment-and-beam-design">Step 2: Get the structural assessment and beam design</a></li>
+<li><a href="#step-3-apply-for-the-building-permit">Step 3: Apply for the building permit</a></li>
+<li><a href="#step-4-test-for-asbestos-if-the-house-is-older">Step 4: Test for asbestos if the house is older</a></li>
+<li><a href="#step-5-install-temporary-support-before-any-demolition">Step 5: Install temporary support before any demolition</a></li>
+<li><a href="#step-6-remove-the-wall-and-install-the-beam">Step 6: Remove the wall and install the beam</a></li>
+<li><a href="#step-7-pass-inspection-before-closing-up">Step 7: Pass inspection before closing up</a></li>
+<li><a href="#where-each-step-goes-wrong-at-a-glance">Where each step goes wrong, at a glance</a></li>
+<li><a href="#how-long-does-the-whole-process-take">How long does the whole process take?</a></li>
+<li><a href="#does-this-apply-to-commercial-spaces-too">Does this apply to commercial spaces too?</a></li>
+<li><a href="#our-perspective">Our perspective</a></li>
+<li><a href="#plan-your-wall-removal-with-statera">Plan your wall removal with Statera</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>Step 1: Confirm the wall is actually load-bearing</h2>
+<p>A wall is load-bearing when it carries weight from above: floor joists, roof trusses, another wall or a point load. Most people guess from the direction of the joists or from a wall’s position near the centre of the house. That is a starting point, not an answer.</p>
+<p>Calgary homes can have hidden loads from floors above, roof trusses, earlier renovations, fireplaces, masonry, point loads or additions. <a href="https://www.calgarystructuralengineers.ca/when-do-you-need-a-structural-engineer-calgary" rel="nofollow noopener noreferrer" target="_blank">Calgary Structural Engineers</a> says the engineer’s job is to identify the actual load path and design for the real condition, not just the visible wall. The same source points out that finding out after demolition whether engineering was needed is one of the most expensive ways to learn the answer.</p>
+<p>What goes wrong here: assuming a wall is non-structural because it looks thin, or because a previous owner already opened a different wall. Older homes and unpermitted additions are where surprises hide. <a href="https://tamcrete-eng.com/permit-remove-load-bearing-wall-calgary/" rel="nofollow noopener noreferrer" target="_blank">TamCrete Engineering</a> notes that homes built before the 1980s, especially balloon-framed ones or those with previously unpermitted additions, sometimes need a broader structural review than a single wall.</p>
+<p>What we do at this stage: when you ask us about opening a wall, we look at the framing, the floor above and the basement below as part of planning the project, so the engineer and the permit start from a clear picture of the house.</p>
+<h2>Step 2: Get the structural assessment and beam design</h2>
+<p>The next step belongs to a professional engineer (P.Eng.), and it is not optional in Calgary. <a href="https://calgarystructuralengineers.ca/blog/do-i-need-a-structural-engineer-to-remove-a-wall-in-calgary" rel="nofollow noopener noreferrer" target="_blank">Calgary Structural Engineers</a> states that an engineer is needed to assess the wall, calculate loads and design the replacement beam and post system, and that the City often requires stamped structural drawings to issue a renovation permit. Only a P.Eng. can stamp structural plans in Alberta, so the licence is worth confirming in the <a href="https://protocol.ooo/en/articles/how-to-find-a-residential-structural-engineer-in-calgary-alberta" rel="nofollow noopener noreferrer" target="_blank">APEGA member directory</a> before you hire.</p>
+<h3>Why the beam is an engineering decision</h3>
+<p>A beam has to be sized for the span, the load above it and Calgary’s snow load. <a href="https://tamcrete-eng.com/top-mistakes-removing-load-bearing-wall/" rel="nofollow noopener noreferrer" target="_blank">TamCrete Engineering</a> stresses that this is a structural calculation, not a framing decision: without it you cannot confirm the beam carries the load, and you have no stamped drawings for the permit.</p>
+<p>Span tables and online calculators do not replace this. Calgary Structural Engineers notes that a span table, beam calculator or contractor opinion is <a href="https://www.calgarystructuralengineers.ca/when-do-you-need-a-structural-engineer-calgary" rel="nofollow noopener noreferrer" target="_blank">not a complete structural design</a> for a home with hidden loads.</p>
+<h3>What the drawings specify</h3>
+<p>The design tells you the beam material (built-up lumber, laminated veneer lumber known as LVL, or steel), its size, where posts go, and what the posts bear on below. Canadian Woodworking explains that, under code span tables, <a href="https://canadianwoodworking.com/techniques_and_tips/how-to-install-a-beam-to-replace-a-load-bearing-wall/" rel="nofollow noopener noreferrer" target="_blank">built-up lumber beams span roughly 4 to 5 m</a> and that LVL beams need an engineer, usually the manufacturer’s. That article is based on the 2015 National Building Code, so use it to understand the principle, and let your stamped drawings set the actual sizes.</p>
+<p>A further point from the same source: confirm that the foundation below lines up with the new point loads. A post that lands on a floor with nothing under it only moves the problem down a level.</p>
+<h3>What it costs</h3>
+<p>Prices vary by house and span, so treat these as typical ranges from Calgary sources:</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Typical range</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Basic wall removal assessment</td>
+<td>$600 to $1,200</td>
+<td><a href="https://calgary-structural-engineer.gitbook.io/calgary-structural-engineers" rel="nofollow noopener noreferrer" target="_blank">Calgary Structural Engineers guide</a></td>
+</tr>
+<tr>
+<td>Assessment plus stamped drawings</td>
+<td>$1,000 to $4,500</td>
+<td><a href="https://calgarystructuralengineers.ca/blog/do-i-need-a-structural-engineer-to-remove-a-wall-in-calgary" rel="nofollow noopener noreferrer" target="_blank">Calgary Structural Engineers</a></td>
+</tr>
+<tr>
+<td>Permit-ready drawings</td>
+<td>$1,000 to $3,500+</td>
+<td><a href="https://protocol.ooo/en/articles/how-to-find-a-residential-structural-engineer-in-calgary-alberta" rel="nofollow noopener noreferrer" target="_blank">Published Calgary engineer guide</a></td>
+</tr>
+</tbody>
+</table>
+<p>The beam itself is a smaller part of the bill than many people expect. In 2018 Canadian Woodworking priced a built-up 2x12x16 SPF piece at about $34, steel at about $10 per foot and LVL at about $11 per foot per ply. Those are material prices from that year, so today’s quotes will differ. Labour, temporary shoring, rerouted wiring or ducts, drywall and flooring repair usually take up most of the project cost. Our full <a href="https://stateracontracting.com/blog/load-bearing-wall-removal-cost-calgary" target="_blank" rel="noopener">Calgary load-bearing wall removal cost guide</a> breaks the project into those pieces.</p>
+<p>What to watch for when hiring an engineer: no verifiable APEGA licence, no references, vague proposals, or ballpark figures given without anyone looking at the house or plans.</p>
+<h2>Step 3: Apply for the building permit</h2>
+<p>In Calgary, a building permit is required for any load-bearing wall removal, <a href="https://tamcrete-eng.com/complete-guide-load-bearing-wall-removal-calgary/" rel="nofollow noopener noreferrer" target="_blank">regardless of opening size</a>, and the application needs the P.Eng.-stamped drawings. The City reviews submissions against the National Building Code and Alberta’s building code. Alberta lists the <a href="https://www.calgarystructuralengineers.ca/when-do-you-need-a-structural-engineer-calgary" rel="nofollow noopener noreferrer" target="_blank">2023 Alberta Edition of the National Building Code</a> as in force, declared effective May 1, 2024.</p>
+<p>The City’s <a href="https://www.calgary.ca/content/dam/www/pda/pd/documents/permit-checklists/home-renovation-and-basement-permit-checklist.pdf" rel="nofollow noopener noreferrer" target="_blank">Home Renovation and Basement Permit Checklist</a> (updated July 2024) asks for floor plans that describe structural changes such as altering load-bearing walls and adding a beam. It also requires an Asbestos Abatement Form if the house was built before 1990. Applications go in online through apply.calgary.ca or in person at the Planning Services Centre, 800 Macleod Trail SE.</p>
+<p>One point on responsibility. Under the Alberta Building Code, owners and contractors share responsibility: the <a href="https://pub-edmonton.escribemeetings.com/filestream.ashx?DocumentId=61602" rel="nofollow noopener noreferrer" target="_blank">National Building Code 2019 Alberta Edition</a> says the owner must ensure all permits are obtained before work starts and the constructor is responsible jointly with the owner for the work. So a permit that was “assumed” is the owner’s problem too.</p>
+<p>What goes wrong: starting work while the permit is pending. <a href="https://calgary-structural-engineer.gitbook.io/calgary-structural-engineers" rel="nofollow noopener noreferrer" target="_blank">Calgary Structural Engineers</a> lists stop-work orders, permit denial or retroactive fees, demolition of completed work, and difficulty with insurance claims or resale as the consequences of skipping the engineer or permit. TamCrete adds that a stop-work order can land mid-renovation.</p>
+<p>What we do: permit handling is part of our service. We prepare and submit the application so the drawings, floor plans and forms arrive complete. If you want to understand who pulls what, read <a href="https://stateracontracting.com/blog/who-pulls-permits-calgary" target="_blank" rel="noopener">who pulls permits in Calgary</a>, and for review times see our page on <a href="https://stateracontracting.com/blog/renovation-permit-timeline-calgary" target="_blank" rel="noopener">permit timelines</a>. Our dedicated guide to <a href="https://stateracontracting.com/blog/load-bearing-wall-permit-calgary" target="_blank" rel="noopener">load-bearing wall permits</a> covers the paperwork in more detail.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1795831665266_Step-3-Apply-for-the-building-permit.jpeg" alt="Step 3: Apply for the building permit" /></p>
+<h2>Step 4: Test for asbestos if the house is older</h2>
+<p>If your home was built before 1990, the City’s checklist asks for an asbestos abatement form, which means materials such as old drywall compound, textured ceilings or insulation should be checked before demolition disturbs them. Do this while the permit is under review so it does not hold up the start date. Our guide to <a href="https://stateracontracting.com/blog/asbestos-testing-calgary-renovation" target="_blank" rel="noopener">asbestos testing before a Calgary renovation</a> explains what the process involves, and our piece on <a href="https://stateracontracting.com/blog/renovating-an-older-home" target="_blank" rel="noopener">renovating an older home</a> covers the other surprises older Alberta houses tend to hold.</p>
+<h2>Step 5: Install temporary support before any demolition</h2>
+<p>This is the stage where the structure is most vulnerable. TamCrete warns that removing the wall before temporary support is in place <a href="https://tamcrete-eng.com/top-mistakes-removing-load-bearing-wall/" rel="nofollow noopener noreferrer" target="_blank">puts the structure at risk</a>, even for small openings.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1795831619598_Temporary-stud-walls-supporting-ceiling-joists.jpeg" alt="Temporary stud walls supporting ceiling joists" /></p>
+<p>The usual method, described by Canadian Woodworking, is to build temporary stud walls on both sides of the wall being removed. Stud spacing matches the joists or rafters they support, with a single top and bottom plate. The temporary walls carry the load while the permanent wall comes out and the beam goes in.</p>
+<p>What goes wrong:</p>
+<ul>
+<li>Temporary walls placed on a floor that cannot carry the load.</li>
+<li>Studs spaced differently from the joists above, so some joists are unsupported.</li>
+<li>Shoring removed too early, before the beam is fully seated and fastened.</li>
+</ul>
+<p>The owner and contractor are equally responsible for safety on site under the Alberta Building Code, as the <a href="https://www.calgary.ca/content/dam/www/pda/pd/documents/inspections/practical-guide-for-construction-sites.pdf" rel="nofollow noopener noreferrer" target="_blank">City of Calgary’s construction guide</a> notes. That is one reason this stage belongs with a licensed, insured contractor and not with a weekend plan.</p>
+<h2>Step 6: Remove the wall and install the beam</h2>
+<p>With shoring up and the permit issued, the sequence is:</p>
+<ol>
+<li>Strip the wall and reroute any wiring, plumbing or ductwork inside it. Services in structural walls are common, and moving them is a cost to plan for early.</li>
+<li>Remove the framing and cut joists where the drawings call for it, so the beam centres on the old wall ends.</li>
+<li>Set the posts and bearing points as specified. Canadian Woodworking calls for solid blocking as wide and long as the bearing point, with a beam made about 150 mm longer than the span to give at least 75 mm of bearing at each end.</li>
+<li>Lift and place the beam. Weight is a real factor: a 6 m steel beam of the size described weighs about 135 kg and takes three to four people to place.</li>
+<li>Fasten the plies and hangers with hanger-rated nails or screws, as the drawings state.</li>
+<li>Take down the temporary walls only once the beam is fully installed.</li>
+</ol>
+<p>What goes wrong: substituting a different beam size or material because it is easier to get, using the wrong fasteners, or leaving gaps at bearing points. The drawings are the specification, and the inspector checks against them.</p>
+<h2>Step 7: Pass inspection before closing up</h2>
+<p>The owner must notify the authority having jurisdiction before covering construction that requires inspection, as set out in <a href="https://pub-edmonton.escribemeetings.com/filestream.ashx?DocumentId=61602" rel="nofollow noopener noreferrer" target="_blank">the Alberta edition of the code</a>. TamCrete points out that closing the wall before the final inspection can force you to redo finished work if the inspector needs to see covered elements.</p>
+<p>Hold off on drywall, paint and flooring until the structure is signed off. Then the finishing work: patching ceilings, extending flooring, and blending the new opening into the room.</p>
+<h2>Where each step goes wrong, at a glance</h2>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Common mistake</th>
+<th>What it costs you</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Confirm the wall</td>
+<td>Judging by appearance</td>
+<td>Hidden loads found after demolition</td>
+</tr>
+<tr>
+<td>Engineer’s design</td>
+<td>Sizing the beam from a table</td>
+<td>No stamped drawings, no permit</td>
+</tr>
+<tr>
+<td>Permit</td>
+<td>Starting before approval</td>
+<td>Stop-work order, retroactive fees</td>
+</tr>
+<tr>
+<td>Shoring</td>
+<td>Cutting before support is up</td>
+<td>Structural risk, sagging floors</td>
+</tr>
+<tr>
+<td>Beam install</td>
+<td>Wrong bearing or fasteners</td>
+<td>Failed inspection, rework</td>
+</tr>
+<tr>
+<td>Inspection</td>
+<td>Closing up early</td>
+<td>Finished work torn out</td>
+</tr>
+</tbody>
+</table>
+<h2>How long does the whole process take?</h2>
+<p>The building site work is often shorter than the front end. The engineer’s assessment and drawings, then the permit review, come first. Calgary’s review period varies, and our <a href="https://stateracontracting.com/blog/renovation-permit-timeline-calgary" target="_blank" rel="noopener">permit timeline article</a> discusses typical ranges. Check the City’s current processing information when you apply, since times move with the season and application volume.</p>
+<h2>Does this apply to commercial spaces too?</h2>
+<p>Yes. Restaurant, bar, retail and office owners who want to open a floor plan face the same chain: structural assessment, stamped drawings, permit, shoring, beam, inspection. The difference is scheduling around operations and tenant requirements. Our <a href="https://stateracontracting.com/services/commercial-renovation-calgary" target="_blank" rel="noopener">commercial renovation</a> team handles those builds.</p>
+<h2>Our perspective</h2>
+<blockquote>
+<p>Most homeowners come to us after seeing an open-concept space they like. The wall is rarely the hard part. The hard part is the order of operations: the engineer’s design first, the permit second, shoring third, and only then demolition.</p>
+<p>We are a family-owned team and we manage each project directly. Clients hear from us daily, so they know where the job is and what comes next. We are licensed and insured, we build to code, and we manage the permit so the application is complete when it goes in.</p>
+<p>When a wall removal sits inside a larger kitchen, basement or addition project, design is included with our builds, which keeps the opening, the beam location and the finished layout working together instead of being decided in separate conversations.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Plan your wall removal with Statera</h2>
+<p>If you are opening a wall as part of a kitchen, basement or addition project, we handle the permit, the build and the daily communication. Our <a href="https://stateracontracting.com/services/kitchen-renovation-calgary" target="_blank" rel="noopener">Kitchen Renovation</a>, <a href="https://stateracontracting.com/services/basement-living-spaces-calgary" target="_blank" rel="noopener">Basement &amp; Living Spaces</a> and <a href="https://stateracontracting.com/services/home-additions-calgary" target="_blank" rel="noopener">Home Additions</a> services all work under fixed-price agreements. Book a consultation through <a href="https://stateracontracting.com" target="_blank" rel="noopener">Statera Contracting</a> and we will walk through your layout with you. For a longer look at the process, read our guide to <a href="https://stateracontracting.com/blog/load-bearing-wall-removal-calgary" target="_blank" rel="noopener">load-bearing wall removal in Calgary</a>.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<h2>FAQ</h2>
+<h3>Do I need a structural engineer to remove a load-bearing wall in Calgary?</h3>
+<p>Yes. The City requires stamped drawings from a licensed professional engineer for structural changes like removing a load-bearing wall, and the permit application relies on them. Only a P.Eng. can stamp structural plans in Alberta.</p>
+<h3>Can I cut into a load-bearing wall before the permit arrives?</h3>
+<p>No. The owner must have all permits in place before work starts, and the constructor shares responsibility for the work. Starting early risks a stop-work order and insurance or resale problems.</p>
+<h3>How much does it cost to remove a load-bearing wall?</h3>
+<p>The engineering portion typically runs from about $600 to $1,200 for a basic assessment, and about $1,000 to $4,500 once stamped drawings are included. The beam, labour, shoring, service rerouting and finishing come on top, so get a fixed-price quote after the design is known.</p>
+<h3>What beam replaces a load-bearing wall?</h3>
+<p>It can be built-up lumber, LVL or steel, depending on the span and load. The engineer’s calculation decides, accounting for Calgary’s snow load, and the stamped drawings state the exact size and posts.</p>
+<h3>Does my older home need extra checks?</h3>
+<p>Possibly. Homes built before 1990 need an asbestos abatement form with the permit application, and homes from before the 1980s or with unpermitted additions may need a broader structural review.</p>
+SStatera ContractingTalk Through Your Wall ProjectShare your questions about a wall removal project and discuss how it connects with Statera Contracting’s renovation work in Calgary and surrounding areas.<a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">statera.contracting@gmail.com</a>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://tamcrete-eng.com/complete-guide-load-bearing-wall-removal-calgary/" rel="nofollow noopener noreferrer" target="_blank">Complete Guide to Load Bearing Wall Removal Calgary</a></li>
+<li><a href="https://tamcrete-eng.com/top-mistakes-removing-load-bearing-wall/" rel="nofollow noopener noreferrer" target="_blank">Top 7 Mistakes When Removing Load Bearing Wall</a></li>
+<li><a href="https://tamcrete-eng.com/permit-remove-load-bearing-wall-calgary/" rel="nofollow noopener noreferrer" target="_blank">Do You Need a Permit for Load Bearing Wall Removal in Calgary?</a></li>
+<li><a href="https://www.calgarystructuralengineers.ca/when-do-you-need-a-structural-engineer-calgary" rel="nofollow noopener noreferrer" target="_blank">When Do You Need A Structural Engineer In Calgary?</a></li>
+<li><a href="https://calgarystructuralengineers.ca/blog/do-i-need-a-structural-engineer-to-remove-a-wall-in-calgary" rel="nofollow noopener noreferrer" target="_blank">Do I Need A Structural Engineer To Remove A Wall In Calgary?</a></li>
+<li><a href="https://calgary-structural-engineer.gitbook.io/calgary-structural-engineers" rel="nofollow noopener noreferrer" target="_blank">Structural Engineer Needed for Calgary Renovation?</a></li>
+<li><a href="https://protocol.ooo/en/articles/how-to-find-a-residential-structural-engineer-in-calgary-alberta" rel="nofollow noopener noreferrer" target="_blank">How To Find A Residential Structural Engineer in Calgary</a></li>
+<li><a href="https://canadianwoodworking.com/techniques_and_tips/how-to-install-a-beam-to-replace-a-load-bearing-wall/" rel="nofollow noopener noreferrer" target="_blank">How to install a beam to replace a load-bearing wall</a></li>
+<li><a href="https://www.calgary.ca/content/dam/www/pda/pd/documents/permit-checklists/home-renovation-and-basement-permit-checklist.pdf" rel="nofollow noopener noreferrer" target="_blank">City of Calgary Home Renovation and Basement Permit Checklist</a></li>
+<li><a href="https://www.calgary.ca/content/dam/www/pda/pd/documents/inspections/practical-guide-for-construction-sites.pdf" rel="nofollow noopener noreferrer" target="_blank">City of Calgary practical guide for construction sites</a></li>
+<li><a href="https://pub-edmonton.escribemeetings.com/filestream.ashx?DocumentId=61602" rel="nofollow noopener noreferrer" target="_blank">National Building Code 2019 Alberta Edition excerpts</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/load-bearing-wall-removal-calgary" target="_blank" rel="noopener">Load-bearing wall removal in Calgary: permits, costs and process</a></li>
+<li><a href="https://stateracontracting.com/blog/load-bearing-wall-removal-cost-calgary" target="_blank" rel="noopener">Load-bearing wall removal cost in Calgary: 2026 price guide</a></li>
+<li><a href="https://stateracontracting.com/blog/load-bearing-wall-permit-calgary" target="_blank" rel="noopener">Load Bearing Wall Permits: Calgary’s Contractor Checklist Cuts Delays</a></li>
+<li><a href="https://stateracontracting.com/blog/pre-construction-checklist" target="_blank" rel="noopener">Pre-Construction Checklist for Calgary Renovations</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
