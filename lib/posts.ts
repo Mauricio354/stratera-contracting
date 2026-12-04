@@ -26745,6 +26745,168 @@ SStatera ContractingTalk Through Your Wall ProjectShare your questions about a w
       },
     ],
   },
+  {
+    slug: "split-level-renovation-ideas",
+    title: "Split Level Renovation Ideas for Calgary Homes",
+    excerpt: "The best split level renovation ideas work with the staggered floors instead of fighting them: open the kitchen to the levels around it, make the stairs a feature, finish the lower level properly, and give the front entry a real welcome.",
+    date: "2026-12-04",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1795916082660_Renovated-Calgary-split-level-home-with-staggered-floors.jpeg",
+    coverAlt: "Split Level Renovation Ideas for Calgary Homes",
+    category: "Industry News",
+    readingTime: "14 min read",
+    metaTitle: "Split Level Renovation Ideas for Calgary Homes",
+    metaDescription: "Split level, bi-level and split entry renovation ideas for Calgary homeowners: layout, stairs, kitchen, lower level, exterior and entry, and how to plan the work.",
+    content: [
+      {
+        type: "html",
+        html: `<p>The best split level renovation ideas work with the staggered floors instead of fighting them: open the kitchen to the levels around it, make the stairs a feature, finish the lower level properly, and give the front entry a real welcome. In a Calgary split level, bi-level or split entry home, those four moves change how the house lives day to day. At Statera Contracting we plan them as one project, with design included in our builds, permits handled and one team managing the work from first drawing to final walkthrough.</p>
+Statera ContractingPlan a Split-Level RenovationStatera Contracting renovates Calgary homes, including kitchens, bathrooms, basements, additions and exterior work.<a href="https://stateracontracting.com/">Visit</a>
+<h2>TL;DR</h2>
+<ul>
+<li>Split level, bi-level and split entry homes share a layout of short stair flights between half-levels, so the biggest gains come from layout, light and the stairs.</li>
+<li>Check the lower level first: ceiling height, egress windows, moisture and insulation decide what you can finish and how it should be built.</li>
+<li>When you replace siding or windows, add insulation and air sealing at the same time; it is cheaper than reopening walls later.</li>
+<li>The front entry and exterior are where these homes look most dated, and where a modest budget goes furthest.</li>
+<li>Plan the sequence and permits before choosing finishes, so the kitchen, stairs and lower level work together.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#what-makes-a-split-level-bi-level-or-split-entry-different">What makes a split level, bi-level or split entry different</a></li>
+<li><a href="#start-with-the-layout-and-the-flow-between-levels">Start with the layout and the flow between levels</a></li>
+<li><a href="#the-lower-level-check-first-finish-second">The lower level: check first, finish second</a></li>
+<li><a href="#bathrooms-in-a-split-level">Bathrooms in a split level</a></li>
+<li><a href="#energy-and-comfort-upgrades-worth-doing-with-the-walls-open">Energy and comfort upgrades worth doing with the walls open</a></li>
+<li><a href="#exterior-and-entry-where-split-levels-gain-the-most-curb-appeal">Exterior and entry: where split levels gain the most curb appeal</a></li>
+<li><a href="#adding-space-additions-on-split-homes">Adding space: additions on split homes</a></li>
+<li><a href="#what-affects-the-cost-of-a-split-level-renovation">What affects the cost of a split level renovation</a></li>
+<li><a href="#a-sensible-order-of-work">A sensible order of work</a></li>
+<li><a href="#our-perspective">Our perspective</a></li>
+<li><a href="#talk-to-us-about-your-split-level">Talk to us about your split level</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>What makes a split level, bi-level or split entry different</h2>
+<p>The three names get used loosely, so it helps to know what you own.</p>
+<p>A <strong>split entry</strong> or <strong>bi-level</strong> home has its front door at a landing between two floors. You go up half a flight to the main living level or down half a flight to the lower level. Natural Resources Canada’s CMHC guide to these houses notes that <a href="https://publications.gc.ca/collections/collection_2008/cmhc-schl/nh18-31/NH18-31-6-2006E.pdf" rel="nofollow noopener noreferrer" target="_blank">more than 680,000 split entry or bi-level houses have been built across Canada since the late 1950s</a>, with an upper floor averaging about 100 m² (1,100 sq ft) and a basement floor roughly 1.2 m (4 ft) below grade. That partly raised lower level is why these homes have larger windows downstairs than a typical basement.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1795916115609_Key-figures-for-Canadian-split-entry-homes.jpeg" alt="Key figures for Canadian split-entry homes" /></p>
+<p>A <strong>split level</strong> (sometimes called a tri-level) has three or more staggered levels, usually a kitchen and living area, a bedroom wing a half-flight up, and a family room a half-flight down, with the basement below that.</p>
+<p>The common thread is short flights of stairs between levels. That gives you natural zones, such as a quiet bedroom level and a casual family room, but it also means walls, stairwells and small rooms that cut off light and sightlines. Most good renovation ideas come down to managing that.</p>
+<h2>Start with the layout and the flow between levels</h2>
+<p>Before picking finishes, decide what the layout needs to do better. In many Calgary splits from the 1960s to the 1980s the complaints are the same: a closed-off kitchen, a small dark entry, a stairwell boxed in by walls, and a lower level that feels separate from the rest of the home.</p>
+<h3>Open the kitchen, but only as far as it helps</h3>
+<p>Opening the wall between kitchen and living space is the most requested change. It works best when it solves a specific problem. If the kitchen needs borrowed light, a wide opening may do it. If it needs better flow to the dining area, a widened passage may be enough. If the real issue is counter space, removing a wall will not fix it, and a rethought layout will.</p>
+<p>A <a href="https://www.livingetc.com/features/design-project-split-level-home" rel="nofollow noopener noreferrer" target="_blank">Vancouver 1960s split level featured in Livingetc</a> shows the idea well: the designers put a generous kitchen with a large island at the centre of the home, added sliding doors to the garden and kept a visual link to a playroom. The kitchen became the hinge between levels rather than a room at the end of a hallway.</p>
+<p>If a wall is load-bearing, which is common in these homes because the levels stack on shared beams, it needs an engineered beam and a permit. We handle permit management and the design as part of the build, so you see the opening drawn before anything is cut. Our <a href="https://stateracontracting.com/services/kitchen-renovation-calgary" target="_blank" rel="noopener">kitchen renovation service</a> covers that from layout through finishes, and our guide to <a href="https://stateracontracting.com/blog/planning-kitchen-renovation-calgary" target="_blank" rel="noopener">planning a kitchen renovation in Calgary</a> walks through the decisions in order.</p>
+<h3>Make the stairs a design feature</h3>
+<p>In a split home you are on the stairs constantly, and the half-flights are visible from several rooms. That makes them the single best place to improve the whole house.</p>
+<ul>
+<li><strong>Replace solid half-walls and bulky spindles</strong> with glass panels or slim metal balusters so light and sightlines carry across levels.</li>
+<li><strong>Refinish or replace treads</strong> to match the flooring on the main level, which ties the levels together.</li>
+<li><strong>Add lighting</strong> on the landings and under the treads for safety and mood.</li>
+<li><strong>Open the stairwell</strong> where structure allows, so the lower level no longer feels like a separate house.</li>
+</ul>
+<p>Railing height and spacing are regulated by the building code, so any new guard has to meet it. That is one more reason to have it designed and built by a licensed team rather than assembled from a kit.</p>
+<h3>Give each level a clear job</h3>
+<p>Split homes reward a clear plan for what each level is for. A common arrangement in family homes is a kitchen, dining and living level in the middle, bedrooms in the quiet wing, and a media room, play space or home office below. If you work from home, the half-level separation is useful: a door at the top of the lower stairs gives you a proper office without adding square footage.</p>
+<h2>The lower level: check first, finish second</h2>
+<p>The lower level of a bi-level or split entry is the biggest opportunity in the house, and the one where skipping checks costs the most. Before any finishes, we look at three things.</p>
+<ol>
+<li><strong>Ceiling height.</strong> Residential codes require a minimum clear height, and ducts, beams and pipes often reduce it. Knowing this early decides whether you can finish the whole floor or need to reroute services.</li>
+<li><strong>Egress windows.</strong> Any bedroom needs a window large enough to escape through. Bi-level homes often have a head start here because their lower windows sit partly above grade, but older slider windows may not meet current requirements.</li>
+<li><strong>Moisture.</strong> Grading, drainage, foundation cracks and the slab all need to be sound before walls go up. Covering a moisture problem with drywall and carpet only delays the day the wall comes back out.</li>
+</ol>
+<p>The CMHC guide adds a useful note for homes of this era: splits built between 1960 and 1980 may have aluminum-frame sashless slider windows that are <a href="https://publications.gc.ca/collections/collection_2008/cmhc-schl/nh18-31/NH18-31-6-2006E.pdf" rel="nofollow noopener noreferrer" target="_blank">reaching the end of their life and should be replaced, starting with the basement windows</a>. New windows in the lower level bring in daylight, which is what makes a lower floor feel like living space rather than a basement.</p>
+<h3>Ideas that work well downstairs</h3>
+<ul>
+<li>A family or media room with built-in storage under the stair landing.</li>
+<li>A fourth bedroom and full bathroom for a growing household or guests.</li>
+<li>A home office or gym with its own door and sound insulation.</li>
+<li>A secondary suite, where the home, zoning and permits allow it. Our article on <a href="https://stateracontracting.com/blog/basement-renovation-roi-calgary" target="_blank" rel="noopener">Calgary basement ROI, including bathroom, legal suite and the $10,000 incentive</a> explains how the numbers work.</li>
+</ul>
+<p>For realistic budgets on this level, see our breakdown of <a href="https://stateracontracting.com/blog/basement-renovation-cost-calgary" target="_blank" rel="noopener">basement renovation cost in Calgary</a>. Our <a href="https://stateracontracting.com/services/basement-living-spaces-calgary" target="_blank" rel="noopener">Basement &amp; Living Spaces</a> service covers the full scope from framing and insulation through finishes.</p>
+<h2>Bathrooms in a split level</h2>
+<p>Bathrooms in these homes are often small and sit on a stack of plumbing between levels. That is helpful: keeping fixtures in or near their existing locations limits the cost of moving drains. Good ideas include a walk-in shower in place of a tub-and-surround, a wall-hung or tall vanity for storage, a larger window or a light tube for daylight, and a heated floor. If you are adding a bathroom on the lower level, plan the drain location early, since slab work affects the schedule.</p>
+<p>Our <a href="https://stateracontracting.com/services/bathroom-renovation-calgary" target="_blank" rel="noopener">bathroom renovation service</a> covers both updates and new bathrooms, and the <a href="https://stateracontracting.com/blog/bathroom-renovation-calgary-cost-2026" target="_blank" rel="noopener">Calgary bathroom renovation cost guide</a> shows what to budget.</p>
+<h2>Energy and comfort upgrades worth doing with the walls open</h2>
+<p>Split homes have many exposed surfaces: the half-raised lower walls, the overhang between levels and large front-facing walls. Heat loss is common, so any renovation that opens a wall is a chance to improve it.</p>
+<p>The CMHC guidance is to use siding replacement as the moment to <a href="https://publications.gc.ca/collections/collection_2008/cmhc-schl/nh18-31/NH18-31-6-2006E.pdf" rel="nofollow noopener noreferrer" target="_blank">add insulation and air sealing</a>, and to complete air sealing and insulation upgrades before investing in a new heating system. The logic is simple: a tighter, better-insulated house needs a smaller system to keep it comfortable. Our guide to <a href="https://stateracontracting.com/blog/energy-efficient-renovations-alberta" target="_blank" rel="noopener">energy efficient renovations in Alberta</a> covers which upgrades to start with.</p>
+<p>A tighter house also means air quality matters more. When you update the furnace or ventilation, it is worth understanding what filter rating suits your system, and this overview of <a href="https://borealcool.com/blog-merv-13-vs-11" target="_blank" rel="nofollow noopener noreferrer">MERV 13 versus MERV 11 filters</a> explains the trade-offs between filtration and airflow.</p>
+<h2>Exterior and entry: where split levels gain the most curb appeal</h2>
+<p>Split and bi-level homes tend to show a lot of wall and not much entrance. The front door often sits low, off to one side, and the lower façade can look heavy. Small, well-chosen changes make a visible difference.</p>
+<ul>
+<li><strong>Rework the entry.</strong> A covered porch or portico, a wider landing and a new front door give the house a real arrival point. A glass or partially glazed door brings light into the stairwell.</li>
+<li><strong>Break up the façade.</strong> Mixing materials, for example siding on the upper level with stone or a different cladding on the lower, reduces the stacked look.</li>
+<li><strong>Update the lower façade.</strong> Replacing old windows and refreshing the lower cladding fixes the part of the house that ages worst.</li>
+<li><strong>Light the entry.</strong> Good exterior lighting at the landing is a safety feature in Calgary winters as well as a design choice.</li>
+<li><strong>Plan for snow and drainage.</strong> Steps, landings and grading around the lower walls should shed snow melt away from the foundation.</li>
+</ul>
+<p>This is also the most natural time to do energy work: new siding and windows combined with added insulation. If you are considering a larger change, such as extending the main level or adding a second storey over a section, our <a href="https://stateracontracting.com/services/home-additions-calgary" target="_blank" rel="noopener">home additions</a> team can assess what the structure allows.</p>
+<h2>Adding space: additions on split homes</h2>
+<p>Split levels often sit on generous lots, and the staggered design makes some additions straightforward. Common options are a rear extension at the main level for a larger kitchen and dining area, a bump-out at the entry, a sunroom, or an extra bedroom wing. Each has a different structural and permit path, which is why we start with the existing framing, foundation and lot setbacks before drawing. Additions are designed and built together, so the new space lines up with the existing floor levels rather than creating awkward steps.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1795916087160_Rear-extension-aligned-with-a-Calgary-split-level-home.jpeg" alt="Rear extension aligned with a Calgary split-level home" /></p>
+<h2>What affects the cost of a split level renovation</h2>
+<p>No two split homes cost the same, but the same factors drive nearly every budget:</p>
+<ul>
+<li><strong>Structure.</strong> Removing or moving a load-bearing wall, or reshaping the stairs, adds engineering and framing.</li>
+<li><strong>Scope across levels.</strong> Kitchen, bath and lower level done together share demolition, permits and scheduling.</li>
+<li><strong>Mechanical and electrical.</strong> Moving plumbing stacks, relocating ducts or upgrading panels changes the price more than finishes do.</li>
+<li><strong>Lower-level condition.</strong> Moisture or low ceilings found at the start change the plan.</li>
+<li><strong>Finish level.</strong> Cabinetry, tile, flooring and fixtures are where the range between a budget and a premium result opens up.</li>
+</ul>
+<p>For numbers you can plan with, our <a href="https://stateracontracting.com/blog/cost-of-renovating-a-house-in-calgary-2026-budget-guide" target="_blank" rel="noopener">2026 Calgary guide to the cost of renovating a house</a> covers whole-home budgets, and our <a href="https://stateracontracting.com/blog/budget-kitchen-renovations-your-2026-alberta-guide" target="_blank" rel="noopener">budget kitchen guide</a> covers the kitchen specifically. We work on a fixed-price basis, so once the scope is agreed you know what the project costs.</p>
+<h2>A sensible order of work</h2>
+<p>On a split level, the order matters because the levels share structure and services.</p>
+<ol>
+<li><strong>Assess the house.</strong> Structure, lower-level condition, windows, insulation and services.</li>
+<li><strong>Set the priorities.</strong> Decide what each level should do and what budget it deserves.</li>
+<li><strong>Design and permits.</strong> Drawings, engineering where walls or stairs change, and building permits.</li>
+<li><strong>Structure and envelope.</strong> Beams, windows, insulation and air sealing.</li>
+<li><strong>Mechanical and electrical rough-in.</strong> Plumbing, ductwork, wiring and lighting.</li>
+<li><strong>Finishes.</strong> Drywall, flooring, cabinets, tile, railings and paint.</li>
+<li><strong>Exterior and entry.</strong> Often last, or in good weather, so the work is not damaged by interior trades.</li>
+</ol>
+<p>Doing the kitchen one year, the lower level the next and the exterior after that is possible, but each stage then has to be designed with the others in mind. A single plan avoids paying twice for the same wall.</p>
+<h2>Our perspective</h2>
+<blockquote>
+<p>Split level homes are some of the best candidates for renovation in Calgary and the surrounding towns like Airdrie, Cochrane and Okotoks. The bones are solid and the layouts have natural zones. What they usually lack is light and connection between levels.</p>
+<p>We start by looking at the house as a whole instead of room by room. That means the stairs, the lower level and the front entry get as much attention as the kitchen, because they decide whether the new kitchen feels like part of one home.</p>
+<p>As a family-owned team, we manage each project directly and stay in contact daily, so you know what is happening on site. Design is included with our builds, permits are managed for you, and we are licensed and insured. We build to code, and we explain what that means for your house in plain terms.</p>
+<p>Our advice: choose one plan for all the levels, then phase the work if you need to. You will get a better result and fewer surprises.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Talk to us about your split level</h2>
+<p>If you own a split level, bi-level or split entry home in Calgary, Airdrie, Cochrane or Okotoks, we can walk through the house with you, explain what the structure allows and plan the kitchen, bathrooms, lower level, additions and exterior as one project. See our <a href="https://stateracontracting.com" target="_blank" rel="noopener">Calgary renovation services</a> or start with the part of the house you most want to change.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<p>Our team handles design, permits, construction and daily communication, so you are not coordinating trades yourself.</p>
+<h2>FAQ</h2>
+<h3>What is the difference between a split level and a bi-level home?</h3>
+<p>A bi-level, also called a split entry, has two main floors with the front door on a landing between them. A split level has three or more staggered levels connected by short flights of stairs. Both share the half-level layout, so most renovation ideas apply to either.</p>
+<h3>Can I open up the walls in my split level?</h3>
+<p>Often yes, but many walls in these homes carry load from the levels above. An opening usually needs an engineered beam and a building permit. We design the opening, handle the permit and build it, so the result is both open and code-compliant.</p>
+<h3>What should I fix first in a split entry home?</h3>
+<p>Start with what is hidden: the lower-level moisture, windows, insulation and air sealing. Then move to layout, stairs and the kitchen, and finish with the exterior and entry. This order protects new finishes from problems behind the walls.</p>
+<h3>Can I add a bedroom in the lower level?</h3>
+<p>Usually, if the ceiling height, egress window and moisture conditions meet code requirements. Bi-level lower levels often have good window potential because they sit partly above grade. We check these items at the start so you know what is possible before you commit to a plan.</p>
+<h3>Do you work outside Calgary?</h3>
+<p>Yes. We serve Calgary and nearby communities including Airdrie, Cochrane and Okotoks.</p>
+SStatera ContractingTalk Through Your Split-Level PlansContact Statera Contracting to discuss your Calgary home renovation and the work you are considering.<a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">statera.contracting@gmail.com</a>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://publications.gc.ca/collections/collection_2008/cmhc-schl/nh18-31/NH18-31-6-2006E.pdf" rel="nofollow noopener noreferrer" target="_blank">Split Entry Homes, CMHC / Natural Resources Canada</a></li>
+<li><a href="https://www.livingetc.com/features/design-project-split-level-home" rel="nofollow noopener noreferrer" target="_blank">A split level home has gone from cramped and dated, Livingetc</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/basement-finishing-calgary" target="_blank" rel="noopener">Basement Finishing Calgary: Full 2026 Guide</a></li>
+<li><a href="https://stateracontracting.com/blog/kitchen-renovation-ideas-for-alberta-homeowners-2026-guide" target="_blank" rel="noopener">Kitchen renovation ideas for Alberta homeowners: 2026 guide</a></li>
+<li><a href="https://stateracontracting.com/blog/home-renovations-calgary-2026-roadmap" target="_blank" rel="noopener">Home Renovations Calgary 2026 Owner’s Roadmap</a></li>
+<li><a href="https://stateracontracting.com/blog/cost-of-renovating-a-house-in-calgary-2026-budget-guide" target="_blank" rel="noopener">Cost of Renovating a House in Calgary: 2026 Budget Guide</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
