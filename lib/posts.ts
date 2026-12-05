@@ -26907,6 +26907,231 @@ SStatera ContractingTalk Through Your Split-Level PlansContact Statera Contracti
       },
     ],
   },
+  {
+    slug: "pantry-design-ideas",
+    title: "Pantry Design Ideas: Layouts, Shelving and Sizes That Work",
+    excerpt: "A good pantry starts with how you cook and shop, not with a shelf catalogue: decide what you store, pick a walk-in, cabinet or butler’s pantry, then size the aisle and shelves to match and light it properly.",
+    date: "2026-12-05",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1796002384269_Compact-walk-in-pantry-with-facing-shelves.jpeg",
+    coverAlt: "Pantry Design Ideas: Layouts, Shelving and Sizes That Work",
+    category: "Industry News",
+    readingTime: "14 min read",
+    metaTitle: "Pantry Design Ideas: Layouts, Shelving and Sizes That Work",
+    metaDescription: "Pantry design ideas for Calgary homes: walk-in vs cabinet pantries, aisle and shelf dimensions, layouts, shelving depths and butler pantry planning.",
+    content: [
+      {
+        type: "html",
+        html: `<p>A good pantry starts with how you cook and shop, not with a shelf catalogue. Decide what you store, how often you reach for it and how much floor or wall the kitchen can give up. Then pick the format (walk-in, cabinet or butler’s pantry), size the aisle and shelves to match, and light it properly. When a pantry is planned as part of a kitchen renovation, the doors, finishes, electrical and permits are settled together, which is how we approach it at Statera Contracting in Calgary.</p>
+Statera Contractingstateracontracting.comPlan Your Pantry With Your KitchenStatera Contracting renovates kitchens in Calgary and surrounding areas, bringing pantry choices into the wider renovation.<a href="https://stateracontracting.com/">Visit</a>
+<h2>TL;DR</h2>
+<ul>
+<li>Group items by routine (snacks, baking, dinner prep) and keep daily items between waist and eye level, heavy items low.</li>
+<li>A walk-in pantry needs about a 36 in (roughly 91 cm) aisle at minimum. Two facing runs of 14 in shelves with a 42 in aisle need 70 in of width.</li>
+<li>Main shelves run 16 to 20 in deep, with the top shelf around 12 in so nothing gets lost at the back.</li>
+<li>U-shaped, L-shaped and galley layouts each suit a different room shape. In a tight space, a full-height pantry cupboard with pull-outs can store more than a cramped walk-in.</li>
+<li>A butler’s pantry is a working space with a counter, sink or appliances, not just a storage room.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#start-with-what-you-store-and-how-you-shop">Start with what you store and how you shop</a></li>
+<li><a href="#walk-in-pantry-or-cabinet-pantry">Walk-in pantry or cabinet pantry?</a></li>
+<li><a href="#walk-in-pantry-dimensions">Walk-in pantry dimensions</a></li>
+<li><a href="#walk-in-pantry-layouts">Walk-in pantry layouts</a></li>
+<li><a href="#pantry-shelving-ideas-and-shelf-depth">Pantry shelving ideas and shelf depth</a></li>
+<li><a href="#butlers-pantry-design">Butler’s pantry design</a></li>
+<li><a href="#making-a-small-or-awkward-pantry-work">Making a small or awkward pantry work</a></li>
+<li><a href="#lighting-power-and-the-finish">Lighting, power and the finish</a></li>
+<li><a href="#planning-a-pantry-inside-your-kitchen-renovation">Planning a pantry inside your kitchen renovation</a></li>
+<li><a href="#our-view-on-pantries">Our view on pantries</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>Start with what you store and how you shop</h2>
+<p>Before choosing a layout, list what the pantry must hold. A family that buys in bulk at a warehouse store needs deep low storage and room for cases. Someone who bakes needs a counter, a mixer location and tall spacing for flour canisters. A household that cooks mostly from fresh ingredients may need far less shelf and more prep space.</p>
+<p>NEAT Method co-founder Ashley Murphy, <a href="https://www.homesandgardens.com/kitchens/how-to-design-a-pantry" rel="nofollow noopener noreferrer" target="_blank">quoted by Homes and Gardens</a>, recommends identifying daily routines and the categories you reach for most, then grouping by food type or activity: snacks, dinner prep, breakfast, baking, canned goods and grains. The daily categories go within arm’s reach and heavy items stay lower.</p>
+<p>That gives you a simple zoning rule for any pantry:</p>
+<ul>
+<li><strong>Waist to eye level:</strong> everyday items, the prime zone.</li>
+<li><strong>Above eye level:</strong> rarely used items, serving pieces, seasonal gear.</li>
+<li><strong>Below waist:</strong> heavy appliances, bulk drinks and deep drawers or pull-out trays.</li>
+</ul>
+<p>The same Homes and Gardens guide suggests door racks, labels and tiered risers so nothing disappears at the back of a deep shelf. <a href="https://www.marthastewart.com/martha-tips-for-pantry-organization-11881285" rel="nofollow noopener noreferrer" target="_blank">Martha Stewart’s pantry guide</a> adds labelled stations such as baking, condiments and pasta, pull-out shelving, separate open baskets on the floor for onions and potatoes, and magnetic strips inside the door for small tins.</p>
+<h2>Walk-in pantry or cabinet pantry?</h2>
+<p>This is the first real design decision, and floor area decides it more than taste does. Designer Eva Lindsell, also quoted in <a href="https://www.homesandgardens.com/kitchens/how-to-design-a-pantry" rel="nofollow noopener noreferrer" target="_blank">Homes and Gardens</a>, says a walk-in only earns its footprint if you can fit useful shelf depth and comfortable circulation. She notes you need around 36 by 36 in of clearance to bend or squat to the lower shelves. In smaller kitchens, full-height pantry cabinetry with pull-out hardware can give considerably more practical storage.</p>
+<p>A simple way to choose:</p>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Better fit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Room of 5 ft by 5 ft or larger available</td>
+<td>Walk-in pantry</td>
+</tr>
+<tr>
+<td>Only a tight central passage would be left</td>
+<td>Full-height pantry cabinet with pull-outs</td>
+</tr>
+<tr>
+<td>You want the pantry to look like the rest of the kitchen</td>
+<td>Either, finished in matching doors and hardware</td>
+</tr>
+<tr>
+<td>You want a sink, coffee station or extra appliances</td>
+<td>Butler’s pantry</td>
+</tr>
+<tr>
+<td>Pantry is visible from the kitchen or dining area</td>
+<td>Cabinets for a uniform look, or a deliberate contrast</td>
+</tr>
+</tbody>
+</table>
+<p>A cabinet pantry also keeps everything visible from one standing position, since pull-out units bring the back to you. A walk-in lets you step inside and also hold small appliances off the counter, which is a common reason homeowners ask for one. Both formats work well when they are designed with the kitchen layout around them. If you are still working out the whole room, our guides on <a href="https://stateracontracting.com/blog/kitchen-design-calgary-your-2026-renovation-guide" target="_blank" rel="noopener">kitchen design in Calgary</a> and the <a href="https://stateracontracting.com/blog/average-kitchen-size" target="_blank" rel="noopener">average kitchen size in Canadian homes</a> help you see how much space you can realistically give a pantry.</p>
+<h2>Walk-in pantry dimensions</h2>
+<p>The width of a walk-in pantry is a sum: shelf depth, plus the aisle, plus the shelf depth on the opposite wall. <a href="https://www.homesandgardens.com/kitchens/how-to-design-a-pantry" rel="nofollow noopener noreferrer" target="_blank">Homes and Gardens</a> gives the worked example: two 14 in shelves with a 42 in aisle need 70 in of internal width, and 16 in shelves need 74 in. It also notes that 36, 42 and 48 in are the aisle widths commonly used when planning a walk-in.</p>
+<p>What each aisle width means in practice:</p>
+<ul>
+<li><strong>36 in (about 91 cm):</strong> the practical minimum for one person moving through to take things off the shelves.</li>
+<li><strong>42 in (about 107 cm):</strong> comfortable for one person who is also reaching, bending and carrying.</li>
+<li><strong>48 in (about 122 cm):</strong> room for two people to pass or to work at the same time.</li>
+</ul>
+<p>For a shelf-only pantry on two facing walls, 12 in shelves with a 36 in aisle land at 60 in, or 5 ft wide. That is why 5 ft by 5 ft is the commonly quoted starting point for a walk-in, and why Martha Stewart’s walk-in pantry feature, quoting certified interior decorator Liz Toombs, uses a <a href="https://www.marthastewart.com/walk-in-pantry-ideas-8769709" rel="nofollow noopener noreferrer" target="_blank">5 by 5 ft minimum</a>.</p>
+<p>If the room is narrower than you would like, there are two common fixes: put shelves on one wall only, or use deeper shelves on one side and shallow ones opposite so the aisle stays open.</p>
+<p>For scale, the Calgary Herald reports that Shane Homes designer Tricha Hamstra and others describe pantries running <a href="https://calgaryherald.com/arts-life/home-garden/keep-stocked-with-a-pantry-that-fits-a-homes-needs/" rel="nofollow noopener noreferrer" target="_blank">from about 32 to 80 sq ft</a> in new homes.</p>
+<h2>Walk-in pantry layouts</h2>
+<p>Three layouts cover almost every room. Martha Stewart’s walk-in pantry guide <a href="https://www.marthastewart.com/walk-in-pantry-ideas-8769709" rel="nofollow noopener noreferrer" target="_blank">recommends U-shaped, L-shaped or galley</a>, chosen from the space you have.</p>
+<h3>U-shaped</h3>
+<p>Shelving wraps three walls. It stores the most for the floor area and suits a roughly square room. Put the most-used zone directly opposite the door so it is the first thing you see and reach.</p>
+<h3>L-shaped</h3>
+<p>Shelving runs along two adjacent walls. This works when a window, a duct or an electrical panel takes up one wall, and the free corner can hold a step stool or rolling cart.</p>
+<h3>Galley</h3>
+<p>Shelving runs along two facing walls, with a walkway between them. It suits a long, narrow room and works from about 5 ft in width with 12 in shelves.</p>
+<h3>Watch the corners</h3>
+<p>Where two runs of shelving meet, the inside corner is slow to reach. Use it for deep, rarely used storage, or step one run back so the corner stays open. Keep the wall around the door clear so the door swings freely and nothing blocks the entry.</p>
+<p>One more option from the Martha Stewart feature: designer Phillip Thomas suggests open shelving on the upper half for visibility and drawers in the lower half, with shallow drawers for spices and deeper ones for larger items.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1796002474152_Open-pantry-shelves-above-lower-storage-drawers.jpeg" alt="Open pantry shelves above lower storage drawers" /></p>
+<h2>Pantry shelving ideas and shelf depth</h2>
+<p>Shelf depth is where many pantries fail. Too shallow and cases and baskets do not fit. Too deep and cans and jars vanish.</p>
+<p>The Calgary Herald piece cites standard pantry shelf depth of <a href="https://calgaryherald.com/arts-life/home-garden/keep-stocked-with-a-pantry-that-fits-a-homes-needs/" rel="nofollow noopener noreferrer" target="_blank">16 to 20 in, with 12 in on higher shelves</a>, which stops items from being pushed to the back. Homes and Gardens offers a more detailed depth guide by item:</p>
+<table>
+<thead>
+<tr>
+<th>What you store</th>
+<th>Useful shelf depth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spices and small jars</td>
+<td>6 to 8 in</td>
+</tr>
+<tr>
+<td>Cans and small packaged foods</td>
+<td>8 to 12 in</td>
+</tr>
+<tr>
+<td>General groceries</td>
+<td>12 to 16 in</td>
+</tr>
+<tr>
+<td>Large baskets and bulk products</td>
+<td>14 to 18 in</td>
+</tr>
+<tr>
+<td>Small appliances</td>
+<td>Often 16 in or deeper</td>
+</tr>
+</tbody>
+</table>
+<p>Its advice is to vary shelf spacing to suit what goes on each shelf, with enough clearance to lift items out. Use full-extension drawers or pull-out trays below waist level for deep storage. Together with the depth guide, that suggests a mixed pantry rather than one uniform set of shelves:</p>
+<ul>
+<li><strong>Shallow shelves at eye level</strong> for jars, tins and spices.</li>
+<li><strong>Mid-depth adjustable shelves</strong> for boxes, cereal and everyday groceries.</li>
+<li><strong>Deep drawers or pull-outs at the bottom</strong> for bulk bags, drinks and heavy appliances.</li>
+<li><strong>A counter-height landing shelf</strong> in a walk-in for setting down groceries or a small appliance.</li>
+</ul>
+<p>On finishes, the Calgary Herald reports that Hamstra recommends simple wire shelving for open pantries because it needs no dusting, with MDF, then solid wood or wood cabinetry as steps up. If the pantry is visible from the kitchen or dining area, cabinets give a more uniform look, or you can go for a bolder space with wallpaper or a strong cabinet colour.</p>
+<p>Good Housekeeping quotes professional organizer Stephanie Treantos that baskets and bins make a pantry <a href="https://www.goodhousekeeping.com/home/organizing/g74249475/clever-pantry-organization-ideas/" rel="nofollow noopener noreferrer" target="_blank">more efficient but should not be overloaded</a>. Once a container is full, it is full.</p>
+<p>If you also want open shelving in the kitchen proper, our guide to <a href="https://stateracontracting.com/blog/open-shelving-kitchen" target="_blank" rel="noopener">open shelving sizes and layouts</a> covers the same depth and spacing logic.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1796002499213_Pantry-shelving-ideas-and-shelf-depth.jpeg" alt="Pantry shelving ideas and shelf depth" /></p>
+<h2>Butler’s pantry design</h2>
+<p>A butler’s pantry is not simply a bigger pantry. It is a working space between the kitchen and the dining area, used for prep, serving, drinks and storing the things you do not want on the main counter.</p>
+<p>The Calgary Herald reports that a butler’s pantry will often include a bar sink, wine fridge, coffee maker and sometimes even a second oven and dishwasher. It does not need to be large. <a href="https://www.moneysense.ca/spend/real-estate/kitchen-design-the-return-of-jeeves/" rel="nofollow noopener noreferrer" target="_blank">MoneySense</a> reports Ottawa designers building them as small as five feet along one wall, and a modest space of 2 m by 2.5 m fitting cabinets, a sink, a small wine cooler, an under-counter fridge, a warming drawer and a dishwasher drawer.</p>
+<p>What to plan for:</p>
+<ol>
+<li><strong>Counter depth and width.</strong> A working counter is typically deeper than pantry shelving, so it needs more width than a storage-only room.</li>
+<li><strong>Plumbing and electrical.</strong> A sink, beverage fridge or second dishwasher means supply, drainage and dedicated circuits, which should be settled before cabinets are ordered.</li>
+<li><strong>Lighting.</strong> Under-cabinet and shelf lighting make a prep counter usable.</li>
+<li><strong>Matching finishes.</strong> A butler’s pantry that shares the kitchen’s door style and hardware reads as one design. Our note on <a href="https://stateracontracting.com/blog/cabinet-hardware-placement" target="_blank" rel="noopener">cabinet hardware placement</a> helps keep knobs and pulls consistent across both rooms.</li>
+</ol>
+<p>Because a butler’s pantry usually involves plumbing and electrical work, it is best planned as part of the kitchen renovation, not added afterward.</p>
+<h2>Making a small or awkward pantry work</h2>
+<p>Not every home has a 5 by 8 ft room to give. Homes and Gardens points out that irregular spaces can make excellent pantries when custom shelving follows the architecture instead of fighting it. Examples include space under stairs or a sloping ceiling, and an awkward corner.</p>
+<p>A few principles from that guidance:</p>
+<ul>
+<li>Keep frequently used ingredients in the full-height section, where you can reach them.</li>
+<li>Use lower areas for deep drawers, pull-outs, bulk supplies and occasional items.</li>
+<li>Add integrated shelf lighting, ideally with a door-activated sensor.</li>
+<li>Check that the space is cool, dry and ventilated, since food storage depends on it.</li>
+<li>If a walk-in only works with a tight central passage, a full-height pantry cupboard may be the better use of the space.</li>
+</ul>
+<p>In a Calgary home, remember that a pantry sharing a wall with an exterior wall or a basement stair may involve insulation, wiring or framing decisions. These are best checked before you commit to a design.</p>
+<h2>Lighting, power and the finish</h2>
+<p>Three details turn a pantry from a closet into a room you enjoy using:</p>
+<ul>
+<li><strong>Light.</strong> Shelf-level LED strips or a ceiling fixture with a door sensor mean you see the back of each shelf.</li>
+<li><strong>Power.</strong> If the pantry will hold a toaster, mixer or air fryer, plan outlets at counter height now. Retrofitting after drywall is much more work.</li>
+<li><strong>Finish.</strong> A built-in pantry finished in the same doors, colours and hardware as the kitchen reads as one continuous design, and wire or painted shelves suit a working pantry that stays out of sight.</li>
+</ul>
+<h2>Planning a pantry inside your kitchen renovation</h2>
+<p>If you are renovating anyway, the pantry is easiest to get right when it is drawn into the kitchen plan, not squeezed in at the end. Wall changes, framing, electrical, and any permit requirements for moving walls or adding plumbing are best handled together.</p>
+<p>Statera Contracting is a family-owned Calgary renovation company serving Calgary, Okotoks, Cochrane and Airdrie. We are licensed and insured, we manage permits, and design is included with our builds. Your project is managed directly by our team, with daily communication.</p>
+<p>If you are planning a kitchen with a pantry, see our <a href="https://stateracontracting.com/services/kitchen-renovation-calgary" target="_blank" rel="noopener">kitchen renovation service</a> or book a consultation through <a href="https://stateracontracting.com" target="_blank" rel="noopener">our main site</a>.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<p>For budget thinking, our <a href="https://stateracontracting.com/blog/renovations-kitchen-cabinets" target="_blank" rel="noopener">kitchen cabinet renovation options</a> and <a href="https://stateracontracting.com/blog/budget-kitchen-renovations-your-2026-alberta-guide" target="_blank" rel="noopener">budget kitchen renovation guide</a> are good places to start.</p>
+<h2>Our view on pantries</h2>
+<blockquote>
+<p>A pantry works when the plan starts from the household, not from a photo. We begin with what you store, how many people cook and where the pantry sits relative to the fridge and the prep counter. Then we check the room: wall locations, wiring, plumbing and what the permit requires.</p>
+<p>We favour pantries that look like the rest of the kitchen. Matching doors, hardware and finishes make the pantry feel designed, not added on. Because design is included with our builds, the pantry is drawn together with the cabinets and layout, so the shelf depths, aisle width and lighting are decided before work begins.</p>
+<p>We also like to keep the homeowner informed every day of the project. A pantry has many small decisions, from shelf spacing to outlet heights, and it is much easier to make them on paper than after the drywall is up.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>FAQ</h2>
+<h3>How big does a walk-in pantry need to be?</h3>
+<p>A practical minimum is about 5 ft by 5 ft, with shelves on two walls and a 36 in aisle. A comfortable size gives you more room for deeper shelves and a wider aisle. To work out your own, add shelf depth, aisle and shelf depth: two 14 in shelves and a 42 in aisle need 70 in, as <a href="https://www.homesandgardens.com/kitchens/how-to-design-a-pantry" rel="nofollow noopener noreferrer" target="_blank">Homes and Gardens</a> calculates.</p>
+<h3>What is the difference between a walk-in pantry and a butler’s pantry?</h3>
+<p>A walk-in pantry is a storage room. A butler’s pantry is a working space between the kitchen and dining area, often with a counter, sink, beverage fridge or extra appliances. The Calgary Herald lists a <a href="https://calgaryherald.com/arts-life/home-garden/keep-stocked-with-a-pantry-that-fits-a-homes-needs/" rel="nofollow noopener noreferrer" target="_blank">bar sink, wine fridge and coffee maker</a> as typical features.</p>
+<h3>How deep should pantry shelves be?</h3>
+<p>Main shelves are commonly 16 to 20 in deep, with the top shelf around 12 in. Smaller items such as spices and cans do better on shallower shelves of 6 to 12 in, so they stay visible. Use drawers or pull-outs for deeper storage low down.</p>
+<h3>Is a walk-in pantry better than a cabinet pantry?</h3>
+<p>It depends on the space. A walk-in suits a room of about 5 by 5 ft or more. If only a tight passage would be left, a full-height pantry cupboard with pull-out hardware can give more practical storage, as designer Eva Lindsell notes in <a href="https://www.homesandgardens.com/kitchens/how-to-design-a-pantry" rel="nofollow noopener noreferrer" target="_blank">Homes and Gardens</a>.</p>
+<h3>Do I need a permit to add a pantry in Calgary?</h3>
+<p>A simple cabinet pantry usually does not, but moving walls or adding plumbing or electrical work can. Permit requirements depend on the scope of the work. We manage permits as part of our renovation projects, so the right approvals are in place before work starts.</p>
+Statera ContractingTalk Through Your Kitchen RenovationShare what you have in mind for a kitchen renovation, and Statera Contracting can discuss its renovation services in Calgary and surrounding areas.SStatera Contracting<a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">Email usstatera.contracting@gmail.com</a><a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.homesandgardens.com/kitchens/how-to-design-a-pantry" rel="nofollow noopener noreferrer" target="_blank">How to Design a Pantry That’s as Beautiful as It Is Functional, Homes and Gardens</a></li>
+<li><a href="https://calgaryherald.com/arts-life/home-garden/keep-stocked-with-a-pantry-that-fits-a-homes-needs/" rel="nofollow noopener noreferrer" target="_blank">Keep stocked with a pantry that fits a home’s needs, Calgary Herald</a></li>
+<li><a href="https://www.moneysense.ca/spend/real-estate/kitchen-design-the-return-of-jeeves/" rel="nofollow noopener noreferrer" target="_blank">Kitchen design: The return of Jeeves, MoneySense</a></li>
+<li><a href="https://www.marthastewart.com/walk-in-pantry-ideas-8769709" rel="nofollow noopener noreferrer" target="_blank">19 Walk-In Pantry Ideas for an Organized, Stylish Space, Martha Stewart</a></li>
+<li><a href="https://www.marthastewart.com/martha-tips-for-pantry-organization-11881285" rel="nofollow noopener noreferrer" target="_blank">How to Clean and Organize Your Pantry, Martha Stewart</a></li>
+<li><a href="https://www.goodhousekeeping.com/home/organizing/g74249475/clever-pantry-organization-ideas/" rel="nofollow noopener noreferrer" target="_blank">32 Clever Pantry Organization Ideas to Steal From Experts, Good Housekeeping</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/open-shelving-kitchen" target="_blank" rel="noopener">Open Shelving in the Kitchen: Sizes, Layouts and What to Plan</a></li>
+<li><a href="https://stateracontracting.com/blog/kitchen-island-size" target="_blank" rel="noopener">Kitchen Island Size: Dimensions, Aisles and Seating Rules</a></li>
+<li><a href="https://stateracontracting.com/blog/average-kitchen-size" target="_blank" rel="noopener">Average Kitchen Size in Canadian Homes: 2026 Guide</a></li>
+<li><a href="https://stateracontracting.com/blog/kitchen-renovation-ideas-for-alberta-homeowners-2026-guide" target="_blank" rel="noopener">Kitchen Renovation Ideas for Alberta Homeowners: 2026 Guide</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
