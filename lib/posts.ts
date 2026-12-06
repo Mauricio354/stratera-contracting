@@ -27132,6 +27132,200 @@ Statera ContractingTalk Through Your Kitchen RenovationShare what you have in mi
       },
     ],
   },
+  {
+    slug: "exterior-facelift-ideas",
+    title: "Exterior Facelift Ideas for Calgary Homes That Hold Up",
+    excerpt: "The exterior facelifts that work best in Calgary change the few things the eye reads first: colour, cladding, the front entry, windows and lighting, using materials that survive hail, wind, dry air and a wide temperature swing.",
+    date: "2026-12-06",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1796092471944_Updated-Calgary-bungalow-with-a-chartreuse-front-door.jpeg",
+    coverAlt: "Exterior Facelift Ideas for Calgary Homes That Hold Up",
+    category: "Industry News",
+    readingTime: "13 min read",
+    metaTitle: "Exterior Facelift Ideas for Calgary Homes That Hold Up",
+    metaDescription: "Exterior facelift ideas for Calgary homes: paint, siding, windows, doors and porches, plus what suits our weather and when a permit is needed.",
+    content: [
+      {
+        type: "html",
+        html: `<p>The exterior facelifts that work best in Calgary change the few things the eye reads first: colour, cladding, the front entry, windows and lighting. They also have to survive hail, wind, dry air and a wide temperature swing. A good plan picks updates that look current and perform in our climate, and it checks permits before the first board comes off. We are a Calgary renovation company, and this is how we would walk a neighbour through the choices.</p>
+Statera ContractingPlan a Calgary Exterior FaceliftStatera Contracting handles exterior work for Calgary homes and nearby communities, connecting your facelift plans with a local renovation company.<a href="https://stateracontracting.com">Visit</a>
+<h2>TL;DR</h2>
+<ul>
+<li>Colour, siding and the front entry give the biggest visible change for the money. A porch or new entry often transforms a plain house.</li>
+<li>In Calgary, pick materials for hail, wind and wildfire resistance as well as looks. The City ranks fibre cement, stucco, steel and brick above standard vinyl.</li>
+<li>Windows and doors are both a style and an energy decision. The City recommends triple-pane windows with a low solar heat gain coefficient.</li>
+<li>Additions always need a building permit, and siding changes can trigger other rules. Check before you commit to a design.</li>
+<li>Keep the character of the house. The best before-and-after examples modernize it rather than hide it.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#start-with-what-the-house-already-has">Start with what the house already has</a></li>
+<li><a href="#paint-and-colour-the-fastest-change">Paint and colour: the fastest change</a></li>
+<li><a href="#siding-where-looks-and-weather-meet">Siding: where looks and weather meet</a></li>
+<li><a href="#windows-and-doors-style-and-efficiency-in-one-decision">Windows and doors: style and efficiency in one decision</a></li>
+<li><a href="#the-entry-porches-awnings-and-the-front-door">The entry: porches, awnings and the front door</a></li>
+<li><a href="#decks-lighting-and-landscaping">Decks, lighting and landscaping</a></li>
+<li><a href="#what-the-before-and-after-photos-do-not-show">What the before-and-after photos do not show</a></li>
+<li><a href="#permits-check-before-you-design">Permits: check before you design</a></li>
+<li><a href="#a-sensible-order-of-work">A sensible order of work</a></li>
+<li><a href="#planning-an-exterior-project-with-us">Planning an exterior project with us</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>Start with what the house already has</h2>
+<p>Before choosing finishes, decide what stays. Most dated exteriors are not bad houses. They have tired colour, worn cladding, small or old windows and an entry that is easy to miss.</p>
+<p>A Calgary example shows the point. A designer featured in a <a href="https://www.domino.com/renovation/mid-century-exterior-renovation-calgary/" rel="nofollow noopener noreferrer" target="_blank">Domino renovation story on a 1959 Calgary bungalow</a> painted the red brick white, added walnut-toned slatted siding, board-and-batten, a circular window, black-framed triple-pane windows and doors, and tiered composite decking. She said keeping the home’s mid-century character was a must, and that painting the brick white made it look less dated straight away. The house looks new, but it is still recognizably that house.</p>
+<p>Walk around yours and sort what you see into three groups:</p>
+<ol>
+<li><strong>Keep and clean or repaint:</strong> sound brick, stucco in good shape, stone, solid trim.</li>
+<li><strong>Replace for performance:</strong> failing siding, leaking or drafty windows, a worn roof, rotting decks.</li>
+<li><strong>Add for impact:</strong> a covered entry, new lighting, a better garage door, fresh landscaping.</li>
+</ol>
+<p>This stops you spending on a showpiece feature while a failing wall sits behind it.</p>
+<h2>Paint and colour: the fastest change</h2>
+<p>Colour is the quickest way to modernize a house. A <a href="https://victoria.modernhomemag.ca/renovations/" rel="nofollow noopener noreferrer" target="_blank">Victoria renovation documented by Modern Home Victoria</a> changed brown cedar to black and offset it with light anodized silver metal finishes. The write-up describes it as a simple change with a dramatic result, helped by a focal entrance.</p>
+<p>A few practical rules for Calgary:</p>
+<ul>
+<li><strong>Use a neutral or deep, natural body colour.</strong> Warm greys, charcoal, off-whites and earthy tones date more slowly than trend colours.</li>
+<li><strong>Make the front door the accent.</strong> Navy, deep green, charcoal or a warm terracotta against a neutral body gives a clear focal point.</li>
+<li><strong>Match the metals.</strong> Black or bronze door hardware, house numbers, light fixtures and the mailbox should look like one set.</li>
+<li><strong>Prepare the surface properly.</strong> Peeling paint, bare wood and cracked caulk need scraping, repair and priming. Paint applied over a poor surface fails early, and our freeze-thaw cycles speed that up.</li>
+</ul>
+<p>Painting brick is a big decision. It is hard to reverse, so make it only when you are sure. If the brick is sound and the colour is the problem, it can modernize a house as it did on that bungalow.</p>
+<h2>Siding: where looks and weather meet</h2>
+<p>New cladding changes a house more than any other single surface, and it is where Calgary’s weather matters most. The City of Calgary’s <a href="https://www.calgary.ca/environment/resources/climate-ready-measures--exterior-walls-and-siding.html" rel="nofollow noopener noreferrer" target="_blank">climate ready exterior walls guidance</a> ranks materials for resilience to wildfire, hail and high wind. Using 2020 cost data, it describes standard vinyl as the cheapest and not recommended, and gives the installed cost of other materials relative to vinyl:</p>
+<table>
+<thead>
+<tr>
+<th>Siding</th>
+<th>Installed cost compared with vinyl (City of Calgary, 2020 cost data)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Standard vinyl</td>
+<td>Baseline, not recommended for resilience</td>
+</tr>
+<tr>
+<td>Fibre cement board</td>
+<td>About 65% more</td>
+</tr>
+<tr>
+<td>Cementitious stucco</td>
+<td>About 70% more</td>
+</tr>
+<tr>
+<td>Steel</td>
+<td>About 100% more</td>
+</tr>
+<tr>
+<td>Brick</td>
+<td>About 195% more</td>
+</tr>
+</tbody>
+</table>
+<p>Those are relative figures from a 2020 data set, so treat them as a way to compare materials, not as a quote. Real prices depend on the size and shape of the house, access, the wall condition underneath and current material costs.</p>
+<p>Fibre cement is a popular middle path: it takes paint well, handles hail and heat, and can be styled as lap, board-and-batten or panel. Our guide to <a href="https://stateracontracting.com/blog/vinyl-vs-fiber-cement" target="_blank" rel="noopener">vinyl versus fibre cement siding</a> goes through the comparison in more detail.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1796092526310_Siding-where-looks-and-weather-meet.jpeg" alt="Siding: where looks and weather meet" /></p>
+<h3>Mixing materials</h3>
+<p>Current Canadian exteriors often combine two or three materials, such as a main cladding with timber-look accents, stone at the base and black metal details. The 1959 bungalow above did exactly this. Keep the mix disciplined: one dominant material, one accent and one trim colour reads as designed. Five materials reads as confused.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1796092553965_Exterior-material-hierarchy-with-cladding-accents-and-trim.jpeg" alt="Exterior material hierarchy with cladding accents and trim" /></p>
+<h3>Do not forget the roof</h3>
+<p>A new roof is part of the facelift because it covers so much of what a street sees. Calgary hail and wind make material choice important, and this overview of durable roofing for heavy snow and wind explains how common materials compare. Choose a roof colour that suits the new siding palette before you order either.</p>
+<h2>Windows and doors: style and efficiency in one decision</h2>
+<p>Bigger windows with slim frames are a strong modernizing move, and black or dark frames pair well with light siding. They are also one of the places a Calgary home loses heat. The City’s <a href="https://www.calgary.ca/content/dam/www/uep/esm/documents/calgary-climate-resilient-home-handbook.pdf" rel="nofollow noopener noreferrer" target="_blank">climate-resilient home handbook</a> says windows, doors and skylights account for up to 25% of a home’s energy loss. It recommends triple-pane windows with a low solar heat gain coefficient (a rating of how much solar heat passes through the glass) and Low-E coatings, a thin coating that reduces heat loss and solar gain by up to 30%. It also says the most efficient ENERGY STAR-certified windows are about 40% more efficient than standard ones.</p>
+<p>The handbook also suggests planting deciduous trees on the south, east and west sides, which shade the house in summer and let sun in during winter.</p>
+<p>A few points to plan around:</p>
+<ul>
+<li><strong>Replacing in the same openings is simpler.</strong> Changing opening sizes affects framing, and on a concrete foundation wall it may need engineering. The City requires a professional engineer’s review for new foundation-wall openings wider than 1.2 m, openings that together exceed 25% of the wall length, or a solid section between openings narrower than either opening. The details are on the City’s <a href="https://www.calgary.ca/development/home-building/additions.html" rel="nofollow noopener noreferrer" target="_blank">additions page</a>.</li>
+<li><strong>Order windows and doors together.</strong> Matching frame colour and hardware makes the whole front look intentional.</li>
+<li><strong>Consider the entry door as the feature.</strong> A solid, well-sealed door in a strong colour does more for the front than most decorative additions.</li>
+</ul>
+<p>The federal Canada Greener Homes Grant, which paid per rough opening for ENERGY STAR windows and doors, has <a href="https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/grants-canadian-homeowners-living-north-grid-communities.html" rel="nofollow noopener noreferrer" target="_blank">closed</a>, so do not budget for it. Our article on <a href="https://stateracontracting.com/blog/home-energy-rebates-alberta" target="_blank" rel="noopener">CEIP, which finances energy upgrades through your property tax</a>, explains an Alberta option to check for current eligibility.</p>
+<h2>The entry: porches, awnings and the front door</h2>
+<p>The entry is where a facelift earns its keep. A covered porch gives a house a clear front, shelter in winter and a place to stand. In a Canadian before-and-after from a <a href="https://thegingerhome.com/before-after-our-small-home-renovation/" rel="nofollow noopener noreferrer" target="_blank">homeowner’s renovation blog</a>, the owners added a covered porch, mudroom and screen room to a 1993 bungalow and replaced windows, doors, siding and decks. They said the porch alone made a huge difference, and they built the deck on 12-ft piles because of frost heaving. That last detail is the Calgary lesson: anything attached to the ground here needs footings designed for frost.</p>
+<p>Smaller entry upgrades also work:</p>
+<ul>
+<li>A custom awning or canopy over the door. A Crescent Heights laneway home profiled in the <a href="https://calgaryherald.com/arts-life/home-garden/the-evolution-of-the-laneway-home/" rel="nofollow noopener noreferrer" target="_blank">Calgary Herald</a> used a knife-edge entry awning as a defining detail.</li>
+<li>Wider steps, new railings and a landing that suits the door.</li>
+<li>Planters, large house numbers and a modern mailbox, which cost little and finish the look.</li>
+</ul>
+<p>If you are considering a real porch, our <a href="https://stateracontracting.com/blog/front-porch-addition-cost-calgary" target="_blank" rel="noopener">Calgary porch addition cost guide</a> covers the range and why permits matter.</p>
+<h2>Decks, lighting and landscaping</h2>
+<p><strong>Decks.</strong> A worn deck drags down a renovated house. Composite and PVC decking resist rot and need less upkeep, and we compare them in <a href="https://stateracontracting.com/blog/pvc-decking-vs-composite" target="_blank" rel="noopener">PVC versus composite decking for Calgary</a>. Tiered decks with a concrete pad, like the one on the bungalow above, also make a yard feel larger.</p>
+<p><strong>Lighting.</strong> Layered exterior lighting at the entry, along paths and on key wall surfaces makes a house look finished after dark, which is when Calgary spends much of the winter. Warm LED fixtures in a matching finish are the usual choice.</p>
+<p><strong>Landscaping.</strong> Trimmed shrubs, fresh mulch, defined beds and a clean walkway complete the work. Plan this last, once heavy construction is done, so machinery does not wreck it.</p>
+<h2>What the before-and-after photos do not show</h2>
+<p>Before-and-after galleries show the finished surface, not the decisions behind it. When you study them, look for these:</p>
+<ul>
+<li><strong>What changed in the structure.</strong> A bigger window or a new porch means framing, footings and sometimes engineering.</li>
+<li><strong>What was hidden.</strong> Rot, old insulation and poor flashing are found when the wall opens.</li>
+<li><strong>What stayed the same.</strong> Most of the best examples keep the roofline and proportions and change the surfaces.</li>
+</ul>
+<p>The Calgary Herald profile above is a useful example of restraint. The architect explored all-white and all-black window frames and rejected them because they undermined the contrast between two volumes. She also noted that white bottle-dash stucco is now rare because few trades still know how to apply it. Both points apply to any facelift: choose finishes your contractor can install well, and choose them for the house in front of you.</p>
+<h2>Permits: check before you design</h2>
+<p>Some facelift work needs no permit, but anything that changes the structure or footprint usually does.</p>
+<ul>
+<li><strong>Additions.</strong> The City of Calgary states that all additions need at least a building permit. A main-floor front addition may avoid a development permit if it extends no more than 1.5 m forward of the original front facade, meets height requirements and is under 40 m². See the City’s <a href="https://www.calgary.ca/development/home-building/additions.html" rel="nofollow noopener noreferrer" target="_blank">additions page</a>.</li>
+<li><strong>Exterior insulation and cladding.</strong> The City’s <a href="https://www.calgary.ca/planning/land-use/online-land-use-bylaw.html?div=3&amp;part=2" rel="nofollow noopener noreferrer" target="_blank">Land Use Bylaw</a> exempts development whose sole purpose is adding exterior insulation and associated cladding from a development permit, as long as the cladding projects no more than 0.3 m into a required setback. Buildings on the City’s inventory of evaluated historic resources are not exempt.</li>
+<li><strong>Setbacks.</strong> A porch or addition that reaches toward a property line can trigger extra approval. Our guides to <a href="https://stateracontracting.com/blog/home-addition-permit-calgary" target="_blank" rel="noopener">setbacks that trigger extra approval</a> and <a href="https://stateracontracting.com/blog/setback-requirements-calgary-additions" target="_blank" rel="noopener">Calgary’s side and rear setback requirements</a> explain how.</li>
+<li><strong>Structural changes.</strong> Moving or opening a load-bearing wall has its own process, covered in our <a href="https://stateracontracting.com/blog/load-bearing-wall-permit-calgary" target="_blank" rel="noopener">load-bearing wall permit checklist</a>.</li>
+</ul>
+<p>When in doubt, confirm with the City before ordering materials. Rules are updated, so use the City’s pages for current requirements.</p>
+<h2>A sensible order of work</h2>
+<p>Exterior projects go smoothly when the sequence is right:</p>
+<ol>
+<li><strong>Decide the scope and the look.</strong> Pick a palette and materials as one set.</li>
+<li><strong>Confirm permits and any engineering.</strong> Do this before ordering long-lead items such as windows.</li>
+<li><strong>Handle the envelope first.</strong> Roof, windows, doors and siding come before paint and decoration.</li>
+<li><strong>Build the entry and decks.</strong> Footings and framing come before finishes.</li>
+<li><strong>Finish with paint, lighting and hardware.</strong></li>
+<li><strong>Landscape last.</strong></li>
+</ol>
+<p>Work outdoors in Calgary is also seasonal. Siding, painting and concrete all depend on temperatures, so plan the schedule with the season in mind and book earlier than you think you need to.</p>
+<blockquote>
+<h2>Our view</h2>
+<p>Most exterior facelifts go wrong in the same place: the design is chosen first and the practical questions come later. A house gets a beautiful siding colour, then the permit needs a setback change, or the windows look right but are not the efficient ones, or the porch footings were not planned for our frost.</p>
+<p>We prefer to work the other way. Our team is family-owned and manages each project directly, we are licensed and insured, and we handle permits and building code compliance as part of the job. Design is included when you build with us, so the look, the permit and the construction are planned together and you talk to the same people every day.</p>
+<p>For a Calgary exterior, that means choosing materials the City itself rates well for hail, wind and wildfire, and building entries and additions that meet code from the start. The result is a house that looks different on day one and still looks good years later.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Planning an exterior project with us</h2>
+<p>If your facelift includes a porch, a front addition or a larger structural change, our <a href="https://stateracontracting.com/services/home-additions-calgary" target="_blank" rel="noopener">home additions service</a> covers design, permit handling and construction under a fixed-price agreement. We work in Calgary and nearby communities including Okotoks, Cochrane and Airdrie. You can also see the full range of what we do on the <a href="https://stateracontracting.com" target="_blank" rel="noopener">Statera Contracting site</a>, and book a consultation to talk through your house.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<p>If you are planning interior work alongside the exterior, our <a href="https://stateracontracting.com/blog/smart-renovations-for-calgary-homes-2026-guide" target="_blank" rel="noopener">Smart renovations for Calgary homes guide</a> helps with the order of projects.</p>
+<h2>FAQ</h2>
+<h3>What gives an exterior the biggest change for the least work?</h3>
+<p>Paint or new cladding colour, a new front door and matching hardware, and better lighting make the largest visible difference. A covered entry goes further but needs construction and possibly a permit.</p>
+<h3>Does a siding change need a permit in Calgary?</h3>
+<p>Not always. The City exempts development whose only purpose is adding exterior insulation and cladding from a development permit, provided the cladding projects no more than 0.3 m into a required setback and the building is not on the historic inventory. Confirm with the City for your property.</p>
+<h3>Which siding suits Calgary best?</h3>
+<p>The City’s guidance rates fibre cement, cementitious stucco, steel and brick as more resilient than standard vinyl against wildfire, hail and high wind. Fibre cement is a common choice because it can be painted and styled in several profiles.</p>
+<h3>Can I modernize without losing my home’s character?</h3>
+<p>Yes. Change surfaces and details rather than proportions: repaint, update the windows and door, add lighting and a modest entry feature. The 1959 Calgary bungalow above kept its mid-century identity while looking new.</p>
+SStatera ContractingTalk Through Your Exterior PlansReach out to discuss your exterior renovation and share what you are considering for your Calgary home or nearby property.<a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">statera.contracting@gmail.com</a>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.domino.com/renovation/mid-century-exterior-renovation-calgary/" rel="nofollow noopener noreferrer" target="_blank">This 1959 Bungalow Got a Sleek Facelift, Domino</a></li>
+<li><a href="https://victoria.modernhomemag.ca/renovations/" rel="nofollow noopener noreferrer" target="_blank">3 Dramatic Exteriors: Before and After, Modern Home Victoria</a></li>
+<li><a href="https://www.calgary.ca/environment/resources/climate-ready-measures--exterior-walls-and-siding.html" rel="nofollow noopener noreferrer" target="_blank">Climate ready measures: Exterior walls and siding, City of Calgary</a></li>
+<li><a href="https://www.calgary.ca/content/dam/www/uep/esm/documents/calgary-climate-resilient-home-handbook.pdf" rel="nofollow noopener noreferrer" target="_blank">Guide for Calgarians: climate-resilient home handbook, City of Calgary</a></li>
+<li><a href="https://www.calgary.ca/development/home-building/additions.html" rel="nofollow noopener noreferrer" target="_blank">Additions, City of Calgary</a></li>
+<li><a href="https://www.calgary.ca/planning/land-use/online-land-use-bylaw.html?div=3&amp;part=2" rel="nofollow noopener noreferrer" target="_blank">Land Use Bylaw 1P2007, City of Calgary</a></li>
+<li><a href="https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/grants-canadian-homeowners-living-north-grid-communities.html" rel="nofollow noopener noreferrer" target="_blank">Canada Greener Homes Grant, Government of Canada</a></li>
+<li><a href="https://calgaryherald.com/arts-life/home-garden/the-evolution-of-the-laneway-home/" rel="nofollow noopener noreferrer" target="_blank">The evolution of the laneway home, Calgary Herald</a></li>
+<li><a href="https://thegingerhome.com/before-after-our-small-home-renovation/" rel="nofollow noopener noreferrer" target="_blank">Before &amp; After: Our Small Home Renovation, The Ginger Home</a></li>
+<li>Which roofing material is more durable against heavy snow and wind</li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/home-renovations-calgary-2026-roadmap" target="_blank" rel="noopener">Home Renovations Calgary 2026 Owner’s Roadmap</a></li>
+<li><a href="https://stateracontracting.com/blog/exterior-entry-lighting" target="_blank" rel="noopener">Exterior Entry Lighting: How to Plan a Front Door That Works After Dark</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
