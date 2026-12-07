@@ -27326,6 +27326,189 @@ SStatera ContractingTalk Through Your Exterior PlansReach out to discuss your ex
       },
     ],
   },
+  {
+    slug: "restaurant-booth-dimensions",
+    title: "Restaurant Booth Dimensions: Standard Sizes and Spacing",
+    excerpt: "A standard restaurant booth has an 18 in seat height, about 22 to 24 in of overall depth for a single booth, a back height of 36 to 48 in, and 24 in of seat length per guest.",
+    date: "2026-12-07",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1796175237116_Facing-restaurant-booths-with-tables-and-aisle.jpeg",
+    coverAlt: "Restaurant Booth Dimensions: Standard Sizes and Spacing",
+    category: "Industry News",
+    readingTime: "13 min read",
+    metaTitle: "Restaurant Booth Dimensions: Standard Sizes and Spacing",
+    metaDescription: "Standard restaurant booth dimensions for seat height, depth, back height and length, plus table widths, aisle clearances and seat counts to plan your layout.",
+    content: [
+      {
+        type: "html",
+        html: `<p>A standard restaurant booth has an 18 in seat height, about 22 to 24 in of overall depth for a single booth, a back height of 36 to 48 in, and 24 in of seat length per guest. Those figures are where every layout starts. What decides whether a booth works in your room is how the depth, the back angle, the table and the aisle fit together, and how the finished seating count holds up against what your plans show. We build restaurant and pub interiors in Calgary and the surrounding area, and this guide gives you the numbers we would want an owner to have before the first drawing is drawn.</p>
+Statera Contractingstateracontracting.comPlan Restaurant Seating That FitsStatera Contracting renovates restaurants and pubs in Calgary and surrounding areas, bringing your booth layout into the wider commercial project.<a href="https://stateracontracting.com/services/commercial-renovation-calgary">Commercial Renovation</a>
+<h2>TL;DR</h2>
+<ul>
+<li>Standard seat height is 18 in (46 cm), with a 30 in (76 cm) table, and 24 in of seat length per guest (<a href="https://banquettehouse.com/guides/restaurant-booth-dimensions/" rel="nofollow noopener noreferrer" target="_blank">Banquette House</a>).</li>
+<li>A single booth runs roughly 22 to 26 in deep and a double (back-to-back) booth roughly 44 to 50 in deep, usually 48 in long for two guests.</li>
+<li>Booths facing each other across 30 in wide tables need 72 in between the centres of the top caps; with 24 in tables, 66 in.</li>
+<li>Plan seats by usable length, not by the catalogue label: a “four-person” booth is not always comfortable for four.</li>
+<li>Booth dimensions are tight to the inch, so they are settled in the drawings before anything is ordered or built.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#standard-restaurant-booth-dimensions-at-a-glance">Standard restaurant booth dimensions at a glance</a></li>
+<li><a href="#single-double-and-larger-booths">Single, double and larger booths</a></li>
+<li><a href="#seat-depth-back-height-and-the-angle-that-links-them">Seat depth, back height and the angle that links them</a></li>
+<li><a href="#table-width-height-and-overlap">Table width, height and overlap</a></li>
+<li><a href="#aisles-and-clearances-around-booths">Aisles and clearances around booths</a></li>
+<li><a href="#how-many-seats-will-your-booths-really-give-you">How many seats will your booths really give you?</a></li>
+<li><a href="#custom-booths-and-why-measuring-first-matters">Custom booths and why measuring first matters</a></li>
+<li><a href="#our-perspective">Our perspective</a></li>
+<li><a href="#plan-your-booths-with-statera">Plan your booths with Statera</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>Standard restaurant booth dimensions at a glance</h2>
+<p>Published figures vary a little by maker, but they cluster tightly. The table below gives the ranges most Canadian and North American suppliers work to, with the source of each line.</p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Typical range</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Seat height</td>
+<td>17 to 19 in, 18 in most common</td>
+<td><a href="https://edenrestaurantsupply.com/pages/restaurant-booths-banquettes" rel="nofollow noopener noreferrer" target="_blank">Eden Restaurant Supply</a></td>
+</tr>
+<tr>
+<td>Usable seat depth</td>
+<td>17 to 19 in</td>
+<td><a href="https://edenrestaurantsupply.com/pages/restaurant-booths-banquettes" rel="nofollow noopener noreferrer" target="_blank">Eden Restaurant Supply</a></td>
+</tr>
+<tr>
+<td>Single booth overall depth</td>
+<td>23½, 24 or 26 in</td>
+<td><a href="https://edenrestaurantsupply.com/pages/restaurant-booths-banquettes" rel="nofollow noopener noreferrer" target="_blank">Eden Restaurant Supply</a></td>
+</tr>
+<tr>
+<td>Double booth overall depth</td>
+<td>44, 45, 46 or 50 in</td>
+<td><a href="https://edenrestaurantsupply.com/pages/restaurant-booths-banquettes" rel="nofollow noopener noreferrer" target="_blank">Eden Restaurant Supply</a></td>
+</tr>
+<tr>
+<td>Back height</td>
+<td>36, 42 or 48 in</td>
+<td><a href="https://banquettehouse.com/guides/restaurant-booth-dimensions/" rel="nofollow noopener noreferrer" target="_blank">Banquette House</a></td>
+</tr>
+<tr>
+<td>Seat length per guest</td>
+<td>24 in (61 cm)</td>
+<td><a href="https://banquettehouse.com/guides/restaurant-booth-dimensions/" rel="nofollow noopener noreferrer" target="_blank">Banquette House</a></td>
+</tr>
+<tr>
+<td>Table height (dining)</td>
+<td>28 to 30 in</td>
+<td><a href="https://www.forrestaurants.ca/2026/09/08/restaurant-booths-for-sale-canada/" rel="nofollow noopener noreferrer" target="_blank">ForRestaurants.ca</a></td>
+</tr>
+</tbody>
+</table>
+<p>One Canadian maker lists its standard single booth at 48 in long, 23 in deep and 40 in high, and its double at 48 in long, 46 in deep and 40 in high, with custom lengths of 24 and 60 in available (<a href="http://restaurantseating.ca/options/standard/" rel="nofollow noopener noreferrer" target="_blank">Restaurant Seating</a>). A Quebec-built commercial booth is listed at 48 in wide, 40 in high and 25.5 in deep (<a href="https://banquettedepot.ca/en/simply-booth/" rel="nofollow noopener noreferrer" target="_blank">Banquette Dépôt</a>). Different builders, same neighbourhood of numbers.</p>
+<p>There is no single published dimensional standard for commercial banquette seating, so these are trade norms rather than a rule (<a href="https://trendcontractfurnishings.com/guides/banquette-booth-dimensions" rel="nofollow noopener noreferrer" target="_blank">Trend Contract Furnishings</a>). That is why the figures in your own plan matter more than any chart.</p>
+<h2>Single, double and larger booths</h2>
+<h3>Single and double booths</h3>
+<p>A single booth is fixed to the wall, with one seat back and one bench. A double booth is two singles back to back, usually freestanding in the room. A common length is 48 in, which seats two comfortably. Common seat lengths in Canadian trade guides are 24, 30, 44, 48 and 60 in, and a booth can be made to any size (<a href="https://www.restaurant-furniture.ca/resources/guides/restaurant-booths-guide" rel="nofollow noopener noreferrer" target="_blank">Restaurant Furniture</a>).</p>
+<p>A typical set of common sizes lists a single booth at 46 in long by 22 in deep for one or two people, and a double at 46 in by 44 in for two to four (<a href="https://www.webstaurantstore.com/guide/1339/guide-to-restaurant-booths.html" rel="nofollow noopener noreferrer" target="_blank">WebstaurantStore</a>). Notice that the double is about twice the single’s depth, so a double booth takes a strip of floor roughly 4 ft wide before any table or aisle is added.</p>
+<h3>Half-circle and three-quarter-circle booths</h3>
+<p>Curved booths are sold as half circles for roughly four to eight guests and three-quarter circles for eight to ten. One catalogue lists a half circle at 46 in by 88 in and a three-quarter circle at 88 in by 88 in (<a href="https://www.webstaurantstore.com/guide/1339/guide-to-restaurant-booths.html" rel="nofollow noopener noreferrer" target="_blank">WebstaurantStore</a>). Another Canadian guide gives 48 in by 90 in by 48 in for both shapes, seating four to six and eight to ten (<a href="https://www.restaurant-furniture.ca/resources/guides/restaurant-booths-guide" rel="nofollow noopener noreferrer" target="_blank">Restaurant Furniture</a>). The difference between two published tables is a reminder: confirm the exact footprint with whoever is building yours.</p>
+<h3>Wall banquettes</h3>
+<p>A wall banquette is a long bench against the wall, paired with loose chairs on the other side of the table. Seat depth is about 18 to 20 in, back height about 36 to 42 in, and about 24 in of width per guest (<a href="https://modernfurnituregallery.ca/blog-banquette-seating-design-guide.html" rel="nofollow noopener noreferrer" target="_blank">Modern Furniture Gallery</a>). Banquettes are the usual answer for a long, narrow room, because one run of seating can serve many tables.</p>
+<h2>Seat depth, back height and the angle that links them</h2>
+<p>Depth and back angle work as a pair. A nearly upright dining back, about 98 degrees off the seat, suits roughly 18 to 19 in of usable depth. A relaxed lounge back at 102 to 105 degrees needs 20 in or more. Mixing them makes guests perch on the front edge or slide down the seat (<a href="https://trendcontractfurnishings.com/guides/banquette-booth-dimensions" rel="nofollow noopener noreferrer" target="_blank">Trend Contract Furnishings</a>).</p>
+<p>This is why restaurant booths are shallower than a lounge sofa. At a dining table, guests sit upright and lean a little forward, so a seat 22 in deep or more pushes them away from the table and wears the seat front faster (<a href="https://banquettehouse.com/guides/restaurant-booth-dimensions/" rel="nofollow noopener noreferrer" target="_blank">Banquette House</a>).</p>
+<p>Back height is a design decision, not just a measurement:</p>
+<ul>
+<li><strong>36 in</strong> keeps the room open and bright, suited to casual dining.</li>
+<li><strong>42 in</strong> is the usual privacy height: seated guests cannot see over it, but servers can still see the room.</li>
+<li><strong>48 in and up</strong> creates a room within a room, as in a steakhouse or date-night concept, and blocks more noise between tables.</li>
+</ul>
+<p>The room’s concept, then, should set the back height. A busy pub that wants energy across the floor and a quiet bistro that sells privacy should not order the same booth.</p>
+<h2>Table width, height and overlap</h2>
+<p>Standard dining table height with a booth is 28 to 30 in against an 18 in seat. Counter-height and bar-height booths use taller tables and seats, so the table and seat must always be chosen together.</p>
+<p>On width, 24 in is the minimum for a single diner, 30 in is standard, and families sharing platters should consider 36 in. A 24 in table with a pedestal column leaves only 10.5 in for a guest’s feet, so a cantilever base is recommended for narrow booth tables (<a href="https://www.millenniumseating.com/help/The-WHY-and-HOW-of-Booths" rel="nofollow noopener noreferrer" target="_blank">Millennium Seating</a>).</p>
+<p>The spacing between facing booths follows from the table. With 30 in tables, facing booths need 72 in centre to centre of the top caps. With 24 in tables, 66 in (<a href="https://www.millenniumseating.com/help/The-WHY-and-HOW-of-Booths" rel="nofollow noopener noreferrer" target="_blank">Millennium Seating</a>). A standard layout also lines the table edge up with the outer edge of the seat, leaving 16 to 18 in of usable seating depth (<a href="https://www.webstaurantstore.com/guide/1339/guide-to-restaurant-booths.html" rel="nofollow noopener noreferrer" target="_blank">WebstaurantStore</a>).</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1796175301919_Plan-comparison-of-booth-spacing-and-table-widths.jpeg" alt="Plan comparison of booth spacing and table widths" /></p>
+<p>Worked example: two facing booths with 30 in tables need 72 in between top-cap centres. That is 6 ft of floor from one booth’s table to the other’s, before the aisle behind each booth is counted.</p>
+<h2>Aisles and clearances around booths</h2>
+<p>Booths seem compact until you add the space people need to reach them. Trade guides give these planning figures:</p>
+<ul>
+<li>18 in of chair push-back from the table edge, and about 42 in edge to edge where chairs sit back to back (<a href="https://revivalfurniturestudio.com/guides/restaurant-planning-guide/" rel="nofollow noopener noreferrer" target="_blank">Revival Furniture Studio</a>).</li>
+<li>36 to 44 in for secondary service aisles and 48 to 60 in for main traffic aisles (same guide).</li>
+<li>A Canadian layout guide suggests 1.5 m (60 in) for main guest aisles and 0.9 m (36 in) for service aisles and wheelchair-accessible paths (<a href="https://www.voguedecor.com/blog/restaurant-furniture/restaurant-layout-that-maximizes-space" rel="nofollow noopener noreferrer" target="_blank">Vogue Decor</a>).</li>
+</ul>
+<p>Some of these are comfort figures and some are code figures, and they are not interchangeable. The 36 in accessible-route width, for example, applies in specific ways and is not the answer for every aisle in the restaurant (<a href="https://edenrestaurantsupply.com/pages/restaurant-booths-banquettes" rel="nofollow noopener noreferrer" target="_blank">Eden Restaurant Supply</a>). In British Columbia the accessible route to accessible seats is 1,000 mm and the fire code asks for 1,400 mm between back-to-back rows of tables (<a href="https://ombahome.com/en-us/pages/commercial-furniture-dimensions" rel="nofollow noopener noreferrer" target="_blank">Omba</a>). Alberta has its own requirements, and we cover the local side in our guide to <a href="https://stateracontracting.com/blog/barrier-free-requirements-alberta" target="_blank" rel="noopener">barrier-free requirements in Alberta</a>.</p>
+<p>Treat clearance numbers as hard minimums, not a starting point to squeeze down from. One guide cites hospitality research linking tightly packed tables to fewer return visits even when guests rate the food well (<a href="https://www.superiorseating.com/design-specs-center" rel="nofollow noopener noreferrer" target="_blank">Superior Seating</a>).</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1796175270656_Aisles-and-clearances-around-booths.jpeg" alt="Aisles and clearances around booths" /></p>
+<h2>How many seats will your booths really give you?</h2>
+<p>Booths pack guests in more efficiently than loose tables and chairs. One guide suggests about 8 sq ft per person for booths including aisle allowance, against 12 to 15 sq ft per cover for chairs in a full-service restaurant (<a href="https://www.superiorseating.com/design-specs-center" rel="nofollow noopener noreferrer" target="_blank">Superior Seating</a>). For net dining area, a planning guide offers 11 to 14 sq ft per guest for fast casual, 15 to 18 for casual dining, and 18 to 20 or more for fine dining (<a href="https://revivalfurniturestudio.com/guides/restaurant-planning-guide/" rel="nofollow noopener noreferrer" target="_blank">Revival Furniture Studio</a>).</p>
+<p>Count seats honestly. Divide usable bench length by 24 in per guest. Capacity can mean the maker’s label, the building-code occupant count, or the number of guests who can actually sit comfortably, and the three need not match. Tight corners and curved transitions should not be counted as full independent places (<a href="https://edenrestaurantsupply.com/pages/restaurant-booths-banquettes" rel="nofollow noopener noreferrer" target="_blank">Eden Restaurant Supply</a>). For occupant load, the U.S. model code counts one occupant per 24 in of booth seating length, but that is a code count, not a comfort spec (same source).</p>
+<p>An L-shaped banquette is a good example. On a 96 in by 72 in L, the real count is six seats, not seven, because the corner is shared. The two seats beside the corner are more comfortable at 27 to 30 in than at 24 in. The number of seats also feeds into other approvals; our guide to <a href="https://stateracontracting.com/blog/restaurant-washroom-requirements-calgary" target="_blank" rel="noopener">restaurant washroom requirements in Calgary</a> shows how seat count drives washroom permits.</p>
+<h2>Custom booths and why measuring first matters</h2>
+<p>Booths leave little margin for error. Unlike a table, a booth has to be ordered to exact dimensions (<a href="https://www.restaurantfurnitureplus.com/pages/booths" rel="nofollow noopener noreferrer" target="_blank">Restaurant Furniture Plus</a>). Walls that are out of square, a floor that slopes, a column or a radiator can all change the length of a run by an inch or two, and that inch matters when the seating is fixed in place.</p>
+<p>That is where custom seating earns its place. A built-in banquette can follow a curved wall or tuck around a column, which off-the-shelf units cannot. If you are coordinating custom seating with flooring, electrical, millwork and inspections on one commercial fit-out, a clear system for <a href="https://brcks.io/sectors/commercial-fitout" target="_blank" rel="nofollow noopener noreferrer">commercial fit-out project management</a> keeps measurements, changes and approvals in one record.</p>
+<p>If you are still shaping the concept, our <a href="https://stateracontracting.com/blog/restaurant-design-trends" target="_blank" rel="noopener">restaurant design trends</a> guide covers what Canadian operators are choosing, and our list of <a href="https://stateracontracting.com/blog/restaurant-layout-mistakes" target="_blank" rel="noopener">restaurant layout mistakes</a> shows what trips up permit reviews.</p>
+<h2>Our perspective</h2>
+<blockquote>
+<p>Owners often arrive with a seat count in mind and a booth catalogue in hand. We start from the other end: the room, the concept and the aisles. A booth that is two inches too deep or a run that is one seat too long shows up every service for years, so we draw it first.</p>
+<p>Our approach to a restaurant or pub renovation is design and build together. Design is included with our builds, and we manage permits and code compliance as part of the project, so seating dimensions, accessibility paths and inspections are settled in the same plan. We are a family-owned team, licensed and insured, and we communicate daily during the work, which means a measurement question gets answered the same week, not after the seating has been made.</p>
+<p>Our advice is to decide the back height from your concept, the seat depth from how long guests will stay, and the seat count from the honest 24 inches per guest. Then let the plan carry those choices through to the finished room.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Plan your booths with Statera</h2>
+<p>If you are renovating or opening a restaurant, pub or bar in Calgary, Airdrie, Cochrane or Okotoks, our <a href="https://stateracontracting.com/services/commercial-renovation-calgary" target="_blank" rel="noopener">commercial renovation service</a> covers restaurant, office, retail and franchise build-outs, with fixed-price agreements. We take your seating plan from first sketch through permits to the finished room, so the booths you choose fit the space you actually have.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<p>For budget and schedule context, see our guides to <a href="https://stateracontracting.com/blog/restaurant-renovation-cost-calgary" target="_blank" rel="noopener">restaurant renovation costs in Calgary</a> and the <a href="https://stateracontracting.com/blog/restaurant-renovation-timeline" target="_blank" rel="noopener">restaurant renovation timeline</a>. When you are ready to talk through your layout, <a href="https://stateracontracting.com" target="_blank" rel="noopener">contact us through our site</a>.</p>
+<h2>FAQ</h2>
+<h3>What is the standard size of a restaurant booth?</h3>
+<p>Most single booths are about 48 in long, 23 to 26 in deep and 36 to 42 in high, with an 18 in seat height. Double booths are about 48 in long and 44 to 50 in deep. Custom lengths such as 24 and 60 in are common (<a href="http://restaurantseating.ca/options/standard/" rel="nofollow noopener noreferrer" target="_blank">Restaurant Seating</a>).</p>
+<h3>How wide should a booth table be?</h3>
+<p>A 30 in table is the standard width, and 24 in is the minimum for one diner. Families sharing platters do better with 36 in. Narrow tables should have cantilever bases to leave room for feet (<a href="https://www.millenniumseating.com/help/The-WHY-and-HOW-of-Booths" rel="nofollow noopener noreferrer" target="_blank">Millennium Seating</a>).</p>
+<h3>How much space does each guest need on a banquette?</h3>
+<p>Plan on 24 in of seat length per guest. Some guides allow 22 to 24 in for commercial planning, but 24 in is the safer figure for comfort (<a href="https://trendcontractfurnishings.com/guides/banquette-booth-dimensions" rel="nofollow noopener noreferrer" target="_blank">Trend Contract Furnishings</a>). Shared corners should be counted as one seat lost.</p>
+<h3>What back height should I choose?</h3>
+<p>Choose 36 in for an open, bright room, 42 in for privacy with a clear view for servers, and 48 in or more for a more enclosed feel and less noise between tables (<a href="https://banquettehouse.com/guides/restaurant-booth-dimensions/" rel="nofollow noopener noreferrer" target="_blank">Banquette House</a>).</p>
+<h3>Do I need a permit to install booths?</h3>
+<p>Fixed seating affects occupant load, accessible routes and exits, so it should be part of the plan reviewed for your renovation. We handle permit management for our commercial projects, and you can start with our <a href="https://stateracontracting.com/blog/tenant-improvement-calgary" target="_blank" rel="noopener">tenant improvement guide</a>.</p>
+Statera ContractingDiscuss Your Restaurant RenovationContact Statera Contracting to discuss your restaurant or pub renovation project in Calgary and the surrounding area.Statera Contracting<a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">Email us at statera.contracting@gmail.com</a><a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a>
+<h2>Sources</h2>
+<ul>
+<li><a href="http://restaurantseating.ca/options/standard/" rel="nofollow noopener noreferrer" target="_blank">Standard Booth, Restaurant Seating</a></li>
+<li><a href="https://banquettedepot.ca/en/simply-booth/" rel="nofollow noopener noreferrer" target="_blank">Simply booth, Banquette Dépôt</a></li>
+<li><a href="https://www.forrestaurants.ca/2026/09/08/restaurant-booths-for-sale-canada/" rel="nofollow noopener noreferrer" target="_blank">Restaurant Booths Canada, ForRestaurants.ca</a></li>
+<li><a href="https://www.restaurant-furniture.ca/resources/guides/restaurant-booths-guide" rel="nofollow noopener noreferrer" target="_blank">Restaurant Booths Guide, Restaurant Furniture</a></li>
+<li><a href="https://www.webstaurantstore.com/guide/1339/guide-to-restaurant-booths.html" rel="nofollow noopener noreferrer" target="_blank">Restaurant Booths Shopping Guide, WebstaurantStore</a></li>
+<li><a href="https://banquettehouse.com/guides/restaurant-booth-dimensions/" rel="nofollow noopener noreferrer" target="_blank">Restaurant Booth Dimensions, Banquette House</a></li>
+<li><a href="https://trendcontractfurnishings.com/guides/banquette-booth-dimensions" rel="nofollow noopener noreferrer" target="_blank">Banquette &amp; Booth Dimensions, Trend Contract Furnishings</a></li>
+<li><a href="https://modernfurnituregallery.ca/blog-banquette-seating-design-guide.html" rel="nofollow noopener noreferrer" target="_blank">Banquette Seating Design Guide, Modern Furniture Gallery</a></li>
+<li><a href="https://www.millenniumseating.com/help/The-WHY-and-HOW-of-Booths" rel="nofollow noopener noreferrer" target="_blank">The WHY and HOW of Booths, Millennium Seating</a></li>
+<li><a href="https://www.restaurantfurnitureplus.com/pages/booths" rel="nofollow noopener noreferrer" target="_blank">Booths, Restaurant Furniture Plus</a></li>
+<li><a href="https://edenrestaurantsupply.com/pages/restaurant-booths-banquettes" rel="nofollow noopener noreferrer" target="_blank">Choosing Booths &amp; Banquettes, Eden Restaurant Supply</a></li>
+<li><a href="https://revivalfurniturestudio.com/guides/restaurant-planning-guide/" rel="nofollow noopener noreferrer" target="_blank">Restaurant Furniture Planning Guide, Revival</a></li>
+<li><a href="https://www.voguedecor.com/blog/restaurant-furniture/restaurant-layout-that-maximizes-space" rel="nofollow noopener noreferrer" target="_blank">Restaurant Layout Guide, Vogue Decor</a></li>
+<li><a href="https://ombahome.com/en-us/pages/commercial-furniture-dimensions" rel="nofollow noopener noreferrer" target="_blank">Commercial Furniture Dimensions, Omba</a></li>
+<li><a href="https://www.superiorseating.com/design-specs-center" rel="nofollow noopener noreferrer" target="_blank">Restaurant Seating Layout &amp; Dimensions Guide, Superior Seating</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/restaurant-design-trends" target="_blank" rel="noopener">Restaurant Design Trends 2026: A Practical Guide for Canadian Operators</a></li>
+<li><a href="https://stateracontracting.com/blog/restaurant-layout-mistakes" target="_blank" rel="noopener">10 Restaurant Layout Mistakes Calgary Owners Must Fix to Pass Permits</a></li>
+<li><a href="https://stateracontracting.com/blog/restaurant-washroom-requirements-calgary" target="_blank" rel="noopener">Get Calgary Restaurant Washroom Permits: 1 Washroom for 10 Seats</a></li>
+</ul>
+
+`,
+      },
+    ],
+  },
 ];
 
 

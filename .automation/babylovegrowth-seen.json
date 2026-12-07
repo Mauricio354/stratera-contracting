@@ -134,5 +134,6 @@
   "1388264": { "status": "published", "publishedAt": "2026-12-04" },
   "1393177": { "status": "published", "publishedAt": "2026-12-05" },
   "1397534": { "status": "published", "publishedAt": "2026-12-06" },
-  "1401535": { "status": "queued", "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-04 + 3 days = 2026-12-07, estimated, not screenshot-confirmed; queued behind 1393177 (est. 2026-12-05) and 1397534 (est. 2026-12-06); today's slot (2026-12-04) used by 1388264" }
+  "1401535": { "status": "published", "publishedAt": "2026-12-07" },
+  "1415915": { "status": "queued", "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-07 + 3 days = 2026-12-10, estimated, not screenshot-confirmed; today's slot (2026-12-07) used by 1401535" }
 }
