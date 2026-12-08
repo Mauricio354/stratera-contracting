@@ -8,9 +8,16 @@ const nextConfig: NextConfig = {
     deviceSizes: [640, 828, 1200, 1920],
     imageSizes: [256, 384],
     remotePatterns: [
-      { protocol: "https", hostname: "media.babylovegrowth.ai", pathname: "/blog-images/**" },
-      // BabyLoveGrowth article images: retain legacy storage and the new media host.
+      // BabyLoveGrowth rotates the CDN it serves article images from, and older
+      // posts keep whichever URL they were published with, so every host they have
+      // ever used has to stay listed here, oldest first. A host that is missing
+      // makes next/image reject the URL with a 400 and the post renders a
+      // broken-image box even though the image itself loads fine directly.
+      // Seen so far: supabase storage (original), media.babylovegrowth.ai from
+      // 2026-07, media.ai-fast-cdn.com from 2026-11-29.
       { protocol: "https", hostname: "csuxjmfbwmkxiegfpljm.supabase.co" },
+      { protocol: "https", hostname: "media.babylovegrowth.ai", pathname: "/blog-images/**" },
+      { protocol: "https", hostname: "media.ai-fast-cdn.com", pathname: "/blog-images/**" },
     ],
   },
   async headers() {
