@@ -1,554 +1,140 @@
 {
-  "598354": {
-    "status": "published",
-    "publishedAt": "2026-07-14"
-  },
-  "601357": {
-    "status": "published",
-    "publishedAt": "2026-07-15"
-  },
-  "599310": {
-    "status": "published",
-    "publishedAt": "2026-07-15"
-  },
-  "596857": {
-    "status": "published",
-    "publishedAt": "2026-07-16"
-  },
-  "599332": {
-    "status": "published",
-    "publishedAt": "2026-08-06"
-  },
-  "603297": {
-    "status": "published",
-    "publishedAt": "2026-07-16"
-  },
-  "599284": {
-    "status": "published",
-    "publishedAt": "2026-07-16"
-  },
-  "575333": {
-    "status": "published",
-    "publishedAt": "2026-08-06"
-  },
-  "569352": {
-    "status": "published",
-    "publishedAt": "2026-08-06"
-  },
-  "606883": {
-    "status": "published",
-    "publishedAt": "2026-07-19"
-  },
-  "599450": {
-    "status": "published",
-    "publishedAt": "2026-07-17"
-  },
-  "569349": {
-    "status": "published",
-    "publishedAt": "2026-07-18"
-  },
-  "610773": {
-    "status": "published",
-    "publishedAt": "2026-07-20"
-  },
-  "616468": {
-    "status": "published",
-    "publishedAt": "2026-07-21"
-  },
-  "619767": {
-    "status": "published",
-    "publishedAt": "2026-07-22"
-  },
-  "623886": {
-    "status": "published",
-    "publishedAt": "2026-07-23"
-  },
-  "629269": {
-    "status": "published",
-    "publishedAt": "2026-07-24"
-  },
-  "632712": {
-    "status": "published",
-    "publishedAt": "2026-07-25"
-  },
-  "636737": {
-    "status": "published",
-    "publishedAt": "2026-07-26"
-  },
-  "640573": {
-    "status": "published",
-    "publishedAt": "2026-07-27"
-  },
-  "644285": {
-    "status": "published",
-    "publishedAt": "2026-07-28"
-  },
-  "648016": {
-    "status": "published",
-    "publishedAt": "2026-07-29"
-  },
-  "653335": {
-    "status": "published",
-    "publishedAt": "2026-07-30"
-  },
-  "657155": {
-    "status": "published",
-    "publishedAt": "2026-07-31"
-  },
-  "661401": {
-    "status": "published",
-    "publishedAt": "2026-08-04"
-  },
-  "665187": {
-    "status": "published",
-    "publishedAt": "2026-08-01"
-  },
-  "669295": {
-    "status": "published",
-    "publishedAt": "2026-08-05"
-  },
-  "672781": {
-    "status": "published",
-    "publishedAt": "2026-08-06"
-  },
-  "676654": {
-    "status": "published",
-    "publishedAt": "2026-08-03"
-  },
-  "681677": {
-    "status": "published",
-    "publishedAt": "2026-08-06"
-  },
-  "684845": {
-    "status": "published",
-    "publishedAt": "2026-08-07"
-  },
-  "689705": {
-    "status": "published",
-    "publishedAt": "2026-08-08"
-  },
-  "691592": {
-    "status": "published",
-    "publishedAt": "2026-08-09"
-  },
-  "695962": {
-    "status": "published",
-    "publishedAt": "2026-08-11"
-  },
-  "699607": {
-    "status": "published",
-    "publishedAt": "2026-08-11"
-  },
-  "702785": {
-    "status": "published",
-    "publishedAt": "2026-08-12"
-  },
-  "709247": {
-    "status": "published",
-    "publishedAt": "2026-08-13"
-  },
-  "715854": {
-    "status": "published",
-    "publishedAt": "2026-08-14"
-  },
-  "720570": {
-    "status": "published",
-    "publishedAt": "2026-08-15"
-  },
-  "723830": {
-    "status": "published",
-    "publishedAt": "2026-08-16"
-  },
-  "728198": {
-    "status": "published",
-    "publishedAt": "2026-08-17"
-  },
-  "733063": {
-    "status": "published",
-    "publishedAt": "2026-08-18"
-  },
-  "736845": {
-    "status": "published",
-    "publishedAt": "2026-08-20"
-  },
-  "738878": {
-    "status": "published",
-    "publishedAt": "2026-08-21"
-  },
-  "742213": {
-    "status": "published",
-    "publishedAt": "2026-08-22"
-  },
-  "752893": {
-    "status": "published",
-    "publishedAt": "2026-08-23"
-  },
-  "756307": {
-    "status": "published",
-    "publishedAt": "2026-08-24"
-  },
-  "758660": {
-    "status": "published",
-    "publishedAt": "2026-08-25"
-  },
-  "761066": {
-    "status": "published",
-    "publishedAt": "2026-08-26"
-  },
-  "764700": {
-    "status": "published",
-    "publishedAt": "2026-08-27"
-  },
-  "769189": {
-    "status": "published",
-    "publishedAt": "2026-08-28"
-  },
-  "771439": {
-    "status": "published",
-    "publishedAt": "2026-08-29"
-  },
-  "778693": {
-    "status": "published",
-    "publishedAt": "2026-08-30"
-  },
-  "780201": {
-    "status": "published",
-    "publishedAt": "2026-08-31"
-  },
-  "786842": {
-    "status": "published",
-    "publishedAt": "2026-09-01"
-  },
-  "789962": {
-    "status": "published",
-    "publishedAt": "2026-09-02"
-  },
-  "794297": {
-    "status": "published",
-    "publishedAt": "2026-09-03"
-  },
-  "798003": {
-    "status": "published",
-    "publishedAt": "2026-09-04"
-  },
-  "804560": {
-    "status": "published",
-    "publishedAt": "2026-09-05"
-  },
-  "807863": {
-    "status": "published",
-    "publishedAt": "2026-09-06"
-  },
-  "815095": {
-    "status": "published",
-    "publishedAt": "2026-09-08"
-  },
-  "815914": {
-    "status": "published",
-    "publishedAt": "2026-09-09"
-  },
-  "820654": {
-    "status": "published",
-    "publishedAt": "2026-09-10"
-  },
-  "825738": {
-    "status": "published",
-    "publishedAt": "2026-09-11"
-  },
-  "830096": {
-    "status": "published",
-    "publishedAt": "2026-09-12"
-  },
-  "834358": {
-    "status": "published",
-    "publishedAt": "2026-09-13"
-  },
-  "838396": {
-    "status": "published",
-    "publishedAt": "2026-09-14"
-  },
-  "844837": {
-    "status": "published",
-    "publishedAt": "2026-09-15"
-  },
-  "848843": {
-    "status": "published",
-    "publishedAt": "2026-09-16"
-  },
-  "853109": {
-    "status": "published",
-    "publishedAt": "2026-09-17"
-  },
-  "859580": {
-    "status": "published",
-    "publishedAt": "2026-09-18"
-  },
-  "862636": {
-    "status": "published",
-    "publishedAt": "2026-09-19"
-  },
-  "873956": {
-    "status": "published",
-    "publishedAt": "2026-09-22"
-  },
-  "876427": {
-    "status": "published",
-    "publishedAt": "2026-09-23"
-  },
-  "880073": {
-    "status": "published",
-    "publishedAt": "2026-09-24"
-  },
-  "884135": {
-    "status": "published",
-    "publishedAt": "2026-09-25"
-  },
-  "888174": {
-    "status": "published",
-    "publishedAt": "2026-09-26"
-  },
-  "899987": {
-    "status": "published",
-    "publishedAt": "2026-09-29"
-  },
-  "903222": {
-    "status": "published",
-    "publishedAt": "2026-09-30"
-  },
-  "906674": {
-    "status": "published",
-    "publishedAt": "2026-10-01"
-  },
-  "911065": {
-    "status": "published",
-    "publishedAt": "2026-10-02"
-  },
-  "915159": {
-    "status": "published",
-    "publishedAt": "2026-10-03"
-  },
-  "923342": {
-    "status": "published",
-    "publishedAt": "2026-10-05"
-  },
-  "927137": {
-    "status": "published",
-    "publishedAt": "2026-10-06"
-  },
-  "931220": {
-    "status": "published",
-    "publishedAt": "2026-10-07"
-  },
-  "935123": {
-    "status": "published",
-    "publishedAt": "2026-10-08"
-  },
-  "939187": {
-    "status": "published",
-    "publishedAt": "2026-10-09"
-  },
-  "943265": {
-    "status": "published",
-    "publishedAt": "2026-10-10"
-  },
-  "947336": {
-    "status": "published",
-    "publishedAt": "2026-10-11"
-  },
-  "951160": {
-    "status": "published",
-    "publishedAt": "2026-10-12"
-  },
-  "955060": {
-    "status": "published",
-    "publishedAt": "2026-10-13"
-  },
-  "959117": {
-    "status": "published",
-    "publishedAt": "2026-10-14"
-  },
-  "963141": {
-    "status": "published",
-    "publishedAt": "2026-10-15"
-  },
-  "970128": {
-    "status": "published",
-    "publishedAt": "2026-10-16"
-  },
-  "974661": {
-    "status": "published",
-    "publishedAt": "2026-10-17"
-  },
-  "978645": {
-    "status": "published",
-    "publishedAt": "2026-10-18"
-  },
-  "981369": {
-    "status": "published",
-    "publishedAt": "2026-10-21"
-  },
-  "986437": {
-    "status": "published",
-    "publishedAt": "2026-10-22"
-  },
-  "990323": {
-    "status": "published",
-    "publishedAt": "2026-10-23"
-  },
-  "993814": {
-    "status": "published",
-    "publishedAt": "2026-10-24"
-  },
-  "997143": {
-    "status": "published",
-    "publishedAt": "2026-10-25"
-  },
-  "1001832": {
-    "status": "published",
-    "publishedAt": "2026-10-26"
-  },
-  "1005594": {
-    "status": "published",
-    "publishedAt": "2026-10-27"
-  },
-  "1009196": {
-    "status": "published",
-    "publishedAt": "2026-10-28"
-  },
-  "1014259": {
-    "status": "published",
-    "publishedAt": "2026-10-29"
-  },
-  "1017793": {
-    "status": "published",
-    "publishedAt": "2026-10-30"
-  },
-  "1020925": {
-    "status": "published",
-    "publishedAt": "2026-10-31"
-  },
-  "1024625": {
-    "status": "published",
-    "publishedAt": "2026-11-01"
-  },
-  "1027134": {
-    "status": "published",
-    "publishedAt": "2026-11-02"
-  },
-  "1032311": {
-    "status": "published",
-    "publishedAt": "2026-11-03"
-  },
-  "1038805": {
-    "status": "published",
-    "publishedAt": "2026-11-04"
-  },
-  "1043051": {
-    "status": "published",
-    "publishedAt": "2026-11-05"
-  },
-  "1047393": {
-    "status": "published",
-    "publishedAt": "2026-11-06"
-  },
-  "1049425": {
-    "status": "published",
-    "publishedAt": "2026-11-07"
-  },
-  "1056192": {
-    "status": "published",
-    "publishedAt": "2026-11-08"
-  },
-  "1060805": {
-    "status": "published",
-    "publishedAt": "2026-11-09"
-  },
-  "1071247": {
-    "status": "published",
-    "publishedAt": "2026-11-12"
-  },
-  "1075926": {
-    "status": "published",
-    "publishedAt": "2026-11-13"
-  },
-  "1081376": {
-    "status": "published",
-    "publishedAt": "2026-11-14"
-  },
-  "1084985": {
-    "status": "published",
-    "publishedAt": "2026-11-15"
-  },
-  "1089369": {
-    "status": "published",
-    "publishedAt": "2026-11-16"
-  },
-  "1103881": {
-    "status": "published",
-    "publishedAt": "2026-11-19"
-  },
-  "1111355": {
-    "status": "published",
-    "publishedAt": "2026-11-20"
-  },
-  "1113502": {
-    "status": "published",
-    "publishedAt": "2026-11-21"
-  },
-  "1118280": {
-    "status": "published",
-    "publishedAt": "2026-11-22"
-  },
-  "1122807": {
-    "status": "published",
-    "publishedAt": "2026-11-23"
-  },
-  "1178732": {
-    "status": "published",
-    "publishedAt": "2026-11-26"
-  },
-  "1225508": {
-    "status": "published",
-    "publishedAt": "2026-11-27"
-  },
-  "1273226": {
-    "status": "published",
-    "publishedAt": "2026-11-28"
-  },
-  "1321036": {
-    "status": "published",
-    "publishedAt": "2026-11-29"
-  },
-  "1368482": {
-    "status": "published",
-    "publishedAt": "2026-11-30"
-  },
-  "1383301": {
-    "status": "published",
-    "publishedAt": "2026-12-03"
-  },
-  "1388264": {
-    "status": "published",
-    "publishedAt": "2026-12-04"
-  },
-  "1393177": {
-    "status": "published",
-    "publishedAt": "2026-12-05"
-  },
-  "1397534": {
-    "status": "published",
-    "publishedAt": "2026-12-06"
-  },
-  "1401535": {
-    "status": "published",
-    "publishedAt": "2026-12-07"
-  },
-  "1415915": {
-    "status": "queued",
-    "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-07 + 3 days = 2026-12-10, estimated, not screenshot-confirmed; today's slot (2026-12-07) used by 1401535"
-  },
-  "1420413": {
-    "status": "queued",
-    "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-08 + 3 days = 2026-12-11, estimated, not screenshot-confirmed; today's slot (2026-12-08) still free but no article is due today (1415915 est. 2026-12-10)"
-  }
+  "598354": { "status": "published", "publishedAt": "2026-07-14" },
+  "601357": { "status": "published", "publishedAt": "2026-07-15" },
+  "599310": { "status": "published", "publishedAt": "2026-07-15" },
+  "596857": { "status": "published", "publishedAt": "2026-07-16" },
+  "599332": { "status": "published", "publishedAt": "2026-08-06" },
+  "603297": { "status": "published", "publishedAt": "2026-07-16" },
+  "599284": { "status": "published", "publishedAt": "2026-07-16" },
+  "575333": { "status": "published", "publishedAt": "2026-08-06" },
+  "569352": { "status": "published", "publishedAt": "2026-08-06" },
+  "606883": { "status": "published", "publishedAt": "2026-07-19" },
+  "599450": { "status": "published", "publishedAt": "2026-07-17" },
+  "569349": { "status": "published", "publishedAt": "2026-07-18" },
+  "610773": { "status": "published", "publishedAt": "2026-07-20" },
+  "616468": { "status": "published", "publishedAt": "2026-07-21" },
+  "619767": { "status": "published", "publishedAt": "2026-07-22" },
+  "623886": { "status": "published", "publishedAt": "2026-07-23" },
+  "629269": { "status": "published", "publishedAt": "2026-07-24" },
+  "632712": { "status": "published", "publishedAt": "2026-07-25" },
+  "636737": { "status": "published", "publishedAt": "2026-07-26" },
+  "640573": { "status": "published", "publishedAt": "2026-07-27" },
+  "644285": { "status": "published", "publishedAt": "2026-07-28" },
+  "648016": { "status": "published", "publishedAt": "2026-07-29" },
+  "653335": { "status": "published", "publishedAt": "2026-07-30" },
+  "657155": { "status": "published", "publishedAt": "2026-07-31" },
+  "661401": { "status": "published", "publishedAt": "2026-08-04" },
+  "665187": { "status": "published", "publishedAt": "2026-08-01" },
+  "669295": { "status": "published", "publishedAt": "2026-08-05" },
+  "672781": { "status": "published", "publishedAt": "2026-08-06" },
+  "676654": { "status": "published", "publishedAt": "2026-08-03" },
+  "681677": { "status": "published", "publishedAt": "2026-08-06" },
+  "684845": { "status": "published", "publishedAt": "2026-08-07" },
+  "689705": { "status": "published", "publishedAt": "2026-08-08" },
+  "691592": { "status": "published", "publishedAt": "2026-08-09" },
+  "695962": { "status": "published", "publishedAt": "2026-08-11" },
+  "699607": { "status": "published", "publishedAt": "2026-08-11" },
+  "702785": { "status": "published", "publishedAt": "2026-08-12" },
+  "709247": { "status": "published", "publishedAt": "2026-08-13" },
+  "715854": { "status": "published", "publishedAt": "2026-08-14" },
+  "720570": { "status": "published", "publishedAt": "2026-08-15" },
+  "723830": { "status": "published", "publishedAt": "2026-08-16" },
+  "728198": { "status": "published", "publishedAt": "2026-08-17" },
+  "733063": { "status": "published", "publishedAt": "2026-08-18" },
+  "736845": { "status": "published", "publishedAt": "2026-08-20" },
+  "738878": { "status": "published", "publishedAt": "2026-08-21" },
+  "742213": { "status": "published", "publishedAt": "2026-08-22" },
+  "752893": { "status": "published", "publishedAt": "2026-08-23" },
+  "756307": { "status": "published", "publishedAt": "2026-08-24" },
+  "758660": { "status": "published", "publishedAt": "2026-08-25" },
+  "761066": { "status": "published", "publishedAt": "2026-08-26" },
+  "764700": { "status": "published", "publishedAt": "2026-08-27" },
+  "769189": { "status": "published", "publishedAt": "2026-08-28" },
+  "771439": { "status": "published", "publishedAt": "2026-08-29" },
+  "778693": { "status": "published", "publishedAt": "2026-08-30" },
+  "780201": { "status": "published", "publishedAt": "2026-08-31" },
+  "786842": { "status": "published", "publishedAt": "2026-09-01" },
+  "789962": { "status": "published", "publishedAt": "2026-09-02" },
+  "794297": { "status": "published", "publishedAt": "2026-09-03" },
+  "798003": { "status": "published", "publishedAt": "2026-09-04" },
+  "804560": { "status": "published", "publishedAt": "2026-09-05" },
+  "807863": { "status": "published", "publishedAt": "2026-09-06" },
+  "815095": { "status": "published", "publishedAt": "2026-09-08" },
+  "815914": { "status": "published", "publishedAt": "2026-09-09" },
+  "820654": { "status": "published", "publishedAt": "2026-09-10" },
+  "825738": { "status": "published", "publishedAt": "2026-09-11" },
+  "830096": { "status": "published", "publishedAt": "2026-09-12" },
+  "834358": { "status": "published", "publishedAt": "2026-09-13" },
+  "838396": { "status": "published", "publishedAt": "2026-09-14" },
+  "844837": { "status": "published", "publishedAt": "2026-09-15" },
+  "848843": { "status": "published", "publishedAt": "2026-09-16" },
+  "853109": { "status": "published", "publishedAt": "2026-09-17" },
+  "859580": { "status": "published", "publishedAt": "2026-09-18" },
+  "862636": { "status": "published", "publishedAt": "2026-09-19" },
+  "873956": { "status": "published", "publishedAt": "2026-09-22" },
+  "876427": { "status": "published", "publishedAt": "2026-09-23" },
+  "880073": { "status": "published", "publishedAt": "2026-09-24" },
+  "884135": { "status": "published", "publishedAt": "2026-09-25" },
+  "888174": { "status": "published", "publishedAt": "2026-09-26" },
+  "899987": { "status": "published", "publishedAt": "2026-09-29" },
+  "903222": { "status": "published", "publishedAt": "2026-09-30" },
+  "906674": { "status": "published", "publishedAt": "2026-10-01" },
+  "911065": { "status": "published", "publishedAt": "2026-10-02" },
+  "915159": { "status": "published", "publishedAt": "2026-10-03" },
+  "923342": { "status": "published", "publishedAt": "2026-10-05" },
+  "927137": { "status": "published", "publishedAt": "2026-10-06" },
+  "931220": { "status": "published", "publishedAt": "2026-10-07" },
+  "935123": { "status": "published", "publishedAt": "2026-10-08" },
+  "939187": { "status": "published", "publishedAt": "2026-10-09" },
+  "943265": { "status": "published", "publishedAt": "2026-10-10" },
+  "947336": { "status": "published", "publishedAt": "2026-10-11" },
+  "951160": { "status": "published", "publishedAt": "2026-10-12" },
+  "955060": { "status": "published", "publishedAt": "2026-10-13" },
+  "959117": { "status": "published", "publishedAt": "2026-10-14" },
+  "963141": { "status": "published", "publishedAt": "2026-10-15" },
+  "970128": { "status": "published", "publishedAt": "2026-10-16" },
+  "974661": { "status": "published", "publishedAt": "2026-10-17" },
+  "978645": { "status": "published", "publishedAt": "2026-10-18" },
+  "981369": { "status": "published", "publishedAt": "2026-10-21" },
+  "986437": { "status": "published", "publishedAt": "2026-10-22" },
+  "990323": { "status": "published", "publishedAt": "2026-10-23" },
+  "993814": { "status": "published", "publishedAt": "2026-10-24" },
+  "997143": { "status": "published", "publishedAt": "2026-10-25" },
+  "1001832": { "status": "published", "publishedAt": "2026-10-26" },
+  "1005594": { "status": "published", "publishedAt": "2026-10-27" },
+  "1009196": { "status": "published", "publishedAt": "2026-10-28" },
+  "1014259": { "status": "published", "publishedAt": "2026-10-29" },
+  "1017793": { "status": "published", "publishedAt": "2026-10-30" },
+  "1020925": { "status": "published", "publishedAt": "2026-10-31" },
+  "1024625": { "status": "published", "publishedAt": "2026-11-01" },
+  "1027134": { "status": "published", "publishedAt": "2026-11-02" },
+  "1032311": { "status": "published", "publishedAt": "2026-11-03" },
+  "1038805": { "status": "published", "publishedAt": "2026-11-04" },
+  "1043051": { "status": "published", "publishedAt": "2026-11-05" },
+  "1047393": { "status": "published", "publishedAt": "2026-11-06" },
+  "1049425": { "status": "published", "publishedAt": "2026-11-07" },
+  "1056192": { "status": "published", "publishedAt": "2026-11-08" },
+  "1060805": { "status": "published", "publishedAt": "2026-11-09" },
+  "1071247": { "status": "published", "publishedAt": "2026-11-12" },
+  "1075926": { "status": "published", "publishedAt": "2026-11-13" },
+  "1081376": { "status": "published", "publishedAt": "2026-11-14" },
+  "1084985": { "status": "published", "publishedAt": "2026-11-15" },
+  "1089369": { "status": "published", "publishedAt": "2026-11-16" },
+  "1103881": { "status": "published", "publishedAt": "2026-11-19" },
+  "1111355": { "status": "published", "publishedAt": "2026-11-20" },
+  "1113502": { "status": "published", "publishedAt": "2026-11-21" },
+  "1118280": { "status": "published", "publishedAt": "2026-11-22" },
+  "1122807": { "status": "published", "publishedAt": "2026-11-23" },
+  "1178732": { "status": "published", "publishedAt": "2026-11-26" },
+  "1225508": { "status": "published", "publishedAt": "2026-11-27" },
+  "1273226": { "status": "published", "publishedAt": "2026-11-28" },
+  "1321036": { "status": "published", "publishedAt": "2026-11-29" },
+  "1368482": { "status": "published", "publishedAt": "2026-11-30" },
+  "1383301": { "status": "published", "publishedAt": "2026-12-03" },
+  "1388264": { "status": "published", "publishedAt": "2026-12-04" },
+  "1393177": { "status": "published", "publishedAt": "2026-12-05" },
+  "1397534": { "status": "published", "publishedAt": "2026-12-06" },
+  "1401535": { "status": "published", "publishedAt": "2026-12-07" },
+  "1415915": { "status": "queued", "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-07 + 3 days = 2026-12-10, estimated, not screenshot-confirmed; today's slot (2026-12-07) used by 1401535" },
+  "1420413": { "status": "queued", "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-08 + 3 days = 2026-12-11, estimated, not screenshot-confirmed; today's slot (2026-12-08) still free but no article is due today (1415915 est. 2026-12-10)" }
 }
