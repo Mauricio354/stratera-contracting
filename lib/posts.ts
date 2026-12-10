@@ -27509,6 +27509,176 @@ Statera ContractingDiscuss Your Restaurant RenovationContact Statera Contracting
       },
     ],
   },
+  {
+    slug: "retail-dressing-room-size",
+    title: "Retail Dressing Room Size: Dimensions for a Calgary Shop",
+    excerpt: "Plan a standard retail dressing room at roughly 1,200 × 1,500 mm (4 × 5 ft) inside the walls, and build at least one larger accessible room that meets the Alberta code, with a clear turning circle of 1,700 mm (about 5 ft 7 in) inside the room.",
+    date: "2026-12-10",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1796436183227_Retail-fitting-room-with-solid-door-and-bench.jpeg",
+    coverAlt: "Retail Dressing Room Size: Dimensions for a Calgary Shop",
+    category: "Industry News",
+    readingTime: "13 min read",
+    metaTitle: "Retail Dressing Room Size: Dimensions for a Calgary Shop",
+    metaDescription: "How big a retail dressing room should be in Calgary: practical sizes, the accessible room Alberta's code requires, and how many rooms your shop floor needs.",
+    content: [
+      {
+        type: "html",
+        html: `<p>Plan a standard retail dressing room at roughly 1,200 × 1,500 mm (4 × 5 ft) inside the walls, and build at least one larger accessible room that meets the Alberta code, with a clear turning circle of 1,700 mm (about 5 ft 7 in) inside the room. The accessible room is the one that decides your floor plan. It needs more space than any other room in the shop, and it’s the one a Calgary building inspector will look at.</p>
+<p>This article covers the sizes, what goes inside the room, how the Calgary and Alberta rules apply to a retail tenant, and how to decide how many rooms to build.</p>
+Statera ContractingPlan Your Shop RenovationStatera Contracting renovates Calgary commercial spaces, including restaurants and pubs, as well as homes and additions.<a href="https://stateracontracting.com/services/commercial-renovation-calgary">Commercial Renovation</a>
+<h2>TL;DR</h2>
+<ul>
+<li>A standard fitting room works well at about 1,200 × 1,500 mm (4 × 5 ft) of usable interior space once the bench, hooks and door swing are subtracted.</li>
+<li>Where the code applies, the accessible room needs a 1,700 mm turning circle in Alberta tenant improvements, a bench, a full-length mirror, grab bars, a low hook and an emergency call system.</li>
+<li>Alberta follows Section 3.8 of the National Building Code, 2023 Alberta Edition, and the City of Calgary won’t issue a business licence for a space that doesn’t meet the code.</li>
+<li>Settle room sizes before you commit to a lease or order fixtures, because partition walls need a building permit.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#the-sizes-that-work-for-a-standard-room">The sizes that work for a standard room</a></li>
+<li><a href="#furniture-eats-the-room">Furniture eats the room</a></li>
+<li><a href="#the-accessible-room-is-the-one-the-code-governs">The accessible room is the one the code governs</a></li>
+<li><a href="#what-calgary-actually-checks">What Calgary actually checks</a></li>
+<li><a href="#how-many-dressing-rooms-does-the-shop-need">How many dressing rooms does the shop need?</a></li>
+<li><a href="#worked-example-a-1000-sq-ft-calgary-boutique">Worked example: a 1,000 sq ft Calgary boutique</a></li>
+<li><a href="#where-renovations-go-wrong">Where renovations go wrong</a></li>
+<li><a href="#perspective-how-we-plan-a-dressing-room">Perspective: how we plan a dressing room</a></li>
+<li><a href="#planning-your-retail-unit-with-statera">Planning your retail unit with Statera</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>The sizes that work for a standard room</h2>
+<p>The word “size” hides two different measurements. The partition-to-partition dimension is what you draw on the plan. The usable interior is what the customer actually stands in once the bench is bolted down, the door has swung and the mirror is on the wall. Rooms that look fine on a drawing often feel cramped for this reason.</p>
+<p>For a standard apparel room, we’d plan on these ranges:</p>
+<table>
+<thead>
+<tr>
+<th>Room type</th>
+<th>Interior size</th>
+<th>Area</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compact (basic apparel, small footprint)</td>
+<td>1,200 × 1,200 mm (4 × 4 ft)</td>
+<td>1.44 m²</td>
+</tr>
+<tr>
+<td>General apparel (our usual starting point)</td>
+<td>1,200 × 1,500 mm (4 × 5 ft)</td>
+<td>1.8 m²</td>
+</tr>
+<tr>
+<td>Comfortable / premium boutique</td>
+<td>1,500 × 1,800 mm (5 × 6 ft)</td>
+<td>2.7 m²</td>
+</tr>
+<tr>
+<td>Accessible room</td>
+<td>1,700 mm turning circle or larger</td>
+<td>about 3 m² or more</td>
+</tr>
+</tbody>
+</table>
+<p>These are planning figures for a shop, not code minimums. The code sets requirements for the accessible room, and the rest is a business decision. A compact room saves floor area, but a shopper who can’t turn around or sit down to try on boots will leave the room sooner and buy less. If you sell jeans, tailoring, occasion wear or swimwear, people stay longer and bring a bag, a coat and often a second garment, so go to the larger end.</p>
+<p>Ceiling height matters too. A full-height door and partition, or at least a partition to about 2,100 mm (6 ft 11 in), gives the privacy people expect. Curtains work for a pop-up, but a permanent shop in Calgary will usually be better served by solid doors.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1796436245087_The-sizes-that-work-for-a-standard-room.jpeg" alt="The sizes that work for a standard room" /></p>
+<h2>Furniture eats the room</h2>
+<p>A 1,500 mm deep room with a 400 mm bench along one wall and a 100 mm mirror or shelf on the other has only about 1,000 mm left to stand in. That is the mistake we’d check for first on any plan. Measure from the finished surfaces, and draw the bench, mirror, hooks and door swing on the plan before you fix the partition lines.</p>
+<p>A practical interior kit for a standard room:</p>
+<ul>
+<li>A bench or fold-down seat, usually 400 mm deep.</li>
+<li>A full-length mirror, ideally on the wall you face when you step in, so customers see the whole outfit without leaving the room.</li>
+<li>Two or three hooks at staggered heights, with a small shelf for bags.</li>
+<li>Good, even lighting at face height, which matters more for sales than any dimension.</li>
+<li>A door that locks from the inside and doesn’t swing into the bench.</li>
+</ul>
+<h2>The accessible room is the one the code governs</h2>
+<p>Where a store provides fitting rooms, Alberta expects at least one that people using a wheelchair, walker or other mobility aid can use. In Alberta this comes from Section 3.8 of the National Building Code, 2023 Alberta Edition, which the <a href="https://www.calgary.ca/content/dam/www/pda/pd/documents/licence/ma-accessibility-design-guide-2024.pdf" rel="nofollow noopener noreferrer" target="_blank">Alberta Accessibility Design Guide 2024</a> explains. That section covers new construction, additions, changes to existing buildings and changes in use. It isn’t applied retroactively to an existing building that nobody is altering.</p>
+<p>For a retail tenant, the trigger is simple: if you’re building new dressing rooms, you’re altering the space, and the barrier-free rules come into play. Rocky View County’s <a href="https://www.rockyview.ca/media/701" rel="nofollow noopener noreferrer" target="_blank">tenant improvement guideline</a> confirms barrier-free design is required on most tenant improvements under Section 3.8, and it gives a minimum 850 mm clear door opening with a 1,700 mm diameter turning circle, unobstructed, inside the room. If your shop is in Cochrane, Airdrie or Okotoks, ask your municipality which guideline it uses, but the national code underneath is the same.</p>
+<p>The national standard that the code points to, <a href="https://www.csagroup.org/wp-content/uploads/2430328-1.pdf" rel="nofollow noopener noreferrer" target="_blank">CSA/ASC B651:23</a>, lists what an accessible dressing room must contain:</p>
+<ul>
+<li>A change bench with access and transfer space beside it.</li>
+<li>An emergency call system with signage that signals both inside and outside the room.</li>
+<li>A clothing hook no higher than 1,200 mm that projects no more than 40 mm from the wall.</li>
+<li>A full-length mirror.</li>
+<li>Grab bars.</li>
+<li>A door that swings out. If it swings in, the standard asks for 820 × 1,390 mm of clear floor space beyond the door swing, plus a 2,100 mm turning circle.</li>
+</ul>
+<p>Those door rules explain why an out-swinging door is the usual choice in tight spaces. An in-swinging door pushes the room toward 2,100 mm in each direction, which can cost you another half a square metre or more of sales floor.</p>
+<p>For a sense of how an official source sizes an accessible fitting room, the BC Building Access Handbook suggests an enclosure of about 1,500 × 1,500 mm with a fold-down seat, lower coat hooks and an inside door handle. That is a British Columbia figure from an older code edition. For an Alberta shop, use the 1,700 mm turning circle as your working number, and let your designer confirm the final dimensions against the current code.</p>
+<h3>A note on the new universal dressing room rule</h3>
+<p>The 2024 Alberta guide flags a new requirement, 3.8.2.8(13): wherever a showering facility is provided for the public or customers, at least one universal dressing and shower room is required. Its bench is at least 1,830 mm long and 760 mm wide, 480 to 520 mm high, with a 900 mm wide clear transfer space along the long side. This applies to gyms, spas and similar businesses, not to a clothing shop, but it matters if your retail space includes a fitting area with a shower, such as a swim or fitness store with a demonstration facility.</p>
+<h2>What Calgary actually checks</h2>
+<p>The City of Calgary’s <a href="https://www.calgary.ca/for-business/licences/commercial-building-code.html" rel="nofollow noopener noreferrer" target="_blank">commercial building permit page</a> says a building permit is required for a new use, for any construction including partition wall changes, and for occupant load changes. Dressing rooms are partition walls, so a permit is part of the job, even in a space that was a shop before.</p>
+<p>The same page advises consulting a design professional before you commit to a location, because bringing a space up to the National Building Code, 2023 Alberta Edition can be expensive, and it says a business licence can’t be issued for a space that doesn’t meet the code. In practice that means the order of operations matters: confirm your fitting room layout fits the lease space before you sign, not after.</p>
+<p>You may come across the City’s Access Design Standards. The <a href="https://www.calgary.ca/development/accessible-design.html" rel="nofollow noopener noreferrer" target="_blank">City’s page</a> states they apply only to City-owned and operated facilities and exceed the Alberta Building Code, with an update expected in 2026. A private retail shop follows Section 3.8 of the building code instead. The same page notes that where the physical layout makes accessible access very difficult, owners can contact Alberta Municipal Affairs about a relaxation. That is a route to ask about with your designer, not something to assume.</p>
+<p>For a fuller picture of the rules, our guide to <a href="https://stateracontracting.com/blog/barrier-free-requirements-alberta" target="_blank" rel="noopener">barrier-free requirements in Alberta</a> goes through them from a renovator’s side, and <a href="https://stateracontracting.com/blog/renovation-permits-calgary" target="_blank" rel="noopener">checking renovation permits before demolition</a> shows what to confirm before any wall comes down.</p>
+<h2>How many dressing rooms does the shop need?</h2>
+<p>There’s no single number the code gives for a clothing shop, so you plan it from how people shop. Two methods work.</p>
+<p>The first is a floor-area rule of thumb. A common range is one fitting room for every 40 to 60 m² (roughly 430 to 650 sq ft) of apparel sales floor. A 100 m² boutique ends up with two or three rooms, one of them accessible. Move toward the higher room count if you sell denim, tailoring, occasion wear or swimwear.</p>
+<p>The second is a peak-hour calculation, which suits a shop with a clear busy period. Take the number of customers trying on in your busiest hour, multiply by the average minutes each spends in a room, and divide by 60 times the utilization you’re aiming for. With 24 customers, 10 minutes each and rooms in use 75% of the time, you get 24 × 10 ÷ (60 × 0.75) = 5.3, so you build six rooms, always rounding up. Five rooms would leave people queuing on a Saturday.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1796436214557_Two-methods-for-estimating-retail-fitting-room-count.jpeg" alt="Two methods for estimating retail fitting room count" /></p>
+<p>Always add the accessible room to the count rather than treating it as a bonus. It can also serve as your “family room” for a parent with a stroller or a shopper with a companion, which is a useful second job for the floor area.</p>
+<p>Finally, price the area. Dressing rooms don’t earn rent per square foot the way racks do, so most owners want fewer, better rooms. The trade-off runs in one direction though: a queue of three people at the door, with garments in their hands, converts worse than a shop that gave up one rack of stock for a fourth room.</p>
+<h2>Worked example: a 1,000 sq ft Calgary boutique</h2>
+<p>Say you’re leasing a 1,000 sq ft (about 93 m²) unit on 17 Avenue SW. Using the 40 to 60 m² rule, you plan two rooms, possibly three if you sell occasion wear. You settle on three:</p>
+<ul>
+<li>Two standard rooms at 1,200 × 1,500 mm, side by side, sharing a partition wall to save space.</li>
+<li>One accessible room with a 1,700 mm turning circle, an out-swinging door, a bench, a lowered hook, grab bars, a full-length mirror and a call system.</li>
+<li>A shared waiting area outside with a seat and a mirror, so friends and family can see the fit without crowding the rooms.</li>
+</ul>
+<p>The total footprint is about 10 to 11 m² once you add the wall thicknesses and the corridor in front, which is roughly 11 to 12% of the floor. That leaves most of the unit for stock. The layout also needs a permit, since you’re adding partition walls, and the room positions need to stay clear of exits and the electrical panel.</p>
+<h2>Where renovations go wrong</h2>
+<p>The usual failures are predictable. The room is drawn at its finished size but the partition is 100 mm thicker than assumed. The bench cuts into the turning circle. The door swings into the circle. The hook is mounted at 1,700 mm in the accessible room, where the standard asks for 1,200 mm or lower. The lighting circuit hasn’t been planned and ends up as a surface-mounted conduit across the ceiling.</p>
+<p>Each of these is cheap to fix on paper and expensive to fix after drywall. A few habits help:</p>
+<ol>
+<li>Draw the room with the furniture in it, at actual size, before you finalize the wall layout.</li>
+<li>Check the accessible room against the 1,700 mm circle with the door swing included.</li>
+<li>Confirm the permit scope before demolition, and confirm the lease allows the work.</li>
+<li>Plan power, lighting and the call system together so the walls close once.</li>
+</ol>
+<p>If you’re still working out the timeline and cost of the whole unit, our guides on <a href="https://stateracontracting.com/blog/commercial-renovation-cost-calgary" target="_blank" rel="noopener">commercial renovation costs in Calgary</a> and <a href="https://stateracontracting.com/blog/commercial-renovation-timeline-calgary" target="_blank" rel="noopener">how long a commercial renovation takes</a> give the broader picture, and the <a href="https://stateracontracting.com/blog/tenant-improvement-calgary" target="_blank" rel="noopener">tenant improvement guide</a> covers the landlord side.</p>
+<h2>Perspective: how we plan a dressing room</h2>
+<blockquote>
+<p>We start with the accessible room, because it sets the minimum and the rest of the layout follows. If the turning circle, the door swing and the bench all fit in that room, the standard rooms are easy.</p>
+<p>Our approach to a retail fit-out is design and build under one fixed-price agreement, with permit handling included. That matters for dressing rooms, because the partition wall layout, the Section 3.8 requirements and the permit drawings all have to agree with one another. When one team looks after all three, a 100 mm surprise gets caught on paper instead of in the drywall.</p>
+<p>We’re a licensed and insured, family-owned team, and the person you talk to at the start is the person who manages the project day to day. For a shop owner that means one point of contact when the plans change, which they often do once the unit is measured on site.</p>
+<p>Our advice is to size the rooms for the shopper, not for the minimum. A room where someone can sit, turn and see themselves head to toe is a room where they’ll try on a second item.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Planning your retail unit with Statera</h2>
+<p>If you’re fitting out a shop in Calgary, Airdrie, Cochrane or Okotoks, our <a href="https://stateracontracting.com/services/commercial-renovation-calgary" target="_blank" rel="noopener">commercial renovation service</a> covers retail, office, restaurant and franchise build-outs, including permit handling and design with the build. We can take your dressing room count, accessible room and partition layout from a sketch to a permitted drawing and a finished room. Book a consultation and bring your lease plan, even a rough one.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<h2>FAQ</h2>
+<h3>What is the minimum size for a retail dressing room?</h3>
+<p>The code doesn’t set a minimum for an ordinary room, so it’s a design choice, and 1,200 × 1,500 mm (4 × 5 ft) is a comfortable working size. The accessible room is different: in Alberta tenant improvements it needs a 1,700 mm unobstructed turning circle and an 850 mm clear door opening, according to <a href="https://www.rockyview.ca/media/701" rel="nofollow noopener noreferrer" target="_blank">Rocky View County’s guideline</a>.</p>
+<h3>Do all my dressing rooms have to be wheelchair accessible?</h3>
+<p>Not necessarily. Section 3.8 of the Alberta code is what sets the requirement, and the accessible room is what the Alberta guide and CSA B651:23 describe. Confirm the number with your designer or the City’s commercial permit team, since it depends on your layout and the work being done.</p>
+<h3>Do I need a permit to add dressing rooms to a shop?</h3>
+<p>Yes, in Calgary. The City says a <a href="https://www.calgary.ca/for-business/licences/commercial-building-code.html" rel="nofollow noopener noreferrer" target="_blank">building permit is required</a> for construction that includes partition wall changes, and dressing rooms are new partitions.</p>
+<h3>How many dressing rooms should a small clothing shop have?</h3>
+<p>A common starting point is one room for every 40 to 60 m² of apparel sales floor, rounded up, with one of them accessible. Add rooms if you sell denim, tailoring, occasion wear or swimwear, or if your busiest hour creates a queue.</p>
+Statera ContractingDiscuss Your Retail SpaceContact Statera Contracting to discuss your Calgary commercial renovation project or questions about planning your shop.Statera Contracting<a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">Email us at statera.contracting@gmail.com</a><a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.calgary.ca/content/dam/www/pda/pd/documents/licence/ma-accessibility-design-guide-2024.pdf" rel="nofollow noopener noreferrer" target="_blank">Accessibility Design Guide 2024</a></li>
+<li><a href="https://www.rockyview.ca/media/701" rel="nofollow noopener noreferrer" target="_blank">Rocky View County tenant improvement code reference</a></li>
+<li><a href="https://www.csagroup.org/wp-content/uploads/2430328-1.pdf" rel="nofollow noopener noreferrer" target="_blank">CSA/ASC B651:23 Accessible design for the built environment</a></li>
+<li><a href="https://www.calgary.ca/for-business/licences/commercial-building-code.html" rel="nofollow noopener noreferrer" target="_blank">City of Calgary: National Building Code 2023 Alberta Edition for commercial spaces</a></li>
+<li><a href="https://www.calgary.ca/development/accessible-design.html" rel="nofollow noopener noreferrer" target="_blank">City of Calgary: Access Design Standards</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/retail-build-out-cost-calgary" target="_blank" rel="noopener">Retail build out cost Calgary: a budget guide for owners</a></li>
+<li><a href="https://stateracontracting.com/blog/commercial-renovation-cost-calgary" target="_blank" rel="noopener">Commercial Renovation Cost in Calgary: 2026 Budget Guide</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
