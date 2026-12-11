@@ -548,8 +548,8 @@
     "publishedAt": "2026-12-10"
   },
   "1420413": {
-    "status": "queued",
-    "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-08 + 3 days = 2026-12-11, estimated, not screenshot-confirmed; today's slot (2026-12-08) still free but no article is due today (1415915 est. 2026-12-10)"
+    "status": "published",
+    "publishedAt": "2026-12-11"
   },
   "1425616": {
     "status": "queued",
@@ -558,5 +558,9 @@
   "1430564": {
     "status": "queued",
     "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-10 + 3 days = 2026-12-13, estimated, not screenshot-confirmed; today's slot (2026-12-10) used by 1415915"
+  },
+  "1434521": {
+    "status": "queued",
+    "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-11 + 3 days = 2026-12-14, estimated, not screenshot-confirmed; today's slot (2026-12-11) used by 1420413"
   }
 }
