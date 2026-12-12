@@ -27830,6 +27830,147 @@ Statera ContractingTalk Through Your Theatre PlansContact Statera about your bas
       },
     ],
   },
+  {
+    slug: "solid-vs-hollow-core",
+    title: "Solid Core vs Hollow Core Doors: Which to Choose",
+    excerpt: "Put solid-core doors on bedrooms, bathrooms, home offices and anything that separates a garage or a suite from the rest of the house, and keep hollow-core doors for closets, pantries and other rooms where nobody needs quiet.",
+    date: "2026-12-12",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1796607112844_Exposed-cores-of-two-interior-door-types.jpeg",
+    coverAlt: "Solid Core vs Hollow Core Doors: Which to Choose",
+    category: "Industry News",
+    readingTime: "12 min read",
+    metaTitle: "Solid Core vs Hollow Core Doors: Which to Choose",
+    metaDescription: "Solid core or hollow core interior doors? Compare sound, weight, cost and fire rating, and see which rooms in a Calgary renovation deserve which door.",
+    content: [
+      {
+        type: "html",
+        html: `<p>Put solid-core doors on bedrooms, bathrooms, home offices and anything that separates a garage or a suite from the rest of the house, and keep hollow-core doors for closets, pantries and other rooms where nobody needs quiet. That split gets you most of the benefit of solid core without paying for it on every opening. In a renovation it’s worth settling the door schedule before the framing is closed up, because the core you pick changes the hinges, the jamb and sometimes the permit.</p>
+Statera ContractingPlan Door Choices With Your RenovationStatera Contracting renovates homes in Calgary and surrounding areas, including basements, bathrooms, kitchens, and additions.<a href="https://stateracontracting.com/">Visit</a>
+<h2>TL;DR</h2>
+<ul>
+<li>Solid-core doors are heavier, block more sound, resist dents and feel more substantial. Hollow-core doors are light, cheap and fine where privacy doesn’t matter.</li>
+<li>A Toronto supplier’s November 2026 counter prices put solid core roughly $60 to $70 above hollow core in the same style, before tax.</li>
+<li>Only a solid core can carry a fire rating, and a garage or suite separation may need a rated, labelled door. Confirm that against your permit before you order.</li>
+<li>Sound performance depends on the whole assembly (frame, seals, undercut), not just the core.</li>
+<li>Knock on the door and lift it to find out what you already have.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#whats-actually-inside-each-door">What’s actually inside each door</a></li>
+<li><a href="#sound-privacy-and-the-way-a-door-feels">Sound, privacy and the way a door feels</a></li>
+<li><a href="#weight-hinges-and-installation">Weight, hinges and installation</a></li>
+<li><a href="#what-each-type-costs">What each type costs</a></li>
+<li><a href="#which-rooms-get-which-door">Which rooms get which door</a></li>
+<li><a href="#fire-ratings-garages-and-basement-suites">Fire ratings, garages and basement suites</a></li>
+<li><a href="#sound-rated-doors-and-what-to-ask-for">Sound-rated doors and what to ask for</a></li>
+<li><a href="#commercial-spaces">Commercial spaces</a></li>
+<li><a href="#how-we-help-with-doors-in-a-renovation">How we help with doors in a renovation</a></li>
+<li><a href="#our-view">Our view</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>What’s actually inside each door</h2>
+<p>A hollow-core door is two thin molded or veneered faces around a honeycomb of <a href="https://www.rona.ca/en/workshop/guides/choosing-interior-doors" rel="nofollow noopener noreferrer" target="_blank">wood material or light plastic tubing</a>, with a frame of solid wood around the edge. A solid-core door has a filled interior, which can be particleboard, laminated wood or a dense fibreboard. Masonite’s selection guide says its solid-core doors use <a href="https://akmdoors.ca/wp-content/uploads/2026/04/Masonite-International-Interior_Selection_Guide.pdf" rel="nofollow noopener noreferrer" target="_blank">70% more material</a> than its standard hollow-core doors, which is where the weight and the sound blocking come from.</p>
+<p>Both types come in the same panel styles, the same finishes and the same sizes, so from across a room you often can’t tell them apart. That’s why many homeowners find out what they have only when a bedroom door doesn’t stop a television.</p>
+<h3>How to tell which one you have</h3>
+<p>Knock on the face of the door, away from the edges. A hollow-core door gives a <a href="https://canuckdoorsystems.com/blog/solid-core-vs-hollow-core-doors/" rel="nofollow noopener noreferrer" target="_blank">hollow, drummy sound</a> and a solid-core door gives a dull thud. Lifting or swinging it tells you the same thing, since a standard 3 ft by 7 ft hollow-core door weighs about 15 to 20 lb and a particleboard solid core runs about 50 to 60 lb. A fire-rated door also carries a label on the hinge edge or the top.</p>
+<p>If you’re taking one off for a renovation, the weight is the giveaway: a hollow-core door can be lifted off its hinges with one hand, and a solid core is a two-person job.</p>
+<h2>Sound, privacy and the way a door feels</h2>
+<p>Sound is the reason most people upgrade. Sound passing through a door is resisted mostly by mass, and a hollow door is two thin skins with air between them, which is a poor arrangement for blocking speech. JELD-WEN states that its ProCore solid-core line cuts <a href="https://www.jeld-wen.ca/en-CA/blogs/A-Comprehensive-Guide-to-Buying-Interior-Doors-How-To-Make-The-Right-Choices-for-Your-Home" rel="nofollow noopener noreferrer" target="_blank">sound transmission by up to 50 percent</a> compared with a hollow door. Hollow-core doors give minimal sound blocking, while a particleboard solid core lands around <a href="https://canuckdoorsystems.com/blog/solid-core-vs-hollow-core-doors/" rel="nofollow noopener noreferrer" target="_blank">STC 28 to 32</a>. STC (sound transmission class) is the lab rating for how well a door or wall stops airborne sound, and a higher number is quieter.</p>
+<p>That number only holds if the door is installed well. A large gap under the door, a worn perimeter seal or a loose frame can undo what the core does. Manufacturers’ own guidance says that <a href="https://kestdoor.com/solid-core-vs-hollow-core-interior-doors/" rel="nofollow noopener noreferrer" target="_blank">core type alone isn’t an acoustic rating</a> and that gaps, frames and even ducts carry sound around the door. If you’re renovating a bedroom or a home office for quiet, a good solid-core slab hung in a sloppy frame with a one-inch gap at the floor will disappoint you.</p>
+<p>A solid-core door also feels better. It closes with a solid thud instead of a rattle, and it’s harder to dent or punch through. A hollow-core door can be dented by a chair or a doorknob swung against it.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1796607177884_Sound-privacy-and-the-way-a-door-feels.jpeg" alt="Sound, privacy and the way a door feels" /></p>
+<h2>Weight, hinges and installation</h2>
+<p>The extra mass is the main installation issue. TimberTown notes that solid-core doors <a href="https://timbertown.ca/blog/how-to-choose-between-solid-doors-hollow-doors-and-solid-core-doors/" rel="nofollow noopener noreferrer" target="_blank">can be twice as heavy</a> as hollow-core ones, so you need a second person to hang them. They also need a sound frame and firmly fixed hinges. A door that sags on light hinges will rub the jamb within a year, and a solid core makes that worse.</p>
+<p>The heavier slab does have an upside. It stays flatter over time. Masonite points to solid core as the option that is <a href="https://akmdoors.ca/wp-content/uploads/2026/04/Masonite-International-Interior_Selection_Guide.pdf" rel="nofollow noopener noreferrer" target="_blank">less likely to warp</a>, and it carries a 7-year limited warranty compared with 5 years for its hollow-core doors. Calgary’s dry winter air and big swings in humidity are hard on thin veneers, so that stability matters near exterior walls and in bathrooms.</p>
+<p>For a renovation, the practical points are these:</p>
+<ol>
+<li>Decide solid or hollow before the jambs are ordered. Prehung units come with the hinge preparation and jamb matched to the slab.</li>
+<li>Check the rough opening and the hinge count. A heavy door normally wants three hinges rather than two.</li>
+<li>Check the swing and the clearance over the new flooring. Thicker flooring in a basement or bathroom can leave a solid door dragging on the floor.</li>
+<li>Order the hardware at the same time, since lock preparation and handing (which side the hinges are on) are set at the factory.</li>
+</ol>
+<h2>What each type costs</h2>
+<p>Hollow core is the cheaper door. Renorama published Toronto counter prices on 6 November 2026, before HST, of <a href="https://www.renorama.ca/shop/guides/interior-doors-hollow-core-vs-solid-core" rel="nofollow noopener noreferrer" target="_blank">$59.99 to $69.99 for hollow-core doors and $119.99 to $139.99 for solid-core doors</a>. In the same style that’s a $60 to $70 gap per door, or $240 to $280 across four doors. Alberta pricing will differ, and GST applies here instead of HST, so use the figures as a proportion: solid core is about double a basic hollow door.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1796607146832_Price-comparison-for-hollow-and-solid-core-doors.jpeg" alt="Price comparison for hollow and solid core doors" /></p>
+<p>The door slab is only one line on the invoice. Solid core can add to hinges, labour for hanging and, for fire-rated assemblies, the frame and hardware. A builder-focused supplier recommends looking at the <a href="https://uwgco.com/resources/solid-core-vs-hollow-core-doors/" rel="nofollow noopener noreferrer" target="_blank">whole door schedule</a> rather than comparing one solid door with one hollow door, and for a home the same logic works. Count the doors, sort them by room, and spend the extra only where it pays you back.</p>
+<p>A typical house might have 12 to 15 interior doors. If you put solid core on the primary bedroom, two other bedrooms, an office, the main bathroom and the laundry room, and keep hollow core on closets and the pantry, you’ve upgraded the rooms where noise and privacy matter and skipped the rest.</p>
+<h2>Which rooms get which door</h2>
+<p>Builder-grade homes usually use hollow core for closets, hallways and sometimes bedrooms to keep construction costs down. When you renovate, you can choose differently, and the usual pattern is simple.</p>
+<p>Solid core makes sense for:</p>
+<ul>
+<li>Primary bedrooms and kids’ bedrooms, especially if one is a nursery or a shift worker’s room.</li>
+<li>Bathrooms and ensuite doors, where privacy is the point.</li>
+<li>Home offices, media rooms, music rooms and laundry rooms, where the room makes noise or needs quiet.</li>
+<li>Basement bedrooms and mechanical rooms, where noise from the furnace and laundry travels up through the house.</li>
+<li>Any opening that has to be fire-rated.</li>
+</ul>
+<p>Hollow core is the sensible choice for closets, pantries, linen cupboards and other storage spaces. A pantry door gets opened and closed forty times a day and has nothing behind it that needs sound control. There’s a kitchen layout angle to this too, covered in our <a href="https://stateracontracting.com/blog/pantry-design-ideas" target="_blank" rel="noopener">pantry design guide</a>.</p>
+<p>A matching look across the whole house is easy either way, since the faces are the same. If you’re choosing styles and finishes at the same time, this reference on door styles and finishes helps with matching a door to how each room is used.</p>
+<h2>Fire ratings, garages and basement suites</h2>
+<p>This is the part that can’t be treated as a preference. A hollow-core door can’t carry a fire rating. A solid-core door is the starting point for a rated door, but the core alone doesn’t make it one: a fire-rated door has to meet <a href="https://uwgco.com/resources/solid-core-vs-hollow-core-doors/" rel="nofollow noopener noreferrer" target="_blank">tested and labelled assembly requirements</a>, which means the frame, hinges and clearances count too. Madero’s solid-core line offers a <a href="https://portal.madero.ca/doc/Interior2020.pdf" rel="nofollow noopener noreferrer" target="_blank">20-minute fire rating</a> in the 1-3/4" thickness only.</p>
+<p>In Ontario, for example, the Building Code accepts a 45 mm solid-core wood door built to CAN/ULC-S113 where a 20-minute door is permitted, as long as the gaps under the door and at the sides and top stay within the <a href="https://canuckdoorsystems.com/blog/solid-core-vs-hollow-core-doors/" rel="nofollow noopener noreferrer" target="_blank">stated clearances</a>. Alberta works under its own edition of the National Building Code, so the rule for your house is the one written on your permit, not the one in another province.</p>
+<p>The situations where this comes up in a Calgary renovation are a garage that opens into the house, a garage conversion or <a href="https://stateracontracting.com/blog/garage-suite-calgary" target="_blank" rel="noopener">garage suite</a>, and a basement development with a separate suite. If your project needs a permit, the doors are on the list of things the inspector looks at, and a hollow-core door in a position that requires a rated one means buying the door twice. Ask what your drawings call for before you order any slabs.</p>
+<h2>Sound-rated doors and what to ask for</h2>
+<p>If you’re after real sound control, say for a home office with video calls or a bedroom next to a rec room, buy the assembly rather than the slab. A standard solid-core leaf tests at <a href="https://synergyinconstruction.com/standards/general/wood-doors" rel="nofollow noopener noreferrer" target="_blank">roughly STC 30 with its perimeter seals</a> and well below that without them. Classes above STC 40 need a purpose-built core and a tested seal set. A door can only be as good as the wall it sits in, so a rated door in a thin partition buys nothing.</p>
+<p>For wall construction around those rooms, our comparison of <a href="https://stateracontracting.com/blog/rockwool-vs-fiberglass-insulation" target="_blank" rel="noopener">Rockwool and fibreglass insulation</a> covers the other half of the sound problem.</p>
+<p>Before you commit to a door, check these items:</p>
+<ul>
+<li>Core construction and thickness (1-3/8" or 1-3/4").</li>
+<li>Slab or prehung, jamb material and handing.</li>
+<li>Hinge size and quantity.</li>
+<li>Lock preparation and finish.</li>
+<li>Fire or acoustic requirement, with test data for the complete assembly if you have a sound target.</li>
+</ul>
+<h2>Commercial spaces</h2>
+<p>Restaurants, pubs, offices and retail units use doors differently from a house. Hollow-core doors can be punched through and don’t <a href="https://canuckdoorsystems.com/blog/solid-core-vs-hollow-core-doors/" rel="nofollow noopener noreferrer" target="_blank">hold commercial hardware for long</a>, so staff rooms, offices, washrooms and back-of-house doors are normally solid core. Fire-rated openings in a commercial build-out are specified on the drawings, and fire-rated assemblies have to be <a href="https://baillargeondoors.com/wp-content/uploads/2021/11/technical-specification-arcat.pdf" rel="nofollow noopener noreferrer" target="_blank">listed and labelled</a> by a qualified testing agency. Hollow-core doors still have a place in a commercial build, but in an intensive-use space they belong in storage rooms and non-public closets.</p>
+<h2>How we help with doors in a renovation</h2>
+<p>Doors are one line in a bigger scope, and they’re easiest to get right when they’re planned with the walls, flooring and permit. Statera Contracting is a licensed and insured, family-owned renovation company in Calgary, and our design is included with our builds. We also handle permits, and we work to building code. For a <a href="https://stateracontracting.com/services/bathroom-renovation-calgary" target="_blank" rel="noopener">bathroom renovation</a>, a <a href="https://stateracontracting.com/services/basement-living-spaces-calgary" target="_blank" rel="noopener">basement development</a> or a <a href="https://stateracontracting.com/services/home-additions-calgary" target="_blank" rel="noopener">home addition</a>, that means the door schedule is settled with the plans, so the hinges, jambs and any required fire-rated doors are on the permit drawings from the start. For restaurants, pubs and offices, our <a href="https://stateracontracting.com/services/commercial-renovation-calgary" target="_blank" rel="noopener">commercial renovation</a> work covers the same detail.</p>
+<p>If you’re planning a renovation and want the doors specified properly, you can book a consultation through <a href="https://stateracontracting.com" target="_blank" rel="noopener">Statera Contracting</a>.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<h2>Our view</h2>
+<blockquote>
+<p>Most of the door problems we’d want to avoid come from deciding late. Someone picks hollow-core slabs because they’re cheap, the drywall goes up, and then the bedroom next to the home office turns out to need a quieter door and a better frame.</p>
+<p>Our approach is to settle doors with the layout. Solid core goes where privacy and sound matter and where the code may need it. Hollow core goes in closets and pantries. Because design is included with our builds, we can put that on the plan before the work starts, and because we manage permits, a required rated door doesn’t surprise anyone at inspection.</p>
+<p>Our team talks with you daily during a project, so a change like moving from hollow to solid on a bedroom door is a short conversation, not a change order after the trim is on.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>FAQ</h2>
+<h3>Is solid core better than hollow core?</h3>
+<p>For bedrooms, bathrooms, offices and any door that must be fire-rated, yes. Solid core is heavier, quieter and tougher. For closets and pantries, hollow core does the job at roughly half the price.</p>
+<h3>What are the disadvantages of solid-core doors?</h3>
+<p>They cost more and weigh more, so they need two people to hang and sturdy hinges in a sound frame. They also look the same as hollow doors, so the extra cost shows up in how the door performs rather than in how it looks.</p>
+<h3>Do solid-core doors block all sound?</h3>
+<p>No door does. A solid-core leaf with good seals tests at about STC 30, and gaps at the floor and edges let speech through. Pair the door with a tight frame and a good wall for the best result.</p>
+<h3>Can I swap hollow-core doors for solid core in an existing house?</h3>
+<p>Yes, usually as a prehung unit or as a slab on a reinforced jamb. Check the swing against new flooring and plan for heavier hinges. Where the door separates a garage or a suite, confirm the rating needed before you buy.</p>
+Statera ContractingTalk Through Doors for Your RenovationShare what you're renovating and ask Statera about how door choices fit into your home project in Calgary or nearby.<a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">Message on WhatsApp</a><a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">statera.contracting@gmail.com</a>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.rona.ca/en/workshop/guides/choosing-interior-doors" rel="nofollow noopener noreferrer" target="_blank">RONA: How to Choose the Right Interior Doors</a></li>
+<li><a href="https://akmdoors.ca/wp-content/uploads/2026/04/Masonite-International-Interior_Selection_Guide.pdf" rel="nofollow noopener noreferrer" target="_blank">Masonite Interior Door Selection Guide</a></li>
+<li><a href="https://canuckdoorsystems.com/blog/solid-core-vs-hollow-core-doors/" rel="nofollow noopener noreferrer" target="_blank">Canuck Door Systems: Solid Core vs Hollow Core Doors</a></li>
+<li><a href="https://www.jeld-wen.ca/en-CA/blogs/A-Comprehensive-Guide-to-Buying-Interior-Doors-How-To-Make-The-Right-Choices-for-Your-Home" rel="nofollow noopener noreferrer" target="_blank">JELD-WEN Canada: A Comprehensive Guide to Buying Interior Doors</a></li>
+<li><a href="https://kestdoor.com/solid-core-vs-hollow-core-interior-doors/" rel="nofollow noopener noreferrer" target="_blank">KEST: Solid Core vs Hollow Core Interior Doors</a></li>
+<li><a href="https://timbertown.ca/blog/how-to-choose-between-solid-doors-hollow-doors-and-solid-core-doors/" rel="nofollow noopener noreferrer" target="_blank">TimberTown: Choosing Between Hollow-Core and Solid-Core Doors</a></li>
+<li><a href="https://www.renorama.ca/shop/guides/interior-doors-hollow-core-vs-solid-core" rel="nofollow noopener noreferrer" target="_blank">Renorama: Interior Doors, Hollow vs Solid Core</a></li>
+<li><a href="https://uwgco.com/resources/solid-core-vs-hollow-core-doors/" rel="nofollow noopener noreferrer" target="_blank">UWG: Solid Core vs Hollow Core Doors</a></li>
+<li><a href="https://portal.madero.ca/doc/Interior2020.pdf" rel="nofollow noopener noreferrer" target="_blank">Madero: Interior Doors</a></li>
+<li><a href="https://synergyinconstruction.com/standards/general/wood-doors" rel="nofollow noopener noreferrer" target="_blank">SYNC: Wood Doors Construction Standard</a></li>
+<li><a href="https://baillargeondoors.com/wp-content/uploads/2021/11/technical-specification-arcat.pdf" rel="nofollow noopener noreferrer" target="_blank">Baillargeon Doors: Technical Specification</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/plywood-vs-particle-board-cabinets" target="_blank" rel="noopener">Plywood vs Particle Board Cabinets: Which Box Is Worth It</a></li>
+<li><a href="https://stateracontracting.com/blog/hardwood-vs-engineered-flooring" target="_blank" rel="noopener">Hardwood vs Engineered Flooring: Which Should You Choose?</a></li>
+<li><a href="https://stateracontracting.com/blog/rockwool-vs-fiberglass-insulation" target="_blank" rel="noopener">Rockwool vs Fiberglass Insulation: Which to Choose for a Calgary Renovation</a></li>
+<li><a href="https://stateracontracting.com/blog/fiberglass-vs-vinyl-windows" target="_blank" rel="noopener">Fibreglass vs Vinyl Windows: What Suits a Calgary Home</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
