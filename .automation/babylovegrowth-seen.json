@@ -556,8 +556,8 @@
     "publishedAt": "2026-12-12"
   },
   "1430564": {
-    "status": "queued",
-    "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-10 + 3 days = 2026-12-13, estimated, not screenshot-confirmed; today's slot (2026-12-10) used by 1415915"
+    "status": "published",
+    "publishedAt": "2026-12-13"
   },
   "1434521": {
     "status": "queued",
