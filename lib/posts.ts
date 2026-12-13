@@ -27971,6 +27971,129 @@ Statera ContractingTalk Through Doors for Your RenovationShare what you're renov
       },
     ],
   },
+  {
+    slug: "acrylic-vs-cast-iron",
+    title: "Acrylic vs Cast Iron Tubs: Which Suits Your Calgary Bathroom?",
+    excerpt: "For most Calgary bathrooms, acrylic is the sensible pick: it’s light, it comes in far more shapes, and it doesn’t ask your floor to carry the weight of a small car. Cast iron earns its price when you take long soaks, plan to keep the tub for decades and have a floor that can take it.",
+    date: "2026-12-13",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1796697232837_Acrylic-and-cast-iron-tubs-side-by-side.jpeg",
+    coverAlt: "Acrylic vs Cast Iron Tubs: Which Suits Your Calgary Bathroom?",
+    category: "Industry News",
+    readingTime: "12 min read",
+    metaTitle: "Acrylic vs Cast Iron Tubs: Which Suits Your Calgary Bathroom?",
+    metaDescription: "Acrylic or cast iron bathtub? Compare heat, weight, floor support, lifespan and Canadian prices before your Calgary bathroom renovation.",
+    content: [
+      {
+        type: "html",
+        html: `<p>For most Calgary bathrooms, acrylic is the sensible pick: it’s light, it comes in far more shapes, and it doesn’t ask your floor to carry the weight of a small car. Cast iron earns its price when you take long soaks, plan to keep the tub for decades and have a floor that can take it. The choice is usually made by your joists and your doorway before it’s made by your taste, so it belongs in the renovation plan from day one. If you’re planning a full bathroom and want the tub, floor and permits handled together, our <a href="https://stateracontracting.com/services/bathroom-renovation-calgary" target="_blank" rel="noopener">bathroom renovation service</a> covers all of it.</p>
+Statera Contractingstateracontracting.comPlan Your Tub With the Whole BathroomStatera renovates Calgary bathrooms, helping bring your tub choice into the wider renovation plan.<a href="https://stateracontracting.com/services/bathroom-renovation-calgary">Bathroom Renovation</a>
+<h2>TL;DR</h2>
+<ul>
+<li>Acrylic feels warm the moment you step in, costs less, and is easy to carry and install. Cast iron feels cool at first, then holds heat well and has a very hard enamel surface.</li>
+<li>A cast iron tub commonly weighs 300 to 500 lb empty, versus roughly 60 to 120 lb for acrylic. That weight decides whether it suits an upper floor or an older house.</li>
+<li>In Canada, typical 2026 tub prices run about $1,200 to $3,500 for acrylic and $2,500 to $6,000 or more for cast iron, before delivery, labour and floor work.</li>
+<li>For 15 to 20 minute baths the heat difference is small. Cast iron pulls ahead on 45 minute soaks.</li>
+<li>Measure the delivery route and confirm the floor structure before you order either one.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#how-the-two-materials-feel-in-use">How the two materials feel in use</a></li>
+<li><a href="#durability-scratches-and-upkeep">Durability, scratches and upkeep</a></li>
+<li><a href="#weight-is-where-the-decision-gets-made">Weight is where the decision gets made</a></li>
+<li><a href="#what-each-one-costs-in-canada">What each one costs in Canada</a></li>
+<li><a href="#shape-size-and-style">Shape, size and style</a></li>
+<li><a href="#a-quick-word-on-the-floor-and-walls-around-the-tub">A quick word on the floor and walls around the tub</a></li>
+<li><a href="#which-one-to-choose">Which one to choose</a></li>
+<li><a href="#our-perspective">Our perspective</a></li>
+<li><a href="#planning-your-tub-with-statera">Planning your tub with Statera</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>How the two materials feel in use</h2>
+<p>An acrylic tub is a sheet of plastic that’s heated and vacuum-formed into shape, then usually reinforced underneath. Acrylic is a natural insulator, so <a href="https://vatero.com/blogs/guides/cast-iron-vs-acrylic-bathtubs" rel="nofollow noopener noreferrer" target="_blank">it feels warm to the touch right away</a>, though it can cool a little faster on a long soak. Better acrylic tubs add insulation or an in-line heater to close that gap.</p>
+<p>Cast iron is a heavy metal body coated in thick glossy enamel. It feels cold at first because the metal pulls heat out of the water quickly. Once it’s warmed up, its mass gives that heat back slowly, which is why people who love cast iron talk about long, steady soaks. Kohler Canada describes its <a href="https://www.kohler.ca/en/inspiration/buying-guides/bath-tub-buying-guide" rel="nofollow noopener noreferrer" target="_blank">enamelled cast iron baths</a> as having a rich colour and glossy finish with extra-thick, highly durable enamel, and acrylic as strong, flex-resistant and easy to clean.</p>
+<p>How much the heat matters depends on how you bathe. One Canadian retailer’s testing notes say an unheated cast iron tub absorbs heat from the bathwater at first, and that <a href="https://bathemp.ca/acrylic-vs-cast-iron-vs-stone-tubs/" rel="nofollow noopener noreferrer" target="_blank">the difference is small for 15 to 20 minute soaks</a>, while cast iron pulls ahead at around 45 minutes. The same source adds that the open water surface is the biggest route for heat loss in any tub. Deeper water, a smaller surface, a warm room and a hotter fill do more than the material does.</p>
+<p>So here’s the verdict: if you bathe for a quarter of an hour, don’t pay extra for cast iron’s heat retention. If you really do lie there for most of an hour with a book, it’s the one feature you’ll notice every time.</p>
+<h2>Durability, scratches and upkeep</h2>
+<p>Cast iron’s enamel is very hard and resists scratching. Over decades it can still chip if something heavy is dropped on it, and a chip in iron is a repair job rather than a quick fix. Vatero’s comparison says cast iron can last <a href="https://vatero.com/blogs/guides/cast-iron-vs-acrylic-bathtubs" rel="nofollow noopener noreferrer" target="_blank">generations with care</a>.</p>
+<p>Acrylic has a softer surface. It scratches more easily and can dull over time, but the same comparison notes that scratches are often buffed or filled back to near-invisible. Acrylic also resists chipping and cracking in everyday use, and it’s simple to clean. Use a non-abrasive cleaner and a soft cloth, because gritty powders are what dull the finish.</p>
+<p>On lifespan, acrylic is long-lived but typically shorter than iron. You should expect to enjoy a good acrylic tub for many years, and a cast iron one potentially for the rest of your time in the house. If you’re renovating a home you plan to sell in five to ten years, that extra lifespan won’t return its cost at resale.</p>
+<p>One thing applies to both: the tub needs support. An acrylic tub still needs a level, continuous base or mortar bed under it so the bottom doesn’t flex. <a href="https://www.plumbingmarket.ca/blogs/choosing-products-for-your-bathroom/acrylic-tub-vs-cast-iron-tub" rel="nofollow noopener noreferrer" target="_blank">Flexing leads to stress cracks</a>, and this is one of the most common reasons a cheap tub fails early. The install matters as much as the shell.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1796697318123_Durability-scratches-and-upkeep.jpeg" alt="Durability, scratches and upkeep" /></p>
+<h2>Weight is where the decision gets made</h2>
+<p>This is the part homeowners underestimate. A typical acrylic freestanding tub weighs about <a href="https://vatero.com/blogs/guides/cast-iron-vs-acrylic-bathtubs" rel="nofollow noopener noreferrer" target="_blank">60 to 120 lb empty, while a comparable cast iron tub weighs 300 to 500 lb</a>, and once it’s full of water and a bather it can pass 800 to 1,000 lb. One Canadian listing for an enamelled cast iron clawfoot tub shows <a href="https://www.plumbingmarket.ca/blogs/choosing-products-for-your-bathroom/best-freestanding-bathtubs-canada-budget-brand" rel="nofollow noopener noreferrer" target="_blank">425 lb (193 kg) empty</a>. Water adds roughly 8.3 lb per gallon on top of that.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1796697295663_Weight-ranges-for-acrylic-and-cast-iron-tubs.jpeg" alt="Weight ranges for acrylic and cast iron tubs" /></p>
+<p>That load changes the job in three ways.</p>
+<p><strong>Getting it in.</strong> A cast iron tub usually needs two to four strong people, a clear route and no tight turns. Plumbing Market’s guide says to <a href="https://www.plumbingmarket.ca/blogs/choosing-products-for-your-bathroom/acrylic-tub-vs-cast-iron-tub" rel="nofollow noopener noreferrer" target="_blank">measure every access point before ordering</a>: doorways, stairs, landings and, in a condo, the elevator and hallways. An acrylic tub goes through a standard doorway and up a staircase with far less drama.</p>
+<p><strong>What it sits on.</strong> The same guide says a contractor may need to assess joists, subfloor condition and access routes for cast iron, and sometimes reinforce the floor, especially for upper-floor bathrooms, older homes and condo renovations. A clawfoot style concentrates the whole load on four small feet, so the check matters even more there.</p>
+<p><strong>What it does to the schedule.</strong> If the floor needs reinforcing, that work happens before the tub goes in and before tile, which is much cheaper to do while the bathroom is already opened up.</p>
+<p>In Calgary that plays out in a few familiar ways. A second-floor bathroom in a 1990s infill or a newer two-storey is where a heavy tub gets questioned first. A main-floor or basement bathroom on a concrete slab is a far easier home for cast iron. In a typical full renovation we’re already down to the framing, so checking the structure before committing to a tub costs very little extra.</p>
+<h2>What each one costs in Canada</h2>
+<p>Prices vary by brand, size and style, but there’s a reliable gap. Vatero’s 2026 Canadian pricing puts a typical acrylic freestanding tub at <a href="https://vatero.com/blogs/guides/cast-iron-vs-acrylic-bathtubs" rel="nofollow noopener noreferrer" target="_blank">roughly $1,200 to $3,500</a>, and a comparable cast iron tub at roughly $2,500 to $6,000 or more. A September 2026 Canadian price list shows acrylic freestanding tubs <a href="https://www.plumbingmarket.ca/blogs/choosing-products-for-your-bathroom/best-freestanding-bathtubs-canada-budget-brand" rel="nofollow noopener noreferrer" target="_blank">starting at $1,459.50 and reaching $2,706.75</a>, with an enamelled cast iron clawfoot at $2,096.50. Stone-resin tubs start above $4,000.</p>
+<p>The tub price is only part of the bill. Several things change the total:</p>
+<ul>
+<li>Delivery and handling, which grow with weight and with how hard the route is.</li>
+<li>Installation labour. One Canadian guide says cast iron install labour is <a href="https://monblari.com/blogs/guide/acrylic-vs-cast-iron-tub-pro-con-cost-which-wins" rel="nofollow noopener noreferrer" target="_blank">often 30 to 50% higher than acrylic</a>, a rough figure that depends on the house.</li>
+<li>Floor reinforcement, if the structure needs it.</li>
+<li>Plumbing changes, particularly if you’re moving from an alcove tub to a freestanding one and the drain and supply lines have to move.</li>
+<li>Removing the old tub. A cast iron one is heavy to take out, and the hauling and disposal need planning. A guide to <a href="https://melbournecityrubbish.com.au/bathroom-renovation-waste" target="_blank" rel="nofollow noopener noreferrer">bathroom renovation waste disposal</a> covers the kinds of debris a bathroom gut produces.</li>
+<li>Permits where the work calls for them.</li>
+</ul>
+<p>If you’re budgeting the whole room, our guides to <a href="https://stateracontracting.com/blog/bathroom-renovation-calgary-cost-2026" target="_blank" rel="noopener">bathroom renovation costs in Calgary</a> and the <a href="https://stateracontracting.com/blog/cost-to-renovate-a-small-bathroom" target="_blank" rel="noopener">cost to renovate a small bathroom</a> show where a tub fits among the other line items.</p>
+<h2>Shape, size and style</h2>
+<p>Acrylic wins on variety. Because it’s formed in a mould, it comes in alcove tubs, drop-ins, corner tubs, modern ovals and deep soakers, with sizes that suit small bathrooms. If you’re working with a standard 60-inch alcove in a Calgary townhouse, acrylic gives you the most options at the lowest weight.</p>
+<p>Cast iron owns the classic look: the clawfoot, the slipper, the heavy rolled-rim freestanding tub. If that’s the look you want in a larger bathroom, it’s the real thing, and the enamel colour and gloss are hard to match.</p>
+<p>A freestanding tub of either type also changes the room’s layout. It needs clearance on every side, a floor-mounted or wall-mounted filler, and a drain location that works. A <a href="https://stateracontracting.com/blog/curbless-shower-pros-cons" target="_blank" rel="noopener">curbless shower plan</a> and a freestanding tub in the same room both need decisions about slope and drain placement early, so settle them together.</p>
+<p>Whichever tub you pick, check that it carries a CSA or cUPC mark, which shows it has been tested to plumbing standards used in Canada. A good steam-handling fan also helps the finish of the room; see our note on <a href="https://stateracontracting.com/blog/bathroom-fan-sizing" target="_blank" rel="noopener">sizing a bathroom fan</a>.</p>
+<h2>A quick word on the floor and walls around the tub</h2>
+<p>People who search this comparison often also wonder about tile. In short, porcelain is dense and highly stain-resistant, while marble is sensitive to acids and should be sealed where staining is a risk, according to the <a href="https://onni.com/wp-content/uploads/2022/08/Hard_Surface_Maintenance_Guide_2017_2019.pdf" rel="nofollow noopener noreferrer" target="_blank">Terrazzo, Tile and Marble Association of Canada’s maintenance guide</a>. That makes porcelain the lower-upkeep choice for a wet room, and either one needs a waterproof assembly behind it.</p>
+<h2>Which one to choose</h2>
+<p>Choose acrylic if the bathroom is on an upper floor, the house is older, the access is tight, you want a particular shape or you’d rather put money into the rest of the room. A good acrylic tub with proper support will serve you well for many years.</p>
+<p>Choose cast iron if the bathroom is on the main floor or on a slab, the route in is clear, you take long soaks and you want a tub for the long term or a true clawfoot look. Confirm the floor first and budget for the extra handling.</p>
+<p>If you’re still on the fence, the weight question usually breaks the tie. Ask what the floor can carry, then choose from the tubs that qualify.</p>
+<h2>Our perspective</h2>
+<blockquote>
+<p>Most of the tub conversations we have with homeowners start with looks and end with the floor. That’s the right order to reverse. Before you fall in love with a design, we want to know where the bathroom sits in the house, how the tub will get through the door and what’s under the subfloor.</p>
+<p>Our approach is to handle those questions inside the renovation rather than after it. We’re a family-owned team that manages each project directly, and we talk with you every day while the work is underway. Design is included with our builds, so the tub, the layout, the tile and the plumbing are decided together, and we manage the permits and build to code.</p>
+<p>If you want cast iron, we’ll plan the route and the floor around it. If acrylic suits the room better, we’ll tell you so. Either way, you end up with a tub that fits the bathroom you actually have.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Planning your tub with Statera</h2>
+<p>We’re a licensed and insured Calgary renovation company, and we also work in nearby areas including Okotoks, Cochrane and Airdrie. Our bathroom renovations include design, permit management and building code compliance, so the tub choice, the floor under it and the paperwork are handled as one project rather than three.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<p>When you’re ready to talk through your bathroom, start on our <a href="https://stateracontracting.com/services/bathroom-renovation-calgary" target="_blank" rel="noopener">bathroom renovation page</a> and book a consultation. If you’d like to see more layouts first, our <a href="https://stateracontracting.com/blog/bathroom-remodel-ideas-your-2026-alberta-guide" target="_blank" rel="noopener">2026 Alberta bathroom remodel ideas</a> is a good place to browse.</p>
+<h2>FAQ</h2>
+<h3>Is a cast iron tub better than acrylic?</h3>
+<p>It’s harder-wearing and holds heat longer on a long soak, so for durability and steady warmth it’s better. It’s also heavier, costs more and needs a floor that can carry it. For a typical upper-floor bathroom or a short daily bath, acrylic is usually the better fit.</p>
+<h3>Does a cast iron tub need a reinforced floor?</h3>
+<p>Often it needs at least an assessment. At 300 to 500 lb empty plus the water, a contractor should check the joists and subfloor, particularly on upper floors and in older homes. On a concrete slab the question is usually simpler, but the route into the room still needs measuring.</p>
+<h3>How long does each type last?</h3>
+<p>Cast iron can last for generations with care, while acrylic typically lasts a long time but shorter than iron. A reinforced, fully supported acrylic tub performs reliably for years, and the install quality affects its life as much as the material does.</p>
+<h3>Can I clean an acrylic tub with dish soap?</h3>
+<p>Mild soap and a soft cloth are fine. Avoid abrasive powders and scrubbing pads, which dull the surface and can leave scratches that hold stains.</p>
+Statera ContractingTalk Through Your Tub ChoiceReach out to discuss your Calgary bathroom renovation and how your tub choice fits into the wider project.<a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">statera.contracting@gmail.com</a>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://vatero.com/blogs/guides/cast-iron-vs-acrylic-bathtubs" rel="nofollow noopener noreferrer" target="_blank">Cast Iron vs. Acrylic Bathtub: Full Comparison, Vatero</a></li>
+<li><a href="https://www.kohler.ca/en/inspiration/buying-guides/bath-tub-buying-guide" rel="nofollow noopener noreferrer" target="_blank">Bathtub Size &amp; Buying Guide, Kohler Canada</a></li>
+<li><a href="https://bathemp.ca/acrylic-vs-cast-iron-vs-stone-tubs/" rel="nofollow noopener noreferrer" target="_blank">Which Freestanding Tub Holds Heat Longest?, Bath Emporium</a></li>
+<li><a href="https://www.plumbingmarket.ca/blogs/choosing-products-for-your-bathroom/acrylic-tub-vs-cast-iron-tub" rel="nofollow noopener noreferrer" target="_blank">Acrylic Tub vs Cast Iron Tub: Which Fits Best?, Plumbing Market</a></li>
+<li><a href="https://www.plumbingmarket.ca/blogs/choosing-products-for-your-bathroom/best-freestanding-bathtubs-canada-budget-brand" rel="nofollow noopener noreferrer" target="_blank">Best Freestanding Bathtubs Canada 2026, Plumbing Market</a></li>
+<li><a href="https://monblari.com/blogs/guide/acrylic-vs-cast-iron-tub-pro-con-cost-which-wins" rel="nofollow noopener noreferrer" target="_blank">Acrylic vs Cast Iron Tub: Pro, Con, Cost &amp; Which Wins, MonBlari</a></li>
+<li><a href="https://onni.com/wp-content/uploads/2022/08/Hard_Surface_Maintenance_Guide_2017_2019.pdf" rel="nofollow noopener noreferrer" target="_blank">2017-2019 Hard Surface Maintenance Guide, TTMAC</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/bathroom-renovation-calgary-cost-2026" target="_blank" rel="noopener">Bathroom Renovation Calgary 2026 Cost Guide</a></li>
+<li><a href="https://stateracontracting.com/blog/bathroom-remodel-ideas-your-2026-alberta-guide" target="_blank" rel="noopener">Bathroom remodel ideas: your 2026 Alberta guide</a></li>
+<li><a href="https://stateracontracting.com/blog/wet-room-bathroom" target="_blank" rel="noopener">Wet Room Bathrooms: Design, Waterproofing and Cost in Calgary</a></li>
+<li><a href="https://stateracontracting.com/blog/tile-shower-cost-calgary" target="_blank" rel="noopener">Calgary Tile Shower Costs: $1,800–$4,500, What Contractors Insist On</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
