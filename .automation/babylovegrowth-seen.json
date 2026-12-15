@@ -566,5 +566,9 @@
   "1453073": {
     "status": "queued",
     "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-14 + 3 days = 2026-12-17, estimated, not screenshot-confirmed; today's slot (2026-12-14) used by 1434521"
+  },
+  "1456174": {
+    "status": "queued",
+    "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-15 + 3 days = 2026-12-18, estimated, not screenshot-confirmed; today's slot (2026-12-15) unused because no article is due yet (1453073 estimated 2026-12-17)"
   }
 }
