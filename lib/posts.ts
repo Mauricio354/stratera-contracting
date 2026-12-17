@@ -28237,6 +28237,147 @@ Statera ContractingDiscuss Your Shower RenovationContact Statera Contracting to 
       },
     ],
   },
+  {
+    slug: "exterior-color-trends-2026",
+    title: "Exterior Colour Trends 2026: What Calgary Homes Are Wearing",
+    excerpt: "The exterior colours Canadian designers and paint makers are pointing to for 2026 are warm and drawn from nature: creamy off-whites, muted sage and forest greens, taupes and tans, and charcoal or iron ore in place of true black.",
+    date: "2026-12-17",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1797104001577_Calgary-home-with-sage-siding-and-charcoal-roof.jpeg",
+    coverAlt: "Exterior Colour Trends 2026: What Calgary Homes Are Wearing",
+    category: "Industry News",
+    readingTime: "12 min read",
+    metaTitle: "Exterior Colour Trends 2026: What Calgary Homes Are Wearing",
+    metaDescription: "The 2026 exterior colour trends for Canadian homes: warm whites, sage and forest greens, softened darks. How to pick one that works on a Calgary house.",
+    content: [
+      {
+        type: "html",
+        html: `<p>The exterior colours Canadian designers and paint makers are pointing to for 2026 are warm and drawn from nature: creamy off-whites, muted sage and deeper forest greens, taupes and tans, and charcoal or iron ore in place of true black. Stark white and flat grey are on the way out. For a Calgary house, the right pick depends less on the trend than on your siding, roof, brick and the light on each side of the house, and that’s where a plan made before the painters or siding crew arrive pays off.</p>
+Statera ContractingPlan Your Exterior RenovationStatera Contracting handles exterior work in Calgary and nearby areas, helping you connect colour choices with the work your home needs.<a href="https://stateracontracting.com/">Visit</a>
+<h2>TL;DR</h2>
+<ul>
+<li>Warm creamy whites, soft greige and taupe are replacing bright white and cool grey.</li>
+<li>Sage, olive and deeper botanical greens are the most repeated new colour across Canadian sources.</li>
+<li>Dark exteriors are staying, but in softened charcoal, iron ore, deep navy or espresso rather than pure black.</li>
+<li>Fixed elements (roof, brick, windows, stone) decide your palette before any trend does, and you should check large samples on every side of the house in different light.</li>
+<li>A colour change is easiest to get right when it’s planned together with any siding, window, trim or door work.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#the-colours-that-keep-showing-up">The colours that keep showing up</a></li>
+<li><a href="#palettes-that-work-together">Palettes that work together</a></li>
+<li><a href="#what-calgary-adds-to-the-picture">What Calgary adds to the picture</a></li>
+<li><a href="#choosing-from-your-fixed-elements">Choosing from your fixed elements</a></li>
+<li><a href="#when-the-colour-is-part-of-a-bigger-exterior-job">When the colour is part of a bigger exterior job</a></li>
+<li><a href="#our-view-on-the-2026-palette">Our view on the 2026 palette</a></li>
+<li><a href="#plan-your-exterior-with-statera">Plan your exterior with Statera</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>The colours that keep showing up</h2>
+<p>Read enough 2026 forecasts and the same three families repeat: warm light neutrals, nature-inspired greens and softened darks.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1797104052481_Three-recurring-exterior-colour-families-for-2026.jpeg" alt="Three recurring exterior colour families for 2026" /></p>
+<p><strong>Warm off-whites and neutrals.</strong> <a href="https://www.cloverdalepaint.com/about-us-overview/blog/details/cloverdale-paint/2026/07/07/exterior-colour-trends-for-2026--nature-inspired-neutrals-shape-the-year-ahead" rel="nofollow noopener noreferrer" target="_blank">Cloverdale Paint’s 2026 exterior forecast</a> points to soft warm off-whites (Brie, EX169) and warm taupes (Burlywood, EX070). In <a href="https://www.cbc.ca/life/home/2026-exterior-home-paint-colour-trends-warming-up-9.7217117" rel="nofollow noopener noreferrer" target="_blank">CBC Life’s report</a>, a Toronto designer and a Vancouver designer both say homeowners are choosing creamy whites over bright white. <a href="https://www.colourco.ca/blogs/news/exterior-colour-trends-canadian-homes" rel="nofollow noopener noreferrer" target="_blank">Colour Company’s Canadian guidance</a> describes the same drift from crisp white to soft ivory, pale greige and muted putty.</p>
+<p><strong>Greens.</strong> Muted sage (Ground Sage, EX031) and a deeper botanical green (Tree of Heaven, EX192) are both on Cloverdale’s list. <a href="https://www.architecturaldigest.com/gallery/exterior-house-colors" rel="nofollow noopener noreferrer" target="_blank">Architectural Digest</a> reports that Valspar named Warm Eucalyptus its 2026 Colour of the Year and mentions an earthy green as a swap for black siding. Behr’s senior director of colour strategy told <a href="https://www.homesandgardens.com/decor/nature-merged-exterior-colors" rel="nofollow noopener noreferrer" target="_blank">Homes and Gardens</a> that sage, olive and mossy greens read as calm and stable, and that clay and terracotta add warmth in place of the high-contrast schemes of the last decade.</p>
+<p><strong>Softened darks.</strong> Dark exteriors haven’t gone anywhere, but the black has changed. The designers in the CBC piece say even black-and-white houses now use charcoal or iron ore rather than true black. Deep navy, espresso brown and forest green fill the same role. Project of the Month’s Canadian forecast adds a practical point: darker earthy tones hide dirt, weathering and water marks better than pale ones.</p>
+<p>The big paint brands agree on warmth too. Sherwin-Williams chose Universal Khaki, a warm earthy tan, for 2026, and Benjamin Moore chose Silhouette, an espresso brown with charcoal undertones, according to <a href="https://www.meltflexai.com/blog/exterior-house-colors-2026" rel="nofollow noopener noreferrer" target="_blank">a 2026 trend roundup</a>. Home Hardware’s BeautiTone brand picked <a href="https://www.homehardware.ca/en/beautitone/beautitone-exterior-colour-of-the-year" rel="nofollow noopener noreferrer" target="_blank">Bark, a transparent wood stain</a>, as its 2026 exterior colour, which tells you how far the wood-toned look has spread.</p>
+<p>If you want a wider view of how colour is moving across the whole house, <a href="https://surfacesgalore.com/blogs/news/2026-interior-design-trends-top-5-color-and-home-moves-you-should-actually-try/" target="_blank" rel="nofollow noopener noreferrer">2026 colour and design trends</a> gives an overview of the leading palettes and how they lift curb appeal.</p>
+<h2>Palettes that work together</h2>
+<p>A single colour on a swatch tells you little. What matters is the body colour, trim and door together. <a href="https://www.canadianliving.com/article/6-exterior-paint-colour-combos-you-won-t-regret-in-5-years-663539647" rel="nofollow noopener noreferrer" target="_blank">Canadian Living</a> published six coordinated palettes in July 2026, each built around a house style. Three are worth knowing for Calgary streets:</p>
+<table>
+<thead>
+<tr>
+<th>Style</th>
+<th>Example combination from the article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scandi-style minimalist</td>
+<td>Whistler Snow (Sico), Indian River (Benjamin Moore), Boreal Forest (Sico)</td>
+</tr>
+<tr>
+<td>Sleek modern</td>
+<td>Cement Gray (Benjamin Moore), Rust (Sico), Portico (Peinture MF)</td>
+</tr>
+<tr>
+<td>Contemporary classic</td>
+<td>Brown Tobacco (Sico), Smoky Blue (Sherwin-Williams), Ancestral (Behr)</td>
+</tr>
+</tbody>
+</table>
+<p>The other three (sunny farmhouse, traditional coastal and colourful charm) follow the same logic of one calm body colour, a deeper or warmer accent and a door that gets some personality.</p>
+<p>Two other ideas come up often. The first is colour drenching: one colour across siding, trim and accents. <a href="https://www.gentek.ca/blog/2026-exterior-color-trends-in-siding-trim-and-design/" rel="nofollow noopener noreferrer" target="_blank">Gentek</a> names it as a major 2026 trend and suggests shades such as Storm, Rockwell Blue and Monterey Sand. The second is controlled contrast. Vancouver designer Sonia Namdarian told CBC Life that larger houses can handle more contrast between body and trim, while smaller homes need softer transitions. A bungalow in Altadore or Airdrie probably wants the drenched or tonal version. A big two-storey in Aspen Woods can carry a darker body with lighter trim.</p>
+<p>White hasn’t disappeared. Gentek’s national retail sales manager told <a href="https://buildandreno.ca/features/covered-off-siding-trends-in-2026/" rel="nofollow noopener noreferrer" target="_blank">Build &amp; Reno</a> that after five years of near-universal demand for black, white is making a significant comeback in vinyl siding, especially in board-and-batten profiles. The same magazine reports that mixed-material fronts are becoming normal: for example, horizontal metal siding on the sides with board-and-batten at the entrance.</p>
+<h2>What Calgary adds to the picture</h2>
+<p>Calgary has big skies, strong light at altitude, cold winters and sudden temperature swings. Paint on a Calgary house works hard. Cloverdale’s <a href="https://www.cloverdalepaint.com/for-professionals/colour/exterior-paint-colours/narrative-colour-palette" rel="nofollow noopener noreferrer" target="_blank">Narrative exterior palette</a> is a set of more than 100 colours chosen for performance under Canadian UV, temperature swings and moisture, and it’s meant for use across wood, fibre cement, masonry and metal. That’s a useful starting list if you’d like colours with a track record on Canadian buildings.</p>
+<p>On the look, a Calgary real estate team’s guide says <a href="https://www.calgary.com/blog/painting-your-home-what-colors-should-you-paint/" rel="nofollow noopener noreferrer" target="_blank">sage green, stone grey and soft sand</a> suit Calgary’s natural surroundings, and that deep navy, forest green or a warm black front door adds personality. It also advises checking neighbourhood character and any community colour guidelines before you paint. Some newer Calgary and area communities (think Cochrane, Okotoks and Airdrie developments) have architectural controls, so ask your community association before you choose.</p>
+<p>The trend lines up well with the prairie setting. Warm taupes, sage and charcoal sit comfortably next to grass, gravel, bare winter trees and a pale sky. Bright white against Calgary snow tends to look harsh, while creamy white doesn’t.</p>
+<h2>Choosing from your fixed elements</h2>
+<p>The colours you can’t change decide the palette. CBC Life’s designers recommend starting there: brown asphalt shingles call for a paint with brown undertones, and the colour also has to sit well with your windows, any existing siding and the grass, cement or gravel around the house. Undertone is the hint of warm (yellow, red) or cool (blue, grey) inside a colour. Benjamin Moore’s colour marketing manager told Homes and Gardens that a warm terracotta brick calls for a different colour than cool slate or charcoal roofing.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1797104016628_Terracotta-brick-beside-charcoal-shingles-and-window.jpeg" alt="Terracotta brick beside charcoal shingles and window" /></p>
+<p>If you have brick or stone, look at the small flecks inside it rather than the main colour. Colour Company advises picking siding tones from the secondary flecks (charcoal, buff, cream, rust) instead of matching the dominant brick colour. A grey fleck in a red-brown brick, for instance, makes a charcoal trim look intentional.</p>
+<p>A practical order for deciding:</p>
+<ol>
+<li>Note the roof colour and its undertone, then the brick, stone and window frames.</li>
+<li>Choose two or three candidate body colours from the trend families above that share those undertones.</li>
+<li>Pick a trim colour one step lighter or deeper than the body, depending on whether you want tonal or contrasting.</li>
+<li>Choose the door last. It’s the one place where a stronger colour is a trend in itself, and CBC Life notes distinctive front doors remain popular.</li>
+</ol>
+<p>Then test. Cloverdale’s professional guidance says exterior colours should always be tried on site with larger samples or mock-ups, because daylight, orientation and surrounding materials change how they look. CBC Life’s designers pay special attention to north-facing walls, which lack direct sun, and Colour Company suggests moving a large sample board around the facade and looking at it in the morning, at midday and in the evening. In Calgary, where a low winter sun and a high summer sun are very different light, it’s worth looking in both seasons if you can. Benjamin Moore’s Arianna Barone also advises going a few shades darker than you think you want, because natural light casts colours lighter.</p>
+<h2>When the colour is part of a bigger exterior job</h2>
+<p>Paint is the cheapest way to change a facade, but the colour decision rarely stands alone. If your siding is faded, your stucco is cracking or your windows are due, the colour should be chosen along with the material. Siding takes colour differently from stucco, and factory-coloured vinyl or fibre cement comes in a fixed range. Our guides to <a href="https://stateracontracting.com/blog/vinyl-vs-fiber-cement" target="_blank" rel="noopener">vinyl versus fibre cement siding</a> and <a href="https://stateracontracting.com/blog/siding-vs-stucco" target="_blank" rel="noopener">siding versus stucco</a> cover how those choices affect upkeep and look, and the <a href="https://stateracontracting.com/blog/exterior-facelift-ideas" target="_blank" rel="noopener">exterior facelift ideas</a> page shows what combinations work on Calgary homes.</p>
+<p>Windows and the entry matter just as much to the final colour. Frame colour has to sit with the body and trim, which is worth settling before you order, and our piece on <a href="https://stateracontracting.com/blog/fiberglass-vs-vinyl-windows" target="_blank" rel="noopener">fibreglass and vinyl windows</a> goes through the options. A bold door looks best when the lighting is planned with it: see <a href="https://stateracontracting.com/blog/exterior-entry-lighting" target="_blank" rel="noopener">exterior entry lighting</a> for how the door reads after dark.</p>
+<p>If you’re adding a room or a second storey, the new walls have to match the old ones from day one. Matching a weathered existing colour to new material is much easier when the whole facade is repainted or re-clad, which is one reason colour planning belongs in the design stage of a <a href="https://stateracontracting.com/services/home-additions-calgary" target="_blank" rel="noopener">home addition</a>.</p>
+<p>For commercial buildings the same principles apply with a few extra considerations. Cloverdale’s palette notes repeatability for maintenance and expansion phases, which matters when a restaurant, pub or retail unit will be touched up or extended later. A warm neutral body with a deeper accent on the entrance suits a street-front tenancy, and your landlord or franchisor may set the brand colours, so confirm that first. Our <a href="https://stateracontracting.com/services/commercial-renovation-calgary" target="_blank" rel="noopener">commercial renovation</a> team works on restaurants, pubs, offices, retail and franchise build-outs.</p>
+<h2>Our view on the 2026 palette</h2>
+<blockquote>
+<p>We like where exterior colour is going. Warm whites, sage and softened charcoal suit Calgary light and Calgary architecture better than the bright white and cool grey that came before.</p>
+<p>The mistake we’d steer you away from is choosing a colour before you’ve looked at everything it has to live with: the roof, the brick, the windows, the neighbours. A trend colour that fights your shingles will look wrong in a year, and a plain colour that suits the house looks right for a decade.</p>
+<p>That’s why we plan exterior colour inside the whole project. Design is included with our builds, we manage the permits when the work needs them, and the same family-owned team is on your project from the first conversation to the last day. We’re licensed and insured, we build to code, and you get daily communication, so the colour decision never sits apart from the siding, trim or windows it depends on.</p>
+<p>If you’re partway through choosing, bring us your samples and we’ll look at them against the house.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Plan your exterior with Statera</h2>
+<p>Statera Contracting is a Calgary renovation company that also serves Okotoks, Cochrane, Airdrie and the surrounding area. We work on home additions, kitchens, bathrooms, basements and exterior work, as well as commercial projects such as restaurants and pubs. Our approach is fixed-price general contracting, with design included in our builds.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<p>If you want your 2026 colour choice built into a siding, window or addition project, <a href="https://stateracontracting.com" target="_blank" rel="noopener">talk to us at Statera Contracting</a> and we’ll start with a free consultation.</p>
+<h2>FAQ</h2>
+<h3>What will be the most popular exterior house colour in 2026?</h3>
+<p>There isn’t a single winner, but the leading direction is warm and natural: creamy off-white, sage or forest green, and taupe or tan. Darker homes are using charcoal, iron ore, navy or espresso instead of pure black.</p>
+<h3>What is the best colour for the outside of my house?</h3>
+<p>The best colour is the one that suits your roof, brick or stone, and windows. Start with their undertones, choose two or three candidates from the 2026 families, and check large samples on every side of the house in morning, midday and evening light.</p>
+<h3>Is black still in style for exteriors?</h3>
+<p>Yes, in a softer form. <a href="https://www.cbc.ca/life/home/2026-exterior-home-paint-colour-trends-warming-up-9.7217117" rel="nofollow noopener noreferrer" target="_blank">CBC Life’s designers</a> report homeowners choosing charcoal or iron ore rather than true black, often with warm wood tones or a cream trim to avoid a stark look.</p>
+<h3>Which colours hide weathering best?</h3>
+<p>Darker earthy tones such as deep browns, forest greens and charcoal hide dirt, weathering and water marks better than pale colours, according to Project of the Month. That’s a useful point on a house that sees Calgary’s road grime and freeze-thaw cycles.</p>
+<h3>Should I choose a colour before or after planning siding and windows?</h3>
+<p>Plan them together. Siding material, window frames and the front door all affect which colour works, and choosing them as one package avoids mismatches.</p>
+Statera ContractingTalk Through Your Exterior PlansShare what you are considering for your Calgary home and ask Statera Contracting about its exterior renovation work.<a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">statera.contracting@gmail.com</a>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.cloverdalepaint.com/about-us-overview/blog/details/cloverdale-paint/2026/07/07/exterior-colour-trends-for-2026--nature-inspired-neutrals-shape-the-year-ahead" rel="nofollow noopener noreferrer" target="_blank">Exterior Colour Trends for 2026: Nature-Inspired Neutrals (Cloverdale Paint)</a></li>
+<li><a href="https://www.cbc.ca/life/home/2026-exterior-home-paint-colour-trends-warming-up-9.7217117" rel="nofollow noopener noreferrer" target="_blank">Exterior home paint colour trends are finally warming up (CBC Life)</a></li>
+<li><a href="https://www.colourco.ca/blogs/news/exterior-colour-trends-canadian-homes" rel="nofollow noopener noreferrer" target="_blank">Exterior Colour Trends for Canadian Homes (Colour Company)</a></li>
+<li><a href="https://www.architecturaldigest.com/gallery/exterior-house-colors" rel="nofollow noopener noreferrer" target="_blank">29 Exterior House Colors That Will Add Major Curb Appeal (Architectural Digest)</a></li>
+<li><a href="https://www.homesandgardens.com/decor/nature-merged-exterior-colors" rel="nofollow noopener noreferrer" target="_blank">Why Nature-Merged Exterior Colors are the Key to Curb Appeal (Homes and Gardens)</a></li>
+<li><a href="https://www.meltflexai.com/blog/exterior-house-colors-2026" rel="nofollow noopener noreferrer" target="_blank">Exterior House Colors 2026-2027 trend roundup</a></li>
+<li><a href="https://www.homehardware.ca/en/beautitone/beautitone-exterior-colour-of-the-year" rel="nofollow noopener noreferrer" target="_blank">BeautiTone 2026 Exterior Colour of the Year (Home Hardware)</a></li>
+<li><a href="https://www.canadianliving.com/article/6-exterior-paint-colour-combos-you-won-t-regret-in-5-years-663539647" rel="nofollow noopener noreferrer" target="_blank">6 Exterior Paint Colour Combos You Won’t Regret in 5 Years (Canadian Living)</a></li>
+<li><a href="https://www.gentek.ca/blog/2026-exterior-color-trends-in-siding-trim-and-design/" rel="nofollow noopener noreferrer" target="_blank">2026 Exterior Colour Trends in Siding, Trim, and Design (Gentek)</a></li>
+<li><a href="https://buildandreno.ca/features/covered-off-siding-trends-in-2026/" rel="nofollow noopener noreferrer" target="_blank">Covered Off: Siding trends in 2026 (Build &amp; Reno Magazine)</a></li>
+<li><a href="https://www.cloverdalepaint.com/for-professionals/colour/exterior-paint-colours/narrative-colour-palette" rel="nofollow noopener noreferrer" target="_blank">Narrative Exterior Colour Palette (Cloverdale Paint)</a></li>
+<li><a href="https://www.calgary.com/blog/painting-your-home-what-colors-should-you-paint/" rel="nofollow noopener noreferrer" target="_blank">Best Paint Colours for Selling Your Home Fast (Calgary real estate guide)</a></li>
+<li><a href="https://surfacesgalore.com/blogs/news/2026-interior-design-trends-top-5-color-and-home-moves-you-should-actually-try/" target="_blank" rel="nofollow noopener noreferrer">2026 Interior Design Trends and Color Updates (SurfacesGalore)</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/exterior-facelift-ideas" target="_blank" rel="noopener">Exterior Facelift Ideas for Calgary Homes That Hold Up</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
