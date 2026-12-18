@@ -28378,6 +28378,165 @@ Statera ContractingTalk Through Your Exterior PlansShare what you are considerin
       },
     ],
   },
+  {
+    slug: "office-fit-out-checklist",
+    title: "Office Fit-Out Checklist for Calgary: From Lease to Move-In",
+    excerpt: "A fit-out goes smoothly when the decisions are made in the right order: how many people the space must hold, what the landlord has to approve, which permits apply, who builds it and what gets tested before anyone sits down.",
+    date: "2026-12-18",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1797145260563_Newly-fitted-Calgary-office-with-glazed-partitions.jpeg",
+    coverAlt: "Office Fit-Out Checklist for Calgary: From Lease to Move-In",
+    category: "Industry News",
+    readingTime: "11 min read",
+    metaTitle: "Office Fit-Out Checklist for Calgary: From Lease to Move-In",
+    metaDescription: "A practical office fit-out checklist for Calgary businesses: space planning, landlord approvals, permits, build stages and the handover checks before staff move in.",
+    content: [
+      {
+        type: "html",
+        html: `<p>A fit-out goes smoothly when the decisions are made in the right order: how many people the space must hold, what the landlord has to approve, which permits apply, who builds it and what gets tested before anyone sits down. This checklist follows that order for an office in Calgary or the surrounding area. If you’d rather have one contractor carry the design, permits and construction, our <a href="https://stateracontracting.com/services/commercial-renovation-calgary" target="_blank" rel="noopener">commercial renovation team</a> does that for offices, retail and restaurants.</p>
+Statera Contractingstateracontracting.comPlan Your Calgary Office Fit-OutStatera Contracting handles commercial renovation projects, including office fit-outs, for businesses in Calgary and surrounding areas.<a href="https://stateracontracting.com/services/commercial-renovation-calgary">Commercial Renovation</a>
+<h2>TL;DR</h2>
+<ul>
+<li>Settle headcount, hybrid policy and room list first, then test the plan on the real floor plate before you sign or build.</li>
+<li>In a leased Calgary tower, the landlord’s design manual sets your drawing deadlines, insurance minimums and contractor paperwork. Read it before you hire anyone.</li>
+<li>Plan for permits under the Alberta Building Code and Occupational Health and Safety rules, and build the review time into your schedule.</li>
+<li>Budget hard costs, soft costs, furniture, technology and contingency as separate lines.</li>
+<li>Finish with a documented handover: testing, as-built drawings, permit closure and a deficiency list.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#what-an-office-fit-out-covers">What an office fit-out covers</a></li>
+<li><a href="#step-1-plan-the-space-before-you-plan-the-finishes">Step 1: Plan the space before you plan the finishes</a></li>
+<li><a href="#step-2-landlord-approvals-and-pre-construction-checks">Step 2: Landlord approvals and pre-construction checks</a></li>
+<li><a href="#step-3-permits-and-code">Step 3: Permits and code</a></li>
+<li><a href="#step-4-budget-and-schedule">Step 4: Budget and schedule</a></li>
+<li><a href="#the-fit-out-stages-in-order">The fit-out stages in order</a></li>
+<li><a href="#before-staff-move-in">Before staff move in</a></li>
+<li><a href="#our-perspective">Our perspective</a></li>
+<li><a href="#talk-to-us-about-your-office">Talk to us about your office</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>What an office fit-out covers</h2>
+<p>A fit-out turns an empty or outdated shell into a working office. The Government of Canada’s <a href="https://wiki.gccollab.ca/images/7/7a/Workplace_Fit-up_Standards_EN.pdf" rel="nofollow noopener noreferrer" target="_blank">Workplace Fit-up Standards</a> give a useful picture of the full scope. A typical office fit-up includes partitions, doors and glazing, finishes, millwork, plumbing, HVAC, fire protection, electrical, IT and telecom systems, and furnishings. The same standard lists lighting and power distribution, motion-sensor lighting controls, relocated fire alarm points, sound masking, structured cabling, Wi-Fi infrastructure, window coverings, kitchen equipment and signage, including fire exit routes.</p>
+<p>That list is written for federal offices, so treat it as a prompt for what you might forget rather than a spec you must match. Most small and mid-size Calgary offices skip things like sound masking. They rarely skip the cabling, the lighting or the fire alarm changes, and those are the items that surprise people on the budget.</p>
+<p>If you’d like a Calgary-specific walk through the contractor side, our guide to <a href="https://stateracontracting.com/blog/office-renovations" target="_blank" rel="noopener">office renovations in Alberta</a> covers it in more detail.</p>
+<h2>Step 1: Plan the space before you plan the finishes</h2>
+<p>Start with people, not paint. Write down current headcount, expected headcount in two to three years, and how often staff are actually in the office. The <a href="https://wiki.gccollab.ca/images/8/8e/GCworkplace_Design_Guide_2022_EN_FINAL_2022-10-07.pdf" rel="nofollow noopener noreferrer" target="_blank">GCworkplace Design Guide</a> stresses a functional programming step (surveys and workshops on how people work) before any design, because ratios that ignore real work habits lead to desks nobody uses and meeting rooms that are always full. It sorts offices into three activity profiles, Autonomous, Balanced and Interactive, depending on how much staff interact, and each sets a different mix of individual and collaborative workpoints.</p>
+<p>Then build a room list: open desks, private offices, meeting rooms of different sizes, a kitchenette, a server or IT closet, storage, reception, phone booths. Mark which rooms need doors, which need acoustic separation and which need windows.</p>
+<h3>How much space per employee</h3>
+<p>No single Calgary rule sets this, because it depends on how your team works. Public-sector standards give a range to sanity-check against:</p>
+<ul>
+<li>McGill University’s <a href="https://www.mcgill.ca/buildings/sites/buildings/files/office_areas.pdf" rel="nofollow noopener noreferrer" target="_blank">office area standards</a> (May 2024) target 11.5 m² (about 124 sq ft) of net assignable area per concurrent staff member, split roughly 60% individual workspace, 30% collaboration and 10% support space.</li>
+<li>The Government of the Northwest Territories’ <a href="https://www.inf.gov.nt.ca/sites/inf/files/office_space_standards_and_guidelines.pdf" rel="nofollow noopener noreferrer" target="_blank">office space standards</a> allow 22.0 m² per person for workgroups of one to five, down to 18.0 m² for groups of 40 or more. Those figures are older (2012) and include more private offices than most small businesses build today.</li>
+</ul>
+<p>Notice the phrase “concurrent” in the McGill figure. If half your staff are home on any given day, you plan for the people present at once, not the full payroll. That one decision can change the size of the space you lease.</p>
+<h3>Test-fit before you commit</h3>
+<p>Put the room list onto the actual floor plan, with the real column locations, window lines, washrooms and mechanical rooms. A layout that works on a generic rectangle often fails against a structural column or a fixed core. If you haven’t signed a lease yet, do this first. If you have, do it before you spend money on drawings.</p>
+<h2>Step 2: Landlord approvals and pre-construction checks</h2>
+<p>In a multi-tenant building the landlord’s tenant design and construction manual controls your timeline. The Calgary City Centre <a href="https://assets.cadillacfairview.com/m/4a8bb47f0fff21d7/original/Calgary-City-Centre-Construction-Improvements-Guide-January-2023-Revised-Contacts2.pdf" rel="nofollow noopener noreferrer" target="_blank">construction improvements guide</a> (January 2023) is a good example of what to expect:</p>
+<ul>
+<li>Three sets of drawings submitted at least 15 business days before you apply for a building permit.</li>
+<li>Up to 10 business days for the landlord to review them, and up to 10 more for each resubmission.</li>
+<li>A current Workers’ Compensation Board clearance certificate for the contractor.</li>
+<li>Insurance naming the landlord as additional insured, with a $5 million minimum.</li>
+<li>Criminal background checks, after-hours emergency contacts, and a CFAA certificate for fire alarm work.</li>
+<li>A critical-path schedule with completion dates.</li>
+</ul>
+<p>Other Canadian office towers ask for similar things. Fifth Avenue Place’s <a href="https://axiistenantapp.com/wp-content/uploads/2025/01/Fifth-Avenue-Place-Office-Tenant-TDCM-2022-10-27.pdf" rel="nofollow noopener noreferrer" target="_blank">tenant manual</a> requires final issued-for-construction plans at least 30 days before the fixturing period, with electrical, mechanical and structural drawings signed and sealed by the responsible engineer. Your own building will have its own numbers, so ask the property manager for the current manual on day one.</p>
+<p>A landlord review that bounces your drawings twice can cost you four weeks before the city even sees them. That is the most common way an office move-in date slips, and it is entirely avoidable when the drawing package matches the manual from the first submission.</p>
+<p>If your lease includes money toward the build, understand how a <a href="https://mlawrealestate.com/blog/what-is-tenant-improvement-allowance" target="_blank" rel="nofollow noopener noreferrer">tenant improvement allowance</a> works before you set the budget, since it affects what you pay up front and what the landlord expects in return.</p>
+<h2>Step 3: Permits and code</h2>
+<p>Tenant work in Calgary has to comply with the Alberta Building Code, the Alberta Fire Code and the Occupational Health and Safety Act, with permits issued through the City of Calgary. The Alberta government’s <a href="https://www.alberta.ca/system/files/custom_downloaded_images/infra-technical-design-requirements.pdf" rel="nofollow noopener noreferrer" target="_blank">Technical Design Requirements</a> (August 2026) also note that renovations of existing buildings are to follow Part 13 of NECB 2025, the energy code’s section on altering existing buildings. That matters for lighting and HVAC changes. If you’re unsure whether your scope triggers an energy code upgrade, your contractor or designer should confirm it before pricing.</p>
+<p>The Government of the Northwest Territories’ <a href="https://www.inf.gov.nt.ca/sites/inf/files/office_space_technical_standards.pdf" rel="nofollow noopener noreferrer" target="_blank">technical standards</a> recommend a code analysis for any existing building: occupant load, fire-resistance ratings, corridor and stair widths, exits and washroom fixture counts, with barrier-free work scheduled early. Adding people to a floor can push you over a washroom fixture count or an occupant load limit, and finding that after design is expensive.</p>
+<p>Accessibility belongs here too. The GCworkplace <a href="https://wiki.gccollab.ca/images/0/00/GCworkplace_Accessibility_and_Inclusivity_Guide_in_the_Built_Environment.pdf" rel="nofollow noopener noreferrer" target="_blank">accessibility guide</a> (January 2026), based on CSA/ASC B651:23, covers route widths and turning space, door hardware, luminance contrast and accessible kitchenettes. Use it as a design checklist even if your project isn’t federal.</p>
+<p>For how permits and occupancy approval work in practice here, see our notes on <a href="https://stateracontracting.com/blog/renovation-permits-calgary" target="_blank" rel="noopener">checking Calgary permits before demolition</a> and <a href="https://stateracontracting.com/blog/commercial-occupancy-permit-calgary" target="_blank" rel="noopener">commercial occupancy permits</a>.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1797145302488_Step-3-Permits-and-code.jpeg" alt="Step 3: Permits and code" /></p>
+<h2>Step 4: Budget and schedule</h2>
+<p>Split the budget into lines that behave differently:</p>
+<ol>
+<li>Hard costs: demolition, framing, drywall, ceilings, flooring, electrical, mechanical, millwork.</li>
+<li>Soft costs: design, engineering, permit fees, landlord review fees.</li>
+<li>Furniture.</li>
+<li>Technology: cabling, network equipment, AV, security.</li>
+<li>Contingency.</li>
+<li>GST and any landlord charges.</li>
+</ol>
+<p>Keeping furniture and technology out of the construction number stops a contractor’s price from looking higher than a competing quote that left them out. It also lets you see where a tenant allowance can and can’t be applied.</p>
+<p>For Calgary pricing context, we’ve written about <a href="https://stateracontracting.com/blog/office-renovation-cost-calgary" target="_blank" rel="noopener">what office renovations cost per square foot</a>, and a separate piece on the <a href="https://stateracontracting.com/blog/commercial-renovation-timeline-calgary" target="_blank" rel="noopener">commercial renovation timeline</a>. Timelines vary a lot with size and landlord process, so build your schedule backwards from the move-out date of your current space and add the landlord and permit review periods above before construction even starts.</p>
+<h2>The fit-out stages in order</h2>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1797145288136_Six-stages-from-office-brief-to-move-in.jpeg" alt="Six stages from office brief to move-in" /></p>
+<h3>1. Brief and programme</h3>
+<p>Headcount, hybrid policy, room list, budget range, target move date.</p>
+<h3>2. Design and test-fit</h3>
+<p>Layout on the real floor plan, then drawings: floor plan, reflected ceiling plan, finish and door schedules, and engineered mechanical and electrical drawings where the building requires them. The 2 Bloor Street East <a href="https://axiistenantapp.com/wp-content/uploads/2026/08/2-Bloor-Tenant-Design-and-Construction-Manual22691.13.pdf" rel="nofollow noopener noreferrer" target="_blank">design manual</a> in Toronto lists this same package, which is typical of large office buildings across Canada.</p>
+<h3>3. Approvals and pricing</h3>
+<p>Landlord review, permit application, fixed-price quote on approved drawings.</p>
+<h3>4. Construction</h3>
+<p>Demolition, rough-in of electrical, plumbing and mechanical, framing, inspections, drywall, ceilings, flooring, paint, millwork, then fixtures and devices. Noisy or disruptive work is often limited to after hours in occupied buildings, which the landlord manual will spell out.</p>
+<h3>5. Furniture and technology</h3>
+<p>Order furniture early, since it usually overlaps with construction. Cabling goes in before ceilings close, and network equipment and AV go in once finishes are done.</p>
+<h3>6. Commissioning, handover and move-in</h3>
+<p>Testing and paperwork, covered next.</p>
+<h2>Before staff move in</h2>
+<p>Calgary City Centre’s post-construction requirements show what a proper handover contains before tenant occupation: emergency lighting that meets the Alberta Building Code, pressure-tested sprinklers, air and water balance reports, calibrated controls, as-built drawings, permit closure documents, and a fire alarm verification report signed by a professional engineer. Other landlords, like the Exchange Tower, set a <a href="https://axiistenantapp.com/wp-content/uploads/2026/08/Exchange-Tower-Tenant-Design-and-Construction-Manual22732.11.pdf" rel="nofollow noopener noreferrer" target="_blank">deadline for close-out documents</a> of 60 days after substantial completion or you forfeit the construction deposit.</p>
+<p>A short move-in checklist:</p>
+<ul>
+<li>Occupancy or final inspection sign-off in hand.</li>
+<li>Fire alarm, emergency lighting and exit signage tested.</li>
+<li>Every network drop, phone and AV connection tested at the desk or room.</li>
+<li>HVAC balanced, with no hot or cold zones.</li>
+<li>Keys, access cards and alarm codes issued.</li>
+<li>Deficiency list written, with dates for each fix.</li>
+<li>Warranties, manuals, permits and drawings filed in one place.</li>
+</ul>
+<p>Walk the space with the deficiency list before the last payment is released. Small items like door closers, ceiling tiles and paint touch-ups are quicker to fix while the crew is still involved.</p>
+<h2>Our perspective</h2>
+<blockquote>
+<p>Most office fit-outs run into trouble before a single wall comes down. The drawings don’t match the landlord’s manual, the permit scope was guessed at, or the budget left out cabling and engineering fees. Each of those is a paperwork problem, and each one turns into lost weeks.</p>
+<p>That’s why we handle design as part of the build and manage the permit process ourselves. As a licensed and insured, family-owned Calgary team, we run each project directly and keep you updated daily, so you know where the drawings, the approvals and the site stand. Our work is fixed-price, which means you can compare a clear scope against your budget before anything starts.</p>
+<p>If you’re planning an office fit-out, start with the checklist above and bring us your floor plan and your lease. We’ll tell you what the building will require.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Talk to us about your office</h2>
+<p>Statera Contracting is a Calgary renovation company that also serves areas just outside the city, including Okotoks, Cochrane and Airdrie. Our <a href="https://stateracontracting.com/services/commercial-renovation-calgary" target="_blank" rel="noopener">commercial renovation service</a> covers office, retail, restaurant and franchise build-outs, with design, permit handling and construction under one fixed-price contract.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<p>Bring your lease, floor plan and target move date, and we’ll go through the checklist with you for your building.</p>
+<h2>FAQ</h2>
+<h3>How long does an office fit-out take?</h3>
+<p>It depends on size, the building and how quickly approvals move. The stages that surprise people are landlord drawing review and permitting, which come before construction starts. Our <a href="https://stateracontracting.com/blog/tenant-improvement-calgary" target="_blank" rel="noopener">timeline guide</a> walks through tenant improvement stages in Calgary.</p>
+<h3>What’s the difference between a fit-out and a build-out?</h3>
+<p>The terms overlap and people use them for the same job. Build-out usually suggests working from a bare shell, and fit-out suggests finishing an already-built space. The checklist is the same either way: plan, approvals, permits, construction, handover.</p>
+<h3>Do I need a permit for an office fit-out in Calgary?</h3>
+<p>Most tenant work that changes walls, electrical, mechanical systems or fire protection needs a permit, and the work must meet the Alberta Building Code. Your scope decides this, so confirm it before demolition. We handle permits as part of our commercial projects, and our <a href="https://stateracontracting.com/blog/pre-construction-checklist" target="_blank" rel="noopener">pre-construction checklist</a> explains what to have ready.</p>
+<h3>Can we stay in the space during the work?</h3>
+<p>Sometimes, depending on the scope and the building’s rules on noise and after-hours work. See our guide on <a href="https://stateracontracting.com/blog/renovating-while-open" target="_blank" rel="noopener">renovating while open</a> for how that gets planned.</p>
+Statera ContractingDiscuss Your Office RenovationReach out to discuss your Calgary office project and Statera Contracting’s commercial renovation work for businesses.Statera Contracting<a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">Email usstatera.contracting@gmail.com</a><a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://wiki.gccollab.ca/images/7/7a/Workplace_Fit-up_Standards_EN.pdf" rel="nofollow noopener noreferrer" target="_blank">Government of Canada Workplace Fit-up Standards</a></li>
+<li><a href="https://wiki.gccollab.ca/images/8/8e/GCworkplace_Design_Guide_2022_EN_FINAL_2022-10-07.pdf" rel="nofollow noopener noreferrer" target="_blank">GCworkplace Design Guide</a></li>
+<li><a href="https://wiki.gccollab.ca/images/0/00/GCworkplace_Accessibility_and_Inclusivity_Guide_in_the_Built_Environment.pdf" rel="nofollow noopener noreferrer" target="_blank">GCworkplace Accessibility and Inclusivity Guide</a></li>
+<li><a href="https://www.mcgill.ca/buildings/sites/buildings/files/office_areas.pdf" rel="nofollow noopener noreferrer" target="_blank">McGill University office area standards</a></li>
+<li><a href="https://www.inf.gov.nt.ca/sites/inf/files/office_space_standards_and_guidelines.pdf" rel="nofollow noopener noreferrer" target="_blank">GNWT office space standards and guidelines</a></li>
+<li><a href="https://www.inf.gov.nt.ca/sites/inf/files/office_space_technical_standards.pdf" rel="nofollow noopener noreferrer" target="_blank">GNWT office space technical standards</a></li>
+<li><a href="https://assets.cadillacfairview.com/m/4a8bb47f0fff21d7/original/Calgary-City-Centre-Construction-Improvements-Guide-January-2023-Revised-Contacts2.pdf" rel="nofollow noopener noreferrer" target="_blank">Calgary City Centre construction improvements guide</a></li>
+<li><a href="https://axiistenantapp.com/wp-content/uploads/2025/01/Fifth-Avenue-Place-Office-Tenant-TDCM-2022-10-27.pdf" rel="nofollow noopener noreferrer" target="_blank">Fifth Avenue Place tenant design and construction manual</a></li>
+<li><a href="https://axiistenantapp.com/wp-content/uploads/2026/08/2-Bloor-Tenant-Design-and-Construction-Manual22691.13.pdf" rel="nofollow noopener noreferrer" target="_blank">2 Bloor Street East tenant design and construction manual</a></li>
+<li><a href="https://axiistenantapp.com/wp-content/uploads/2026/08/Exchange-Tower-Tenant-Design-and-Construction-Manual22732.11.pdf" rel="nofollow noopener noreferrer" target="_blank">Exchange Tower tenant design criteria manual</a></li>
+<li><a href="https://www.alberta.ca/system/files/custom_downloaded_images/infra-technical-design-requirements.pdf" rel="nofollow noopener noreferrer" target="_blank">Alberta Technical Design Requirements for Infrastructure Facilities</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/office-buildout-cost-calgary" target="_blank" rel="noopener">Office Build-Out Cost in Calgary: 2026 Budget Guide</a></li>
+<li><a href="https://stateracontracting.com/blog/tenant-improvement-calgary" target="_blank" rel="noopener">Commercial Renovation Calgary: TI Timeline Guide</a></li>
+<li><a href="https://stateracontracting.com/blog/pre-construction-checklist" target="_blank" rel="noopener">Pre-Construction Checklist for Calgary Renovations</a></li>
+<li><a href="https://stateracontracting.com/blog/commercial-occupancy-permit-calgary" target="_blank" rel="noopener">Hit Calgary’s 21 Business Day Target for Commercial Occupancy Permits</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
