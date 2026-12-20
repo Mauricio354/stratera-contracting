@@ -28680,6 +28680,168 @@ Statera ContractingDiscuss Your Calgary Retail RenovationReach out to discuss yo
       },
     ],
   },
+  {
+    slug: "universal-design-bathroom",
+    title: "Universal Design Bathroom: Layout, Dimensions and Calgary Rules",
+    excerpt: "A universal design bathroom works for a toddler, a teenager with a sprained ankle, a parent carrying laundry and a grandparent who uses a walker. Here’s how to plan the turning space, curbless shower, grab bar blocking and fixture heights during a Calgary renovation, using CMHC, CSA and Alberta guidance.",
+    date: "2026-12-20",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1797366694902_Accessible-bathroom-with-open-floor-space.jpeg",
+    coverAlt: "Universal Design Bathroom: Layout, Dimensions and Calgary Rules",
+    category: "Industry News",
+    readingTime: "12 min read",
+    metaTitle: "Universal Design Bathroom: Layout, Dimensions and Calgary Rules",
+    metaDescription: "Plan a universal design bathroom in Calgary: curbless shower, turning space, grab bar blocking and fixture heights from CMHC, CSA and Alberta guidance.",
+    content: [
+      {
+        type: "html",
+        html: `<p>A universal design bathroom works for a toddler, a teenager with a sprained ankle, a parent carrying laundry and a grandparent who uses a walker, all without anyone needing a “special” room. The decisions that make that possible are made before the tile goes up: how much floor space you leave, whether the shower has a curb, and what’s inside the walls for grab bars. Those choices are cheap to make during a renovation and expensive to redo afterwards, which is why we plan them with Calgary homeowners at the design stage of a <a href="https://stateracontracting.com/services/bathroom-renovation-calgary" target="_blank" rel="noopener">bathroom renovation</a>.</p>
+Statera Contractingstateracontracting.comPlan a Bathroom for Every StageStatera renovates Calgary bathrooms, helping homeowners plan universal design features as part of their bathroom renovation.<a href="https://stateracontracting.com/services/bathroom-renovation-calgary">Bathroom Renovation</a>
+<h2>TL;DR</h2>
+<ul>
+<li>Leave at least 1,525 × 1,525 mm (60 × 60 in.) of turning space, and 1,830 × 1,830 mm (72 × 72 in.) if a power wheelchair or scooter may ever be used.</li>
+<li>Build a curbless shower, at least 1,525 × 1,525 mm if custom, with a linear drain and non-slip flooring.</li>
+<li>Put 19 mm plywood behind every bathroom wall now, so grab bars can go anywhere later.</li>
+<li>Choose lever controls, a handheld shower on a long hose and a 49°C mixing valve.</li>
+<li>In Calgary, blocking behind grab bars, towel racks and hooks is part of the City’s Access Design Standards, and permit paperwork should reflect your plan.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#what-universal-design-means-in-a-bathroom">What universal design means in a bathroom</a></li>
+<li><a href="#floor-space-comes-first">Floor space comes first</a></li>
+<li><a href="#the-curbless-shower">The curbless shower</a></li>
+<li><a href="#walls-plan-for-grab-bars-you-dont-need-yet">Walls: plan for grab bars you don’t need yet</a></li>
+<li><a href="#toilet-vanity-lighting-and-the-small-things">Toilet, vanity, lighting and the small things</a></li>
+<li><a href="#calgary-and-alberta-rules-to-plan-around">Calgary and Alberta rules to plan around</a></li>
+<li><a href="#costs-and-what-to-budget">Costs and what to budget</a></li>
+<li><a href="#planning-a-universal-bathroom-with-statera">Planning a universal bathroom with Statera</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>What universal design means in a bathroom</h2>
+<p>CMHC, Canada’s national housing agency, describes universal design as an environment that can be <a href="https://oaresource.library.carleton.ca/wcl/2017/20170822/NH18-24-63F-2016-eng.pdf" rel="nofollow noopener noreferrer" target="_blank">accessed, understood and used to the greatest extent possible by all people</a>, whatever their age, size or ability. People change over a lifetime, so a bathroom built this way stays usable as they do, which is how it supports aging in place.</p>
+<p>That is wider than a ramp and a wide door. CMHC’s expert commentary lists <a href="https://www.cmhc-schl.gc.ca/observer/2025/ask-housing-expert-universal-design" rel="nofollow noopener noreferrer" target="_blank">no-step entrances, wide doorways, roll-in showers and colour contrast around doorways</a> as typical features. The bathroom matters most because it is where many household falls happen. CMHC’s renovation guidance says safety hazards there <a href="https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/renovating-for-accessibility/bathrooms-en.pdf" rel="nofollow noopener noreferrer" target="_blank">deserve the highest consideration</a>, and that non-slip flooring is extremely important because heat and steam make surfaces slippery.</p>
+<p>You don’t have to renovate for a disability to use these ideas. Most homeowners who ask us about this are planning ahead, or renovating while the bathroom is already open. If that’s you, our <a href="https://stateracontracting.com/blog/bathroom-remodeling-for-seniors-a-safety-first-guide" target="_blank" rel="noopener">guide to bathroom remodelling for seniors</a> covers the safety side in more depth.</p>
+<h2>Floor space comes first</h2>
+<p>A barrier-free layout starts with empty floor, not with fixtures. CMHC’s renovation guidance gives <a href="https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/renovating-for-accessibility/bathrooms-en.pdf" rel="nofollow noopener noreferrer" target="_blank">1,525 × 1,525 mm (60 × 60 in.)</a> as the minimum area where someone can turn around and reach every fixture, 1,830 × 1,830 mm (72 × 72 in.) for power wheelchairs or scooters, and 760 × 1,220 mm (30 × 48 in.) of clear space in front of or beside each fixture.</p>
+<p>Those numbers collide with a typical Calgary bathroom. A standard 5 × 8 ft bathroom in a 1980s bungalow or a newer infill is about 1,525 × 2,440 mm. It can’t hold a turning circle plus a tub, vanity and toilet unless something goes. The usual solutions are:</p>
+<ul>
+<li>replacing the tub with a curbless shower so its footprint counts as usable floor;</li>
+<li>swapping a swinging door for a pocket or outswing door;</li>
+<li>borrowing space from an adjacent closet or hallway;</li>
+<li>moving the toilet to a wall where transfer space is available beside it.</li>
+</ul>
+<p>Because these moves involve plumbing and sometimes walls, you want them settled on the drawings before demolition. Design is included with our builds, so layout options are worked out as part of the project instead of discovered halfway through.</p>
+<p>For reference, Alberta’s <a href="https://open.alberta.ca/dataset/ff01dc85-dfa7-4cee-8929-b9524e9c92ad/resource/96bb21ac-f177-481f-980a-b9b94ae55eaa/download/ma-accessibility-design-guide-2024.pdf?cb=1774196069" rel="nofollow noopener noreferrer" target="_blank">Accessibility Design Guide</a> asks for larger figures in public buildings, including a 1,500 mm turning space and a 1,500 × 900 mm transfer space beside the toilet in accessible stalls. A private home isn’t held to those, but they show where the bar is when you want a bathroom that works for a caregiver standing beside someone.</p>
+<h2>The curbless shower</h2>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1797366694424_Level-entry-into-a-curbless-shower.jpeg" alt="Level entry into a curbless shower" /></p>
+<p>This is the feature people picture, and it’s the one most often built too small. CMHC explains that a custom curbless wheel-in shower should be at least 1,525 × 1,525 mm, because even a 25 mm curb on a standard 915 × 1,525 mm prefabricated unit <a href="https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/renovating-for-accessibility/bathrooms-en.pdf" rel="nofollow noopener noreferrer" target="_blank">forces most wheelchair users to transfer</a>. CMHC’s multi-unit guide uses a smaller 1,500 × 900 mm curbless area as a <a href="https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/universal-design-new-multi-unit-residential-buildings/universal-design-guide-en.pdf" rel="nofollow noopener noreferrer" target="_blank">universal design recommendation</a>, which suits walkers and a seated helper better than it suits a rolling chair. Choose the size by who will use it in ten years.</p>
+<p>A few details decide whether it works:</p>
+<ol>
+<li><strong>Slope and drain.</strong> A linear trench drain lets the whole floor slope evenly in one direction, which is easier to roll across than a floor pitched to a centre drain. In a floor that is already framed, this may mean lowering the joists in the shower zone so the room stays level with no threshold.</li>
+<li><strong>Water control.</strong> CMHC suggests a 25 mm flexible water dam at the entrance that flattens when stepped or rolled over. The CSA standard B651:23 caps thresholds at <a href="https://www.csagroup.org/wp-content/uploads/2430328.pdf?utm=" rel="nofollow noopener noreferrer" target="_blank">13 mm</a>, bevelled if over 7 mm, for roll-in showers.</li>
+<li><strong>Controls.</strong> Place them no higher than 1,220 mm (CSA says 1,200 mm) where you can reach them without leaning, with a handheld shower on a hose of at least 1,525 mm.</li>
+<li><strong>Flooring.</strong> Slip-resistant, non-glare tile with small format or textured finish.</li>
+<li><strong>Seating.</strong> The UD Project advises against built-in seats and suggests a side drain, so a <a href="https://universaldesign.org/specifications/bathrooms" rel="nofollow noopener noreferrer" target="_blank">freestanding seat can be added when needed</a> and stays stable. Blocking in the wall lets you add a fold-down seat later too.</li>
+</ol>
+<p>If you like the open, wet-room look, CMHC’s multi-unit guide notes that open-concept wet rooms offer a <a href="https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/universal-design-new-multi-unit-residential-buildings/universal-design-guide-en.pdf" rel="nofollow noopener noreferrer" target="_blank">sleek design and efficient functionality at low cost</a>. Waterproofing is the hard part of that style, and we’ve written about it in our <a href="https://stateracontracting.com/blog/wet-room-bathroom" target="_blank" rel="noopener">wet room guide for Calgary</a>.</p>
+<h2>Walls: plan for grab bars you don’t need yet</h2>
+<p>The cheapest accessibility upgrade you can make is also invisible. CMHC says covering all bathroom walls and the ceiling with <a href="https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/renovating-for-accessibility/bathrooms-en.pdf?rev=8b29be3c-4008-4cf9-b183-d50e6c8acedc" rel="nofollow noopener noreferrer" target="_blank">19 mm (¾ in.) plywood floor to ceiling</a> allows grab bars, handrails and even ceiling lifts to be added later wherever they turn out to be needed. Adding supports before drywall is far easier and less expensive than retrofitting afterward, as CMHC’s <a href="https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/universal-design-new-multi-unit-residential-buildings/universal-design-guide-en.pdf" rel="nofollow noopener noreferrer" target="_blank">universal design guide</a> points out.</p>
+<p>Calgary’s <a href="https://www.calgary.ca/content/dam/www/pda/pd/documents/development/access-design-standards.pdf" rel="nofollow noopener noreferrer" target="_blank">Access Design Standards</a> require blocking behind all grab bars, towel racks and hooks in barrier-free bathrooms. They also set towel bars no higher than 1,100 mm and within 450 mm of reach from a wheelchair position.</p>
+<p>When the bars go in, the dimensions are well established:</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Specification</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bar diameter</td>
+<td>30–40 mm, non-slip surface</td>
+<td>CMHC, CSA B651:23</td>
+</tr>
+<tr>
+<td>Clearance from wall</td>
+<td>35–45 mm</td>
+<td>CMHC, CSA B651:23</td>
+</tr>
+<tr>
+<td>Strength</td>
+<td>Resist at least 1.3 kN in any direction (CSA); about 133 kg</td>
+<td>CSA B651:23, CMHC</td>
+</tr>
+<tr>
+<td>Beside the toilet</td>
+<td>Horizontal bar 305 mm above the seat, extending at least 455 mm in front of it; rear bar at least 610 mm</td>
+<td>CMHC</td>
+</tr>
+<tr>
+<td>Vertical bar in shower</td>
+<td>80–120 mm from the shower edge, lower end 610–660 mm from the floor, at least 990 mm long</td>
+<td>CMHC</td>
+</tr>
+</tbody>
+</table>
+<p>The Alberta guide’s best practice puts the toilet bar <a href="https://open.alberta.ca/dataset/ff01dc85-dfa7-4cee-8929-b9524e9c92ad/resource/96bb21ac-f177-481f-980a-b9b94ae55eaa/download/ma-accessibility-design-guide-2024.pdf?cb=1774196069" rel="nofollow noopener noreferrer" target="_blank">300–375 mm above the seat</a>, since toilet heights vary, and suggests a pull-down bar on the opposite side where extra support is needed. Bars must be fastened into studs or reinforced backing, never drywall anchors.</p>
+<h2>Toilet, vanity, lighting and the small things</h2>
+<p>The toilet needs transfer space beside it and a height that suits the people using it. Alberta’s guide gives a seat height of 430–460 mm for accessible stalls, with the flush control 500–900 mm high and on the transfer side. CMHC’s universal design guide also recommends a nearby power outlet so a bidet seat can be added later.</p>
+<p>For the vanity, CMHC recommends a colour-contrasted sink, minimal cabinetry underneath, insulated pipes and a single-lever or motion-sensor faucet. Calgary’s standards for barrier-free bathrooms specify a counter at least 915 mm wide and no more than 610 mm deep, contrasting with the wall, plus an adjustable mirror at least 610 mm wide. A floating or wall-hung vanity gives knee room for someone seated and is easy to design in from the start.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1797366724207_Vanity-and-mirror-minimum-dimensions.jpeg" alt="Vanity and mirror minimum dimensions" /></p>
+<p>Two safety details are worth the money in any home with children or older adults. A mixing valve limits hot water at the tap to 49°C, while the tank stays at 60°C to control Legionella, which is CMHC’s recommendation. Then lighting: bright, even light over the shower and a low-level night light between bedroom and toilet. Heat and steam make floors slippery, so a quiet, properly sized exhaust fan counts as a safety feature too.</p>
+<p>Lever handles, rocker switches and clearly labelled controls are easier for arthritic hands than round knobs. If you want to go further, <a href="https://mlrdomotics.pt/blog/casa-inteligente-para-idosos" target="_blank" rel="nofollow noopener noreferrer">smart home features for seniors</a> such as motion-activated lighting and leak sensors can be added without major construction.</p>
+<h2>Calgary and Alberta rules to plan around</h2>
+<p>Alberta follows Section 3.8 (Accessibility) of the National Building Code 2023 Alberta Edition, which the province’s <a href="https://open.alberta.ca/dataset/ff01dc85-dfa7-4cee-8929-b9524e9c92ad/resource/96bb21ac-f177-481f-980a-b9b94ae55eaa/download/ma-accessibility-design-guide-2024.pdf?cb=1774196069" rel="nofollow noopener noreferrer" target="_blank">Accessibility Design Guide</a> explains. The code applies to new construction, additions and changes to existing buildings or their use, and it isn’t applied retroactively. For a single-family home, the full barrier-free provisions are generally a target to design toward rather than a checklist you’re required to pass. What does apply to your renovation is the usual permit and inspection process for structural, plumbing and electrical work, and a curbless shower touches all three.</p>
+<p>The guide’s recent updates, including a <a href="https://media-001-ca.cdn.govstack.com/lethbridge-001-ca/media/lqrfnv21/alberta-accessibility-design-guide-2024-updated-october-2026.pdf" rel="nofollow noopener noreferrer" target="_blank">1,700 mm turning diameter for universal washrooms</a>, mainly affect commercial and multi-unit buildings. If you own a restaurant, office or retail space, those figures are the ones your washroom will be measured against, and our <a href="https://stateracontracting.com/blog/restaurant-washroom-requirements-calgary" target="_blank" rel="noopener">restaurant washroom requirements article</a> covers the Calgary specifics.</p>
+<p>Two more of our articles help with the paperwork side: <a href="https://stateracontracting.com/blog/barrier-free-requirements-alberta" target="_blank" rel="noopener">barrier-free requirements in Alberta</a> and <a href="https://stateracontracting.com/blog/bathroom-permit-calgary" target="_blank" rel="noopener">getting a Calgary bathroom permit approved the first time</a>. Permit handling is part of what we do on our projects.</p>
+<blockquote>
+<h2>What we’d do in your bathroom</h2>
+<p>We start from the person, not the product list. Who uses this bathroom today, who might in ten years, and how much floor can we free up? Almost every good result we’ve planned comes down to three decisions: a curbless shower sized for the future, plywood behind every wall, and a layout that leaves turning space.</p>
+<p>Those are the choices that can’t be added cheaply later, so we put them on the drawings first. The fixtures, finishes and grab bar styles can follow, and they can look like any other well-designed bathroom. We’re a family-owned team, licensed and insured, and we manage each project directly, with daily communication so you know what’s happening in your home. Designing for code compliance and permits is part of the job.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Costs and what to budget</h2>
+<p>Universal features add the most cost where they change structure: relocating a drain, lowering joists, enlarging the room. Blocking and plywood add comparatively little when the walls are already open. Fixed prices are set after we’ve seen the space and agreed the scope, and our <a href="https://stateracontracting.com/blog/bathroom-renovation-calgary-cost-2026" target="_blank" rel="noopener">Calgary bathroom cost guide</a> shows what drives a bathroom budget. For tight spaces see the <a href="https://stateracontracting.com/blog/cost-to-renovate-a-small-bathroom" target="_blank" rel="noopener">small bathroom cost guide</a>, and for style ideas our <a href="https://stateracontracting.com/blog/bathroom-remodel-ideas-your-2026-alberta-guide" target="_blank" rel="noopener">2026 Alberta bathroom ideas</a>.</p>
+<h2>Planning a universal bathroom with Statera</h2>
+<p>We renovate bathrooms for homeowners in Calgary, Okotoks, Cochrane and Airdrie. Design comes with the build, and we handle permits and building code compliance, so the layout, wall reinforcement and shower you choose are built to a plan from the first drawing. Book a consultation through our <a href="https://stateracontracting.com/services/bathroom-renovation-calgary" target="_blank" rel="noopener">bathroom renovation page</a> and bring the measurements of your current bathroom if you have them.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<h2>FAQ</h2>
+<h3>What is the difference between universal, accessible and barrier-free bathrooms?</h3>
+<p>Universal design aims at a bathroom that suits everyone, whatever their age or ability. Accessible and barrier-free usually describe bathrooms meeting specific requirements for people with disabilities, such as wheelchair turning space and transfer areas. A well-planned universal bathroom usually meets most of those dimensions without looking clinical.</p>
+<h3>Can I fit a universal design bathroom in a small Calgary bathroom?</h3>
+<p>Often yes, but not always at wheelchair dimensions. Replacing a tub with a curbless shower, using a pocket door and choosing a wall-hung vanity free up the most floor. Even without full turning space, a no-step shower, strong wall backing and lever controls help a walker user or an older adult.</p>
+<h3>Do I need a permit?</h3>
+<p>A bathroom renovation that moves plumbing, changes walls or alters electrical work generally needs permits. The full barrier-free code provisions apply to new construction, additions and changes to existing buildings, and aren’t retroactive. We take care of permit handling on our projects.</p>
+<h3>Should I install grab bars now or just the backing?</h3>
+<p>Backing is the part to install now, since it’s inexpensive while walls are open. Bars can be added at the exact positions that suit the user later. If someone in your home needs support today, install bars at the CMHC dimensions, fastened into studs or plywood.</p>
+Statera ContractingTalk Through Your Bathroom PlansReach out to discuss your Calgary bathroom renovation and the features you want to include for a more usable space.<a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">statera.contracting@gmail.com</a>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://oaresource.library.carleton.ca/wcl/2017/20170822/NH18-24-63F-2016-eng.pdf" rel="nofollow noopener noreferrer" target="_blank">Accessible Housing by Design: Bathrooms (CMHC)</a></li>
+<li><a href="https://www.cmhc-schl.gc.ca/observer/2025/ask-housing-expert-universal-design" rel="nofollow noopener noreferrer" target="_blank">Ask an Expert: Universal Design for Inclusive Living Spaces (CMHC)</a></li>
+<li><a href="https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/renovating-for-accessibility/bathrooms-en.pdf" rel="nofollow noopener noreferrer" target="_blank">Renovating for Accessibility: Bathrooms (CMHC)</a></li>
+<li><a href="https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/renovating-for-accessibility/bathrooms-en.pdf?rev=8b29be3c-4008-4cf9-b183-d50e6c8acedc" rel="nofollow noopener noreferrer" target="_blank">Renovating for Accessibility: Bathrooms, grab bar and plywood details (CMHC)</a></li>
+<li><a href="https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/universal-design-new-multi-unit-residential-buildings/universal-design-guide-en.pdf" rel="nofollow noopener noreferrer" target="_blank">Universal Design: A guide for designers, builders and developers (CMHC)</a></li>
+<li><a href="https://www.csagroup.org/wp-content/uploads/2430328.pdf?utm=" rel="nofollow noopener noreferrer" target="_blank">CSA/ASC B651:23 Accessible design for the built environment</a></li>
+<li><a href="https://open.alberta.ca/dataset/ff01dc85-dfa7-4cee-8929-b9524e9c92ad/resource/96bb21ac-f177-481f-980a-b9b94ae55eaa/download/ma-accessibility-design-guide-2024.pdf?cb=1774196069" rel="nofollow noopener noreferrer" target="_blank">Accessibility Design Guide 2024 (Government of Alberta)</a></li>
+<li><a href="https://media-001-ca.cdn.govstack.com/lethbridge-001-ca/media/lqrfnv21/alberta-accessibility-design-guide-2024-updated-october-2026.pdf" rel="nofollow noopener noreferrer" target="_blank">Alberta Accessibility Design Guide 2024, updated October 2026</a></li>
+<li><a href="https://www.calgary.ca/content/dam/www/pda/pd/documents/development/access-design-standards.pdf" rel="nofollow noopener noreferrer" target="_blank">Access Design Standards (City of Calgary)</a></li>
+<li><a href="https://universaldesign.org/specifications/bathrooms" rel="nofollow noopener noreferrer" target="_blank">Chapter 6: Bathrooms (The UD Project)</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/wet-room-bathroom" target="_blank" rel="noopener">Wet Room Bathrooms: Design, Waterproofing and Cost in Calgary</a></li>
+<li><a href="https://stateracontracting.com/blog/bathroom-remodel-ideas-your-2026-alberta-guide" target="_blank" rel="noopener">Bathroom remodel ideas: your 2026 Alberta guide</a></li>
+<li><a href="https://stateracontracting.com/blog/barrier-free-requirements-alberta" target="_blank" rel="noopener">Barrier-Free Requirements in Alberta: A Renovator’s Guide</a></li>
+<li><a href="https://stateracontracting.com/blog/bathroom-permit-calgary" target="_blank" rel="noopener">Calgary homeowners: Get bathroom permits approved the first time</a></li>
+</ul>
+
+`,
+      },
+    ],
+  },
 ];
 
 
