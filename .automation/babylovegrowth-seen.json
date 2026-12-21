@@ -580,7 +580,11 @@
     "publishedAt": "2026-12-20"
   },
   "1476235": {
+    "status": "published",
+    "publishedAt": "2026-12-21"
+  },
+  "1491103": {
     "status": "queued",
-    "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-18 + 3 days = 2026-12-21, estimated, not screenshot-confirmed; today's slot (2026-12-18) used by 1456174"
+    "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-21 + 3 days = 2026-12-24, estimated, not screenshot-confirmed; today's slot (2026-12-21) used by 1476235"
   }
 }
