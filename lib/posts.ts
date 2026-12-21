@@ -28842,6 +28842,167 @@ Statera ContractingTalk Through Your Bathroom PlansReach out to discuss your Cal
       },
     ],
   },
+  {
+    slug: "ducted-vs-recirculating-hood",
+    title: "Ducted vs Recirculating Range Hood: Which to Choose",
+    excerpt: "Choose a ducted hood if your kitchen can take a duct to the outside. Here’s what ducted and recirculating range hoods each do with heat, moisture and grease, what Alberta rules expect for permits and make-up air, and how to plan the hood during a Calgary kitchen renovation.",
+    date: "2026-12-21",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1797458471782_Range-hood-connected-to-exposed-metal-duct.jpeg",
+    coverAlt: "Ducted vs Recirculating Range Hood: Which to Choose",
+    category: "Industry News",
+    readingTime: "12 min read",
+    metaTitle: "Ducted vs Recirculating Range Hood: Which to Choose",
+    metaDescription: "Ducted or recirculating range hood? What each does with heat, moisture and grease, what Alberta rules expect, and which suits a Calgary kitchen renovation.",
+    content: [
+      {
+        type: "html",
+        html: `<p>Choose a ducted hood if your kitchen can take a duct to the outside. It’s the only type that sends steam, heat, grease and cooking gases out of the house, and in a Calgary winter that matters: moisture left inside has to go somewhere, and it tends to find cold windows and exterior walls. A recirculating (ductless) hood makes sense when a duct truly can’t be routed, such as in some condos or a kitchen with no workable path to an exterior wall. The best time to settle it is before cabinets are ordered, because the duct route decides where the hood, the cabinets and sometimes a bulkhead go.</p>
+Statera ContractingPlan Your Kitchen Ventilation EarlyStatera Contracting renovates Calgary kitchens, helping you consider hood placement and duct routing as part of the wider renovation.<a href="https://stateracontracting.com/services/kitchen-renovation-calgary">Kitchen Renovation</a>
+<h2>TL;DR</h2>
+<ul>
+<li>A ducted hood vents air outside through ductwork. A recirculating hood filters air and blows it back into the kitchen.</li>
+<li>Recirculating hoods catch grease particles but <a href="https://vancouver.ca/files/cov/bulletin-2023-002-bu-fi-recirculating-kitchen-ventilation-systems.pdf" rel="nofollow noopener noreferrer" target="_blank">don’t remove heat or moisture</a> and don’t capture gas-phase emissions.</li>
+<li>Ducted hoods need rigid metal duct, a short straight run, a wall or roof cap and, above 300 cfm, make-up air.</li>
+<li>Replacing a hood fan during a kitchen renovation can need a building permit, so plan the hood with the rest of the kitchen.</li>
+<li>Recirculating hoods need charcoal filters swapped several times a year, and a ducted hood still needs its grease filter cleaned.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#how-the-two-hoods-work">How the two hoods work</a></li>
+<li><a href="#side-by-side">Side by side</a></li>
+<li><a href="#when-a-recirculating-hood-is-the-practical-choice">When a recirculating hood is the practical choice</a></li>
+<li><a href="#what-a-ducted-hood-needs-to-work-properly">What a ducted hood needs to work properly</a></li>
+<li><a href="#alberta-rules-permits-minimum-fans-and-make-up-air">Alberta rules: permits, minimum fans and make-up air</a></li>
+<li><a href="#cleaning-and-upkeep-for-either-type">Cleaning and upkeep for either type</a></li>
+<li><a href="#a-note-for-airtight-and-energy-efficient-homes">A note for airtight and energy-efficient homes</a></li>
+<li><a href="#planning-the-hood-as-part-of-your-kitchen">Planning the hood as part of your kitchen</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>How the two hoods work</h2>
+<p>Every hood pulls air up through a metal mesh grease filter. What happens after that is the difference.</p>
+<p>A ducted hood (also called vented or direct-vented) pushes the air through a duct to a cap on an exterior wall or the roof. Per <a href="https://www.rona.ca/en/workshop/guides/choosing-range-hood" rel="nofollow noopener noreferrer" target="_blank">Rona’s Canadian buying guide</a>, that removes the foul air from the house completely. A recirculating hood sends the air through a charcoal filter as well, which takes out most grease particles and some odour, then returns it to the room. It’s simpler to install, but it doesn’t extract smoke, heat or moisture.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1797458514047_Airflow-paths-for-two-range-hood-types.jpeg" alt="Airflow paths for two range hood types" /></p>
+<p>That last point is the one people miss, because a recirculating hood looks the same from the front and the fan makes the same noise. The City of Vancouver’s building bulletin on these systems says they’re <a href="https://vancouver.ca/files/cov/bulletin-2023-002-bu-fi-recirculating-kitchen-ventilation-systems.pdf" rel="nofollow noopener noreferrer" target="_blank">designed to remove grease particulate</a>, but they don’t capture gas-phase emissions and don’t take heat or moisture out of the air. A pot of pasta boiling for fifteen minutes puts that water vapour back into your kitchen.</p>
+<p>A research group, the Residential Indoor Air Quality initiative ROCIS, goes further in its <a href="https://rocis.org/wp-content/uploads/2021/05/ROCIS-Ducted-Range-Recommendations-Dec-2019-Update.pdf" rel="nofollow noopener noreferrer" target="_blank">range hood recommendations</a>: ductless hoods lack a vent to the outside and don’t effectively remove cooking emissions, even with grease, particle or charcoal filters. A <a href="https://www.passivebuildings.ca/articles/hpifm4a23mt5t7w4t4ptleka3t4bsf" rel="nofollow noopener noreferrer" target="_blank">review summarized by Passive Buildings Canada</a> also notes that a 2017 Lawrence Berkeley National Laboratory review found no scientific study of how recirculating hoods actually perform. So the real-world data behind them is thin, while the case for ducting is well established.</p>
+<h2>Side by side</h2>
+<table>
+<thead>
+<tr>
+<th>What you care about</th>
+<th>Ducted hood</th>
+<th>Recirculating hood</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Steam and heat</td>
+<td>Sent outside</td>
+<td>Stay in the kitchen</td>
+</tr>
+<tr>
+<td>Cooking smells</td>
+<td>Mostly vented outside</td>
+<td>Reduced by charcoal, but much of the odour stays</td>
+</tr>
+<tr>
+<td>Grease</td>
+<td>Captured by the filter, the rest leaves with the air</td>
+<td>Captured by the filter, the rest returns</td>
+</tr>
+<tr>
+<td>Installation</td>
+<td>Duct, cap, possibly make-up air</td>
+<td>No duct, so easier and more flexible</td>
+</tr>
+<tr>
+<td>Filters</td>
+<td>Washable grease filter</td>
+<td>Grease filter plus charcoal filter to replace</td>
+</tr>
+<tr>
+<td>Noise</td>
+<td>Usually quieter, since the motor can sit away from the cook</td>
+<td>Often louder at the same airflow</td>
+</tr>
+<tr>
+<td>Winter in Alberta</td>
+<td>Needs a backdraft damper and a thermal break on the duct</td>
+<td>No cold air path, but moisture stays inside</td>
+</tr>
+</tbody>
+</table>
+<p>The comparison on filters, noise and moisture follows what <a href="https://www.canadianhomeinspection.com/home-reference-library/kitchen/range-hood-exhaust-systems/" rel="nofollow noopener noreferrer" target="_blank">Canadian Home Inspection Services</a> describes for the two types: a ducted hood keeps the kitchen cooler and drier, while a ductless one keeps heat and moisture in and needs its filters cleaned or changed more often. Its main advantage is that it can go almost anywhere.</p>
+<h2>When a recirculating hood is the practical choice</h2>
+<p>Most of the time it comes down to the building. In a condo, the strata often won’t allow a new penetration through an exterior wall, and the existing duct may belong to the building. In a basement suite or a kitchen in the middle of a floor plan, the run to the outside can be long, with several bends. Manufacturers say the same thing: Zephyr’s installation manual states that <a href="https://docs.zephyronline.com/docs/manuals/veneziad_manual.pdf" rel="nofollow noopener noreferrer" target="_blank">recirculation is intended only where exhaust ductwork can’t be installed</a>.</p>
+<p>If that’s your situation, a recirculating hood is a reasonable, code-conscious solution as long as local code permits it. Whirlpool Canada <a href="https://www.whirlpool.ca/en_ca/blog/kitchen/range-hood-venting.html" rel="nofollow noopener noreferrer" target="_blank">recommends checking local codes</a> to confirm recirculating hoods are allowed before you buy one.</p>
+<p>A few habits make a recirculating hood work better:</p>
+<ul>
+<li>Run it on a low setting before you start cooking and for 10 to 15 minutes after.</li>
+<li>Change the charcoal filter on schedule. Zephyr’s manual says charcoal filters need replacing after <a href="https://docs.zephyronline.com/docs/manuals/veneziad_manual.pdf" rel="nofollow noopener noreferrer" target="_blank">200 hours of use</a>, roughly every three to six months at one to two hours of cooking a day, and they can’t be washed.</li>
+<li>Open a window or run the bathroom fan when you’re boiling or frying a lot, since the moisture has nowhere else to go.</li>
+</ul>
+<h2>What a ducted hood needs to work properly</h2>
+<p>A ducted hood is only as good as its duct. Most of the complaints about weak ducted hoods come back to a poor route, not the hood itself.</p>
+<p><strong>Duct material and size.</strong> Use rigid metal duct. <a href="https://www.rona.ca/en/workshop/guides/choosing-range-hood" rel="nofollow noopener noreferrer" target="_blank">Rona’s guide</a> warns against flexible duct because it traps grease and is a fire hazard. Elica’s Canadian installation guide specifies a <a href="https://www.canadianappliance.ca/pdf/elica/ducted-hood/EMZ636SS-install-guide-canada.pdf" rel="nofollow noopener noreferrer" target="_blank">minimum 8-inch round duct, with no flex ducting</a>, and Zephyr notes that flexible duct can restrict airflow by up to 50%.</p>
+<p><strong>Route.</strong> Keep it short and straight. ROCIS advises that <a href="https://rocis.org/wp-content/uploads/2021/05/ROCIS-Ducted-Range-Recommendations-Dec-2019-Update.pdf" rel="nofollow noopener noreferrer" target="_blank">two 45° fittings are less restrictive than one 90° elbow</a>, and that joints be sealed with metal tape or mastic, not duct tape. The duct ends at a roof or wall cap and never in an attic.</p>
+<p><strong>Cold-weather details.</strong> This is where Calgary differs from a mild coastal city. Elica’s guide calls for a backdraft damper plus a nonmetallic thermal break as close as possible to where the duct enters the heated part of the house. ROCIS adds that ductwork above ceiling insulation should be insulated so it doesn’t condense in cold weather. A bare metal duct through an unheated attic space in January can drip water back down into the hood.</p>
+<p><strong>Height.</strong> Rona gives a minimum of <a href="https://www.rona.ca/en/workshop/guides/choosing-range-hood" rel="nofollow noopener noreferrer" target="_blank">20 inches above an electric range and 30 inches above gas</a>. Always confirm the exact range in the manual for the hood you buy, as manufacturers differ (Elica’s range is 24 to 32 inches above the counter).</p>
+<p><strong>Airflow.</strong> For typical homes ROCIS recommends 200 to 350 cfm (cubic feet per minute, the airflow rating), and 300 to 400 cfm if you cook at high heat often. It suggests a noise rating under 3 sones at 200 cfm or more. If noise annoys you, you’ll stop using the fan, and the best hood is the one that actually runs.</p>
+<h2>Alberta rules: permits, minimum fans and make-up air</h2>
+<p>The Alberta building code requires a kitchen to have an exhaust fan. Rocky View County’s kitchen renovation guideline, based on the National Building Code – Alberta Edition, <a href="https://www.rockyview.ca/Portals/0/Files/BuildingPlanning/Building/Guideline-Kitchen-Renovations.pdf" rel="nofollow noopener noreferrer" target="_blank">requires a supplemental exhaust (hood) fan of at least 50 L/s, or 106 cfm</a>. The same guideline says a building permit is needed when a kitchen renovation involves installing or replacing cabinets or adding or replacing a hood fan.</p>
+<p>The bigger practical issue is make-up air. When a hood moves more than 300 cfm, the house can become depressurized, and in homes with some furnaces and water heaters that can cause combustion gases to spill back inside. The County’s guideline says make-up air must then be supplied, matching the exhausted volume or no more than 10% above it, and wired so it runs at the same time as the hood. This is why a powerful ducted hood is a design decision for the whole kitchen, not an appliance swap.</p>
+<p>Rules vary by municipality, so a Calgary project should be checked against the City’s requirements. Our article on <a href="https://stateracontracting.com/blog/hood-ventilation-requirements-calgary" target="_blank" rel="noopener">hood ventilation requirements in Calgary</a> goes through what code asks for. If you run a restaurant or pub, commercial hoods are a separate subject with their own grease and fire requirements: see our guides to <a href="https://stateracontracting.com/blog/commercial-kitchen-ventilation-alberta" target="_blank" rel="noopener">commercial kitchen ventilation in Alberta</a> and <a href="https://stateracontracting.com/blog/commercial-kitchen-requirements-alberta" target="_blank" rel="noopener">commercial kitchen requirements in Alberta</a>.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1797458544265_Alberta-rules-permits-minimum-fans-and-make-up-air.jpeg" alt="Alberta rules: permits, minimum fans and make-up air" /></p>
+<h2>Cleaning and upkeep for either type</h2>
+<p>Grease that builds up in a hood or duct is a fire risk, and it’s the main reason hoods get dirty enough to cause trouble. Rona suggests monthly surface cleaning with mild soap and regularly soaking or dishwasher-cleaning the aluminum mesh grease filters and fan blades. Charcoal filters in recirculating hoods should be replaced two to four times a year, according to the same guide. Vancouver’s bulletin points out that heavy reliance on filtration means <a href="https://vancouver.ca/files/cov/bulletin-2023-002-bu-fi-recirculating-kitchen-ventilation-systems.pdf" rel="nofollow noopener noreferrer" target="_blank">frequent filter replacements and their costs</a>.</p>
+<p>For the ductwork itself, a ducted system can be inspected and cleaned like other household ducting, and these <a href="https://www.homeservicesimple.com/air-duct-cleaning-benefits" target="_blank" rel="nofollow noopener noreferrer">air duct cleaning benefits</a> explain why clean ducts matter for air quality and fire prevention. Keep the hood’s duct separate from the home’s heat recovery ventilator (HRV): one industry source told Passive Buildings Canada that HRVs aren’t made to process greasy air, and that insurers probably won’t cover a grease fire in an HRV or its ductwork, which is why a dedicated hood fan of 200 to 250 cfm is preferred.</p>
+<h2>A note for airtight and energy-efficient homes</h2>
+<p>Very airtight new builds and passive house kitchens are the exception that gets mentioned online. Passive Buildings Canada reports that recirculating fans are still the choice for many passive house kitchens in Canada because they’re more energy efficient, since a vented hood’s make-up air may need to be heated in a cold climate. In that setting the quality of the recirculating fan is what counts. For a typical Calgary house with a furnace and water heater, the usual answer is still a ducted hood with properly planned make-up air.</p>
+<blockquote>
+<h2>Our view: plan the duct before the cabinets</h2>
+<p>When we design a kitchen, the hood is one of the first things we settle, because the duct run decides where the cabinets, the bulkhead and sometimes the wiring go. Our recommendation is a ducted hood wherever a route to the outside exists, with a rigid metal duct, a short run and a wall or roof cap.</p>
+<p>Design is included with our builds, and we handle permit management and work to building code, so the hood, make-up air and any permit for a new or replaced hood fan are part of the same plan instead of a surprise halfway through. You also get one team managing the whole project with daily communication.</p>
+<p>If a duct truly can’t be routed, a recirculating hood can be specified, and we’ll tell you at the design stage so you can choose with the facts in front of you.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Planning the hood as part of your kitchen</h2>
+<p>If you’re renovating a kitchen in Calgary, Okotoks, Cochrane or Airdrie, we can include the hood, duct route and permit in the project. Statera Contracting is a licensed and insured, family-owned renovation company, and we manage each project directly. Take a look at our <a href="https://stateracontracting.com/services/kitchen-renovation-calgary" target="_blank" rel="noopener">kitchen renovation service</a> to see how we work, or book a free consultation through our <a href="https://stateracontracting.com" target="_blank" rel="noopener">main site</a>.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<p>For planning ideas beyond the hood, our guide to <a href="https://stateracontracting.com/blog/kitchen-renovation-ideas-for-alberta-homeowners-2026-guide" target="_blank" rel="noopener">kitchen renovation ideas for Alberta homeowners</a> is a good next read.</p>
+<h2>FAQ</h2>
+<h3>Is a ducted or ductless range hood better?</h3>
+<p>A ducted hood is better at removing heat, moisture, smoke and odour because it sends the air outdoors. A ductless hood only filters the air and returns it to the room. Choose ducted whenever a route to the outside is possible.</p>
+<h3>Can I convert a recirculating hood to a ducted one?</h3>
+<p>Usually yes, if a duct can be routed to an exterior wall or the roof. The route, the cap location, the cabinet layout and any required make-up air all need planning, and replacing a hood fan can need a building permit. It’s far easier to do this during a kitchen renovation, when walls and cabinets are already open.</p>
+<h3>How often do recirculating hood filters need changing?</h3>
+<p>Charcoal filters are generally replaced two to four times a year. Zephyr’s manual gives 200 hours of use as the replacement point, and says charcoal filters can’t be washed. Mesh grease filters on either type can be washed.</p>
+<h3>Do I need make-up air with a ducted hood in Alberta?</h3>
+<p>When a hood fan exceeds 300 cfm, make-up air is required under the Rocky View County guideline, supplying roughly the same volume as is exhausted. Check the requirement for your own municipality when you plan the kitchen.</p>
+Statera ContractingDiscuss Your Kitchen RenovationReach out to discuss your Calgary kitchen renovation and the work involved in planning it as part of your home project.Statera Contracting<a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">Email usstatera.contracting@gmail.com</a><a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a><a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.rona.ca/en/workshop/guides/choosing-range-hood" rel="nofollow noopener noreferrer" target="_blank">Choose the Right Range Hood for Your Kitchen, Rona</a></li>
+<li><a href="https://vancouver.ca/files/cov/bulletin-2023-002-bu-fi-recirculating-kitchen-ventilation-systems.pdf" rel="nofollow noopener noreferrer" target="_blank">Recirculating Kitchen Ventilation Systems, City of Vancouver</a></li>
+<li><a href="https://rocis.org/wp-content/uploads/2021/05/ROCIS-Ducted-Range-Recommendations-Dec-2019-Update.pdf" rel="nofollow noopener noreferrer" target="_blank">ROCIS Ducted Range Recommendations, December 2019 update</a></li>
+<li><a href="https://www.rockyview.ca/Portals/0/Files/BuildingPlanning/Building/Guideline-Kitchen-Renovations.pdf" rel="nofollow noopener noreferrer" target="_blank">Kitchen Renovations guideline, Rocky View County</a></li>
+<li><a href="https://www.passivebuildings.ca/articles/hpifm4a23mt5t7w4t4ptleka3t4bsf" rel="nofollow noopener noreferrer" target="_blank">What’s Cooking in Passive House Kitchens, Passive Buildings Canada</a></li>
+<li><a href="https://www.canadianhomeinspection.com/home-reference-library/kitchen/range-hood-exhaust-systems/" rel="nofollow noopener noreferrer" target="_blank">Range Hood Exhaust Systems, Canadian Home Inspection Services</a></li>
+<li><a href="https://docs.zephyronline.com/docs/manuals/veneziad_manual.pdf" rel="nofollow noopener noreferrer" target="_blank">Zephyr Venezia installation manual</a></li>
+<li><a href="https://www.canadianappliance.ca/pdf/elica/ducted-hood/EMZ636SS-install-guide-canada.pdf" rel="nofollow noopener noreferrer" target="_blank">Elica installation guide for Canada</a></li>
+<li><a href="https://www.whirlpool.ca/en_ca/blog/kitchen/range-hood-venting.html" rel="nofollow noopener noreferrer" target="_blank">Do I Need Range Hood Venting?, Whirlpool Canada</a></li>
+<li><a href="https://www.homeservicesimple.com/air-duct-cleaning-benefits" target="_blank" rel="nofollow noopener noreferrer">Air Duct Cleaning Benefits</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/hood-ventilation-requirements-calgary" target="_blank" rel="noopener">Hood ventilation requirements in Calgary: what code demands</a></li>
+<li><a href="https://stateracontracting.com/blog/commercial-kitchen-ventilation-alberta" target="_blank" rel="noopener">Commercial kitchen ventilation in Alberta: compliance guide</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
