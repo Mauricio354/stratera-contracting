@@ -590,5 +590,9 @@
   "1495530": {
     "status": "queued",
     "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-22 + 3 days = 2026-12-25, estimated, not screenshot-confirmed"
+  },
+  "1499752": {
+    "status": "queued",
+    "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-23 + 3 days = 2026-12-26, estimated, not screenshot-confirmed"
   }
 }
