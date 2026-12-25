@@ -29171,6 +29171,200 @@ Statera ContractingTalk Through Your Basement PlansContact Statera Contracting t
       },
     ],
   },
+  {
+    slug: "home-addition-types",
+    title: "Home Addition Types: Which One Fits Your Calgary House",
+    excerpt: "Most home additions fall into three shapes: a bump-out that pushes one wall outward, a ground-level addition built on its own foundation, or a second storey built on top of what you have. Here’s how to choose for your lot, your foundation and your budget in Calgary.",
+    date: "2026-12-25",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1797791684142_Ground-level-addition-attached-to-a-Calgary-bungalow.jpeg",
+    coverAlt: "Home Addition Types: Which One Fits Your Calgary House",
+    category: "Industry News",
+    readingTime: "11 min read",
+    metaTitle: "Home Addition Types: Which One Fits Your Calgary House",
+    metaDescription: "Bump-outs, ground-level additions, second storeys, garage and basement conversions: how each type works, what it costs and what Calgary permits it needs.",
+    content: [
+      {
+        type: "html",
+        html: `<p>Most home additions fall into three shapes: a bump-out that pushes one wall outward, a ground-level addition built on its own foundation, or a second storey built on top of what you have. Garage conversions, basement and attic finishing, sunrooms and porches are variations on those three, and the right one depends on your lot, your foundation and what you need the space to do. As a Calgary renovation contractor, we handle design, permits and construction on home additions, so this guide is written for homeowners deciding what to build before they call anyone.</p>
+<p><strong>Make More Room That Fits.</strong> Statera Contracting handles design, permits and construction for home additions in Calgary and surrounding areas. <a href="https://stateracontracting.com/services/home-additions-calgary">Home Additions</a></p>
+<h2>TL;DR</h2>
+<ul>
+<li>Bump-outs are the smallest and cheapest structural addition, and they suit a kitchen, bathroom or bedroom that needs a few extra feet.</li>
+<li>A ground-level addition gives the most usable room but needs lot space, and the foundation you choose (piles, slab or full foundation) decides whether a basement is possible underneath.</li>
+<li>A second storey keeps your yard but means reinforcing everything below it, so it usually costs the most per square foot.</li>
+<li>Finishing a basement, attic or garage adds space without changing the footprint, and often needs the fewest approvals.</li>
+<li>In Calgary every addition needs at least a building permit, and a development permit as well if the design or location breaks Land Use Bylaw rules.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#the-three-basic-shapes">The three basic shapes</a></li>
+<li><a href="#foundations-decide-whats-possible-underneath">Foundations decide what’s possible underneath</a></li>
+<li><a href="#other-ways-to-add-space">Other ways to add space</a></li>
+<li><a href="#matching-the-type-to-what-you-need">Matching the type to what you need</a></li>
+<li><a href="#what-each-type-costs">What each type costs</a></li>
+<li><a href="#calgary-permits-and-setbacks">Calgary permits and setbacks</a></li>
+<li><a href="#systems-and-the-old-house">Systems and the old house</a></li>
+<li><a href="#our-perspective">Our perspective</a></li>
+<li><a href="#plan-your-addition-with-statera">Plan your addition with Statera</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>The three basic shapes</h2>
+<p>Every addition asks something different of the existing house, and that is the quickest way to sort your options.</p>
+<p>A <strong>bump-out</strong> extends one wall by a few feet. It still has real structure: its own floor framing, roof tie-in and usually its own footings. It works well for a breakfast nook, a larger primary bathroom or a bedroom that is almost big enough. <a href="https://www.centris.ca/en/blog/tips-and-decor/planning-your-home-addition-types-and-key-stages" rel="nofollow noopener noreferrer" target="_blank">Centris</a>, a Canadian real estate platform, describes bump-outs as a fit when the space you need is limited.</p>
+<p>A <strong>ground-level addition</strong> (also called a horizontal or room addition) is effectively a small building attached to a larger one. It can hold a great room, a main-floor bedroom suite, a family room or a mudroom. The question is whether your lot has room for it once setbacks are applied, which we cover below.</p>
+<p>A <strong>second-storey addition</strong> builds up instead of out. It suits a homeowner without enough land to build outward, but <a href="https://www.centris.ca/en/blog/tips-and-decor/planning-your-home-addition-types-and-key-stages" rel="nofollow noopener noreferrer" target="_blank">it requires major structural changes</a>. The foundation, the main-floor walls and the roof all get tested by the new load, and you’ll usually need to move out for part of the build while the roof is open. We’ve broken down <a href="https://stateracontracting.com/blog/second-storey-addition-cost-calgary" target="_blank" rel="noopener">what a second storey addition costs in Calgary</a> separately.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1797791732692_Comparison-of-three-home-addition-types.jpeg" alt="Comparison of three home addition types" /></p>
+<h2>Foundations decide what’s possible underneath</h2>
+<p>If you’re building a ground-level addition, the foundation matters more than most homeowners expect, because it controls cost, winter comfort and whether you can have a basement or storage below.</p>
+<p>Centris lays out the three common choices:</p>
+<ul>
+<li><strong>Screw piles</strong>: quick and economical, but <a href="https://www.centris.ca/en/blog/tips-and-decor/planning-your-home-addition-types-and-key-stages" rel="nofollow noopener noreferrer" target="_blank">no basement or storage underneath</a>, and the floor can be harder to keep warm in winter.</li>
+<li><strong>Concrete slab</strong>: no excavation, and it insulates better than piles, but it still can’t take a basement.</li>
+<li><strong>Full foundation</strong>: excavation and poured walls cost more and take longer, but they allow a basement and give the best stability.</li>
+</ul>
+<p>In Alberta, engineering is part of this choice. The Town of High River’s addition checklist says pile-and-grade-beam drawings <a href="https://highriver.civicweb.net/document/41071/" rel="nofollow noopener noreferrer" target="_blank">must be signed and sealed by an Alberta-licensed professional engineer</a>, and that screw piles also need engineering. The City of Edmonton says the same about foundations the National Building Code, Alberta Edition does not reference, such as concrete or steel piles, which need <a href="https://www.edmonton.ca/residential_neighbourhoods/home-addition-permit" rel="nofollow noopener noreferrer" target="_blank">site-specific engineering</a>. Calgary applies its own engineering triggers when you cut into an existing foundation: an engineer’s review is required for <a href="https://www.calgary.ca/development/home-building/additions.html" rel="nofollow noopener noreferrer" target="_blank">concrete foundation wall openings over 1.2 m wide</a>, when combined openings exceed 25% of the wall, or when the wall left between openings is too narrow. That matters if your plan connects a new addition through the old basement wall.</p>
+<p>Our view on foundations in Calgary: if there’s any chance you’ll want a basement, a suite or storage under the new room, decide it now. Piles are cheaper on day one, but you can’t add a lower level to a pile-supported addition later.</p>
+<h2>Other ways to add space</h2>
+<p>Not every addition changes the outside of the house.</p>
+<p><strong>Basement and attic finishing</strong> adds a family room, bedroom or office inside the existing envelope. Both need <a href="https://www.centris.ca/en/blog/tips-and-decor/planning-your-home-addition-types-and-key-stages" rel="nofollow noopener noreferrer" target="_blank">adequate insulation and lighting</a>, and a skylight can bring daylight into an attic. In Calgary the basement is the stronger candidate because of the ceiling heights and the option of a legal suite. If a rental or in-law suite is the goal, read <a href="https://stateracontracting.com/blog/legal-basement-suite-calgary" target="_blank" rel="noopener">what homeowners need to know about a legal basement suite</a> and the <a href="https://stateracontracting.com/blog/basement-renovation-roi-calgary" target="_blank" rel="noopener">basement ROI breakdown</a>, which covers the City’s $10,000 incentive. Our <a href="https://stateracontracting.com/services/basement-living-spaces-calgary" target="_blank" rel="noopener">Basement &amp; Living Spaces</a> work covers this type.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1797791648862_Finished-Calgary-attic-with-a-daylight-skylight.jpeg" alt="Finished Calgary attic with a daylight skylight" /></p>
+<p><strong>Garage additions and conversions</strong> turn an attached garage into a bedroom, office or living room, or add a room above it. Detached backyard suites are a different category, with their own approvals, covered in our <a href="https://stateracontracting.com/blog/garage-suite-calgary" target="_blank" rel="noopener">garage suite guide</a>.</p>
+<p><strong>Sunrooms, porches and enclosed decks</strong> are small, but Calgary counts them. The City defines an addition as <a href="https://www.calgary.ca/development/home-building/additions.html" rel="nofollow noopener noreferrer" target="_blank">any construction that increases the home’s area</a>, including covered decks or porches, attached garages and sunrooms. A porch can look like a weekend job and still need a permit; our <a href="https://stateracontracting.com/blog/front-porch-addition-cost-calgary" target="_blank" rel="noopener">front porch addition cost guide</a> explains why. An uncovered deck follows its own rules, in the <a href="https://stateracontracting.com/blog/deck-permit-calgary" target="_blank" rel="noopener">deck permit guide</a>.</p>
+<p><strong>Kitchen, bathroom and mudroom expansions</strong> are really bump-outs with a purpose. A kitchen that gains four feet is often a better answer than a full room addition, and the interior work then falls under our <a href="https://stateracontracting.com/services/kitchen-renovation-calgary" target="_blank" rel="noopener">kitchen renovation</a> or <a href="https://stateracontracting.com/services/bathroom-renovation-calgary" target="_blank" rel="noopener">bathroom renovation</a> services. A mudroom off the back door is one of the smallest structural additions that changes daily life the most, especially with Calgary winters.</p>
+<h2>Matching the type to what you need</h2>
+<p>Start from the problem, not the catalogue.</p>
+<table>
+<thead>
+<tr>
+<th>What you need</th>
+<th>Usually the best fit</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A bigger kitchen, bath or bedroom</td>
+<td>Bump-out</td>
+<td>Small footprint, limited structure</td>
+</tr>
+<tr>
+<td>A main-floor suite, family room or great room</td>
+<td>Ground-level addition</td>
+<td>Most usable space per dollar</td>
+</tr>
+<tr>
+<td>More bedrooms on a tight lot</td>
+<td>Second storey</td>
+<td>Keeps the yard</td>
+</tr>
+<tr>
+<td>A rental or in-law space</td>
+<td>Basement or garage conversion</td>
+<td>Uses existing footprint</td>
+</tr>
+<tr>
+<td>A mudroom or home office</td>
+<td>Small bump-out or converted garage bay</td>
+<td>Low disruption</td>
+</tr>
+</tbody>
+</table>
+<p>If you have a short lot and a long family wish list, a second storey is often the only option that fits. If you have a deep rear yard and the house is a bungalow, a ground-level addition will usually give you more space for the money, provided the setbacks allow it.</p>
+<h2>What each type costs</h2>
+<p>Centris published per-square-foot estimates in 2025, which are a useful range for comparing types against each other, not a quote for your house:</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Estimated cost per sq ft</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Basement or attic renovation</td>
+<td>$50–$150</td>
+</tr>
+<tr>
+<td>Bump-out</td>
+<td>$85–$200</td>
+</tr>
+<tr>
+<td>Garage addition</td>
+<td>$180–$240</td>
+</tr>
+<tr>
+<td>Addition on concrete slab</td>
+<td>$200–$335</td>
+</tr>
+<tr>
+<td>Addition on piles</td>
+<td>$225–$335</td>
+</tr>
+<tr>
+<td>Four-season sunroom on piles</td>
+<td>$225–$350</td>
+</tr>
+<tr>
+<td>Addition on full foundation</td>
+<td>$250–$450</td>
+</tr>
+<tr>
+<td>Storey addition</td>
+<td>$225–$500</td>
+</tr>
+</tbody>
+</table>
+<p>These come from <a href="https://www.centris.ca/en/blog/tips-and-decor/planning-your-home-addition-types-and-key-stages" rel="nofollow noopener noreferrer" target="_blank">Centris’s addition guide</a>. Local labour, soil, the age of your house and finish level move the real number, so use the table to rank options and get a written estimate for the one you pick. Centris also warns that when the work costs more than the value it adds, <a href="https://www.centris.ca/en/blog/tips-and-decor/planning-your-home-addition-types-and-key-stages" rel="nofollow noopener noreferrer" target="_blank">financing may be difficult</a>, so it’s worth thinking about what comparable homes on your street sell for before you commit to the largest option.</p>
+<h2>Calgary permits and setbacks</h2>
+<p>In Calgary, <a href="https://www.calgary.ca/development/home-building/additions.html" rel="nofollow noopener noreferrer" target="_blank">all additions always require at least a building permit</a>. A development permit is also required when the design or location doesn’t meet the Land Use Bylaw, for example when the addition sits too close to a property line. That distinction changes your timeline a lot: the City lists building permit review at about 7 days for an addition, while a development permit runs 10 to 12 weeks, including the appeal period. A building permit expires 180 days after it’s issued, so you want a builder ready to start once it arrives.</p>
+<p>Setbacks are where most plans get caught. We explain the typical side and rear distances in <a href="https://stateracontracting.com/blog/setback-requirements-calgary-additions" target="_blank" rel="noopener">Calgary addition setback requirements</a> and why a small encroachment can trigger the longer approval in <a href="https://stateracontracting.com/blog/home-addition-permit-calgary" target="_blank" rel="noopener">our addition permit guide</a>. Calgary’s zoning has been changing, with Council reworking secondary suite approvals and the citywide rezoning in 2026, so confirm the current rules for your parcel with the City before you finalize a design.</p>
+<p>Outside Calgary the pattern is the same but the details differ. The City of Medicine Hat, for instance, also requires a building permit for <a href="https://www.medicinehat.ca/home-property-utilities/home-improvement/additions-enclosures/" rel="nofollow noopener noreferrer" target="_blank">room additions, attached sunrooms and enclosed decks</a>, with a development permit added in cases such as adding a storey or an attached garage. For Okotoks, Cochrane or Airdrie, check the local town’s rules, as setbacks and approvals are set by each municipality.</p>
+<h2>Systems and the old house</h2>
+<p>A new room draws on the same furnace, panel and water heater as the rest of the house. Before you settle on a type, ask whether the existing heating can serve the extra square footage and whether the electrical service has room for new circuits, especially for a kitchen or an upstairs suite. A <a href="https://honestvolt.com/panel-capacity-calculator" target="_blank" rel="nofollow noopener noreferrer">home electrical load calculator</a> gives you a rough idea of how much capacity a larger house will use, and an electrician’s assessment confirms it for your service.</p>
+<p>The visible join matters too. Rooflines, eave heights and window alignment decide whether an addition looks original or tacked on, and the roof tie-in is the spot most likely to leak if it’s detailed badly. Good design work at the start avoids both problems.</p>
+<h2>Our perspective</h2>
+<blockquote>
+<p>We tell homeowners to choose the addition type by the foundation and the lot first, and by the wish list second. A design you’ve fallen in love with is easy to draw and hard to permit if the setbacks don’t allow it, so we check the lot, the zoning and the existing structure before we talk finishes.</p>
+<p>Design is included with our builds, and we manage permits ourselves, because a permit that arrives late or comes back with questions is the most common reason a start date slips. We’re a family-owned team, we’re licensed and insured, and we’re in daily contact with you through the project, because an addition touches your whole house and you should never have to chase an update.</p>
+<p>If you’re torn between types, we’d rather walk the property with you than guess from photos. A bump-out, a ground-level room and a second storey can all answer the same need, and the right one is usually obvious once someone has looked at the lot and the foundation.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Plan your addition with Statera</h2>
+<p>Our <a href="https://stateracontracting.com/services/home-additions-calgary" target="_blank" rel="noopener">Home Additions</a> service covers room additions and extensions in Calgary and nearby communities, with design included and permit handling taken care of by our team. We build to code, we’re licensed and insured, and we work on a fixed-price basis.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<p>Tell us what you want the space to do and we’ll tell you which type fits your lot. You can book a consultation through <a href="https://stateracontracting.com" target="_blank" rel="noopener">our site</a>, and for a wider read on the process, see our <a href="https://stateracontracting.com/blog/putting-an-addition-on-a-house-calgary-homeowners-guide" target="_blank" rel="noopener">Calgary homeowner’s guide to putting an addition on a house</a>.</p>
+<h2>FAQ</h2>
+<h3>What is the cheapest type of home addition?</h3>
+<p>Finishing an existing basement or attic is the cheapest, at an estimated $50–$150 per square foot in <a href="https://www.centris.ca/en/blog/tips-and-decor/planning-your-home-addition-types-and-key-stages" rel="nofollow noopener noreferrer" target="_blank">Centris’s 2025 figures</a>, because the structure already exists. Among additions that increase your footprint, a bump-out is the lowest at an estimated $85–$200 per square foot.</p>
+<h3>Do I need a permit for a small addition in Calgary?</h3>
+<p>Yes. The City requires at least a <a href="https://www.calgary.ca/development/home-building/additions.html" rel="nofollow noopener noreferrer" target="_blank">building permit for every addition</a>, including covered porches, sunrooms and attached garages. A development permit is also needed if the design or location doesn’t meet Land Use Bylaw rules.</p>
+<h3>Can I put a basement under a new addition?</h3>
+<p>Only with a full foundation. Additions on screw piles or a concrete slab <a href="https://www.centris.ca/en/blog/tips-and-decor/planning-your-home-addition-types-and-key-stages" rel="nofollow noopener noreferrer" target="_blank">can’t have a basement</a> underneath, so decide before the foundation is chosen.</p>
+<h3>Is a second storey better than building out?</h3>
+<p>It’s the right choice when your lot doesn’t leave room to build outward. It means major structural work and usually the highest cost per square foot, so on a lot with space, a ground-level addition tends to give you more room for the money.</p>
+<p><strong>Talk Through Your Addition.</strong> Contact Statera Contracting to discuss home additions and renovation work in Calgary and surrounding areas. Call <a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a>, message us on <a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">WhatsApp</a>, or email <a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">statera.contracting@gmail.com</a>.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.calgary.ca/development/home-building/additions.html" rel="nofollow noopener noreferrer" target="_blank">Additions, City of Calgary</a></li>
+<li><a href="https://www.centris.ca/en/blog/tips-and-decor/planning-your-home-addition-types-and-key-stages" rel="nofollow noopener noreferrer" target="_blank">Planning your home addition: types and key stages, Centris</a></li>
+<li><a href="https://www.edmonton.ca/residential_neighbourhoods/home-addition-permit" rel="nofollow noopener noreferrer" target="_blank">Home Addition Permit, City of Edmonton</a></li>
+<li><a href="https://highriver.civicweb.net/document/41071/" rel="nofollow noopener noreferrer" target="_blank">Building permit checklist for an addition, Town of High River</a></li>
+<li><a href="https://www.medicinehat.ca/home-property-utilities/home-improvement/additions-enclosures/" rel="nofollow noopener noreferrer" target="_blank">Additions &amp; Enclosures, City of Medicine Hat</a></li>
+<li><a href="https://honestvolt.com/panel-capacity-calculator" target="_blank" rel="nofollow noopener noreferrer">Home Electrical Load Calculator</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/home-addition-timeline-calgary" target="_blank" rel="noopener">Home Addition Timeline in Calgary: What to Expect</a></li>
+<li><a href="https://stateracontracting.com/blog/putting-an-addition-on-a-house-calgary-homeowners-guide" target="_blank" rel="noopener">Putting an Addition on a House: Calgary Homeowner’s Guide</a></li>
+<li><a href="https://stateracontracting.com/blog/home-addition-permit-calgary" target="_blank" rel="noopener">Calgary Home Addition Permits: Setbacks Can Trigger Extra Approval</a></li>
+<li><a href="https://stateracontracting.com/blog/home-renovations-calgary-2026-roadmap" target="_blank" rel="noopener">Home Renovations Calgary 2026 Owner’s Roadmap</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
