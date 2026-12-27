@@ -29505,6 +29505,159 @@ Statera ContractingTalk Through Your Basement PlansContact Statera Contracting t
       },
     ],
   },
+  {
+    slug: "standard-vanity-height",
+    title: "Standard Vanity Height: 32\", 34\" or 36\" for Your Bathroom",
+    excerpt: "There isn't one standard vanity height any more. Here is how traditional and comfort heights compare, what the countertop and sink add, and how to find the number that fits you.",
+    date: "2026-12-27",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1797941096639_Bathroom-vanity-showing-countertop-height-in-context.jpeg",
+    coverAlt: "Standard Vanity Height: 32\", 34\" or 36\" for Your Bathroom",
+    category: "Industry News",
+    readingTime: "13 min read",
+    metaTitle: "Standard Vanity Height: 32\", 34\" or 36\" for Your Bathroom",
+    metaDescription: "Standard bathroom vanity height runs from 30 to 36 inches. See how comfort height, sink style, countertop and floating mounts change the number that fits you.",
+    content: [
+      {
+        type: "html",
+        html: `<p>There isn’t one standard vanity height any more. Older vanities sit at 30 to 32 inches, and most new Canadian ones are built at about 34 to 36 inches to the top of the counter. For most adults, 34 to 36 inches is the comfortable range. The number that matters is the finished height: cabinet, countertop and sink together. On a Calgary renovation we settle it before the plumber roughs in the drain, because moving it afterwards means opening the wall.</p>
+<p><strong>Plan a Vanity That Fits.</strong> Statera Contracting renovates Calgary bathrooms, helping homeowners plan vanity height as part of the finished space. <a href="https://stateracontracting.com/services/bathroom-renovation-calgary">Bathroom Renovation</a></p>
+<h2>TL;DR</h2>
+<ul>
+<li>Traditional vanities are about 30 to 32 inches tall. Comfort-height (also called counter-height) vanities are 34 to 36 inches to the top of the counter.</li>
+<li>Count the countertop and sink: a cabinet that is 34 3/4 inches tall finishes near 36 inches once a 3 cm quartz top is on.</li>
+<li>Test your own height: stand straight, let your arms hang, and measure from the floor to your wrist. Your ideal counter is within an inch of that.</li>
+<li>Vessel sinks sit on top of the counter, so the cabinet itself has to be shorter, around 30 to 31 inches.</li>
+<li>Floating vanities are measured to the top of the counter as well. The gap under the cabinet is whatever is left over.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#where-32-inches-and-36-inches-come-from">Where 32 inches and 36 inches come from</a></li>
+<li><a href="#finding-the-height-that-fits-you">Finding the height that fits you</a></li>
+<li><a href="#what-the-countertop-and-sink-add">What the countertop and sink add</a></li>
+<li><a href="#floating-vanity-height">Floating vanity height</a></li>
+<li><a href="#plumbing-faucet-and-clearance">Plumbing, faucet and clearance</a></li>
+<li><a href="#our-view-on-vanity-height">Our view on vanity height</a></li>
+<li><a href="#planning-the-vanity-as-part-of-a-bathroom-renovation">Planning the vanity as part of a bathroom renovation</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>Where 32 inches and 36 inches come from</h2>
+<p>After the Second World War, many homes were built with vanities near 30 inches so that <a href="https://www.lxhausys.com/ca-fr/inspiration/design-ideas-detail/bathroom-vanity-height-guide/511577" rel="nofollow noopener noreferrer" target="_blank">children and adults could both use them</a>. Many manufacturers now set their standard vanities at about 34½ inches, a compromise that suits most adults. A Canadian guide to vanity sizes puts the old 30 to 32 inch standard as one that suited children and shorter adults, and says the <a href="https://mybath.ca/blogs/vanities/bathroom-vanity-height-and-sizes-guide" rel="nofollow noopener noreferrer" target="_blank">average Canadian adult is 4 to 6 inches taller</a> than the person it was designed for. That’s why so many people bend over the sink when they brush their teeth.</p>
+<p>So when someone says “standard height”, ask which standard. A catalogue may list a 31 inch cabinet as standard and a 34 3/4 inch cabinet as comfort height. A different brand may call 34 inches standard. Always check whether the listed number is the cabinet alone or the cabinet with the top.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Typical height</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Traditional vanity</td>
+<td>30 to 32 inches</td>
+<td>Often found in homes built decades ago; shorter users and children reach it easily</td>
+</tr>
+<tr>
+<td>Mid-range</td>
+<td>32 to 34 inches</td>
+<td>A common middle ground in current catalogues</td>
+</tr>
+<tr>
+<td>Comfort (counter) height</td>
+<td>34 to 36 inches</td>
+<td>Matches kitchen counters; easier on the back for taller adults</td>
+</tr>
+<tr>
+<td>Vessel-sink vanity</td>
+<td>30 to 32 inches (cabinet)</td>
+<td>The bowl adds several inches on top</td>
+</tr>
+</tbody>
+</table>
+<p>The ranges above are consistent across Canadian suppliers. One suggests that <a href="https://www.canac.ca/canac/en/2/blog/pour-que-tout-soit-a-la-bonne-hauteur" rel="nofollow noopener noreferrer" target="_blank">a standard vanity, basin included, shouldn’t go above 34 inches</a>, which is a conservative reading. Another puts the <a href="https://ccsupply.ca/blogs/ccsupply-blog/what-is-the-perfect-height-for-your-bathroom-vanity-1" rel="nofollow noopener noreferrer" target="_blank">average at 34 inches</a>, with a general guide of 34 to 36 inches for men and 32 to 34 for women. Treat these as ranges to choose within, not rules.</p>
+<h2>Finding the height that fits you</h2>
+<p>Height charts are a starting point. The best test takes ten seconds. Stand straight with your arms relaxed and measure from the floor to your wrist. A counter <a href="https://mybath.ca/blogs/vanities/bathroom-vanity-height-and-sizes-guide" rel="nofollow noopener noreferrer" target="_blank">within about an inch of that measurement</a> is usually comfortable, and for most adults that lands between 34 and 36 inches. Another way to check is to rest your elbows on the counter edge and see whether your shoulders stay relaxed. People around 5’8" to 6’0" <a href="https://www.zen-living.ca/blog/how-to-choose-your-bathroom-vanity-height-size-guide/" rel="nofollow noopener noreferrer" target="_blank">often find 34 to 36 inches suits them</a>.</p>
+<p>The extremes are easy to picture. A designer at one Canadian cabinetry company points out that a <a href="https://www.deslaurier.com/en-ca/learning-centre/how-to-choose-your-bathroom-vanity-height" rel="nofollow noopener noreferrer" target="_blank">32 inch vanity gets uncomfortable for someone around six feet, while a 36 inch one is too tall for someone nearer five feet</a>. That gives you a practical verdict: if the room is used by adults of mixed heights, go for 34 inches. If one person uses it every day and is over about 5’10", go taller. If kids use it daily, a taller vanity with a step stool works better than a short vanity that the adults bend over for years.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1797941182018_Finding-the-height-that-fits-you.jpeg" alt="Finding the height that fits you" /></p>
+<h3>Shared bathrooms and double vanities</h3>
+<p>When two adults of very different heights share a double sink, it’s usually easier to build for the taller person. The same designer notes that a shorter user <a href="https://www.deslaurier.com/en-ca/learning-centre/how-to-choose-your-bathroom-vanity-height" rel="nofollow noopener noreferrer" target="_blank">can manage a slightly taller vanity</a> more easily than a taller user can manage a low one, and that pull-out step drawers or a stool close the gap. Width matters too when you plan a double sink; our guide to <a href="https://stateracontracting.com/blog/double-vanity-sizes" target="_blank" rel="noopener">double vanity sizes and what fits your bathroom</a> covers standard widths and clearances.</p>
+<h3>Accessible and aging-in-place heights</h3>
+<p>If anyone in the home uses a wheelchair, has a bad back or knees, or you’re planning to stay in the house for decades, look at the accessibility guidance. CMHC’s <a href="https://oaresource.library.carleton.ca/wcl/2017/20170822/NH18-24-63F-2016-eng.pdf" rel="nofollow noopener noreferrer" target="_blank">Accessible Housing by Design</a> guide recommends a vanity at 860 mm (34 inches) for children, shorter people and wheelchair users, and 915 mm (36 inches) for taller users. It also calls for knee space at least 800 mm wide and 600 mm deep, at a height of 730 to 860 mm (29 to 34 inches). The Canadian accessible dwellings standard, <a href="https://www.csagroup.org/wp-content/uploads/2430606.pdf" rel="nofollow noopener noreferrer" target="_blank">CSA/ASC B652:23</a>, gives a counter rim height between 730 and 860 mm above the floor, with knee clearance at least 820 mm wide.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1797941161426_Accessible-vanity-heights-and-knee-clearance-dimensions.jpeg" alt="Accessible vanity heights and knee clearance dimensions" /></p>
+<p>The CMHC guide also suggests a universal-design option of two sinks at different heights, and recommends keeping the countertop thin so the front edge stays low enough for a seated user. If that’s your situation, our guides to <a href="https://stateracontracting.com/blog/universal-design-bathroom" target="_blank" rel="noopener">universal design bathrooms</a> and <a href="https://stateracontracting.com/blog/bathroom-remodeling-for-seniors-a-safety-first-guide" target="_blank" rel="noopener">bathroom remodelling for seniors</a> go through the layout, and the <a href="https://stateracontracting.com/blog/barrier-free-requirements-alberta" target="_blank" rel="noopener">barrier-free requirements in Alberta</a> explain where the rules apply.</p>
+<h2>What the countertop and sink add</h2>
+<p>This is where most height mistakes happen. You choose a 34 inch cabinet, then the top goes on and you’re at 35 or 36 inches without having decided to be.</p>
+<p>A <a href="https://mybath.ca/blogs/vanities/bathroom-vanity-height-and-sizes-guide" rel="nofollow noopener noreferrer" target="_blank">3/4 inch quartz top adds about an inch</a> once you include the sink lip. A thicker 1 1/4 inch sintered stone slab adds about an inch and a half. A 3 cm quartz top adds roughly 1 1/4 inches, so a 34 3/4 inch cabinet finishes at about 36 inches. If you want a finished height of 34 inches, you need a cabinet closer to 33 inches with a standard top.</p>
+<p>A short worked case: you’re 5’9" and want the counter near 35 inches. Your wrist measures 34 1/2 inches from the floor. You pick a cabinet listed at 33 3/4 inches and a 3/4 inch quartz top with an undermount sink. The finished height is about 34 3/4 inches, within an inch of your wrist. Done. The same cabinet with a thick slab would reach about 35 1/4 inches, still fine. A 36 inch comfort cabinet plus the same top would be near 37, which most people find too high.</p>
+<h3>Vessel sinks</h3>
+<p>A vessel sink is a bowl that sits on top of the counter, so its height adds to the vanity. For that reason a vessel-sink setup usually calls for a <a href="https://www.canac.ca/canac/en/2/blog/pour-que-tout-soit-a-la-bonne-hauteur" rel="nofollow noopener noreferrer" target="_blank">shorter cabinet of about 30 or 31 inches</a>. The cabinet designer’s advice is worth following here: <a href="https://www.deslaurier.com/en-ca/learning-centre/how-to-choose-your-bathroom-vanity-height" rel="nofollow noopener noreferrer" target="_blank">choose the sink first</a> and then decide the cabinet height around it, because that’s far easier than finding a sink that suits a fixed cabinet. Tall bowls on a comfort-height cabinet put the rim well above 38 inches, which is awkward for nearly everyone.</p>
+<h3>Countertop edges</h3>
+<p>If you’re considering a thick mitred edge or a waterfall end panel, the edge profile changes the visual height too. We cover those details in our guide to <a href="https://stateracontracting.com/blog/waterfall-countertop-edge" target="_blank" rel="noopener">waterfall countertop edges</a>. If you’re matching the kitchen, our <a href="https://stateracontracting.com/blog/kitchen-countertop-heights-the-complete-homeowners-guide" target="_blank" rel="noopener">kitchen countertop heights guide</a> helps you decide whether to match the two rooms.</p>
+<h2>Floating vanity height</h2>
+<p>A floating (wall-hung) vanity gets the same finished height as a floor-standing one: 34 to 36 inches to the top of the counter for adults with an undermount sink is the usual target. The visible gap under the cabinet isn’t a number you pick first. It is the result of working back from the finished surface, through the sink, the countertop and the cabinet body. Starting with the gap tends to leave you with a counter that’s too high or too low.</p>
+<p>Height is harder to change after the wall is finished. Moving a wall-hung cabinet once tile is up can shift the anchor locations, drain alignment, backsplash, mirror position and the visible floor gap, so the cabinet installer, plumber, electrician and tile setter should all <a href="https://bathgems.com/blogs/the-journal/floating-vanity-height" rel="nofollow noopener noreferrer" target="_blank">work from the same wall elevation</a>. On our jobs that means the height is marked on the wall at the framing stage, before drywall or tile.</p>
+<p>Floors matter more with floating units. Floors in Canadian homes, especially older ones, are rarely flat. Measure the floor height at several points along the wall and <a href="https://www.bathify.ca/blogs/inspo/how-to-install-bathroom-vanity-canada" rel="nofollow noopener noreferrer" target="_blank">use the highest point as your reference</a>, so the gap under the vanity is even. Where the bathroom adjoins hardwood, plan for <a href="https://saverawoodfloorrefinishing.com/service/hardwood-floor-care-after-kitchen-or-bathroom-remodeling/" target="_blank" rel="nofollow noopener noreferrer">hardwood floor care after the remodel</a> so dust and adhesive residue don’t spoil the boards next to the new vanity.</p>
+<h2>Plumbing, faucet and clearance</h2>
+<p>The vanity height decides where the plumbing goes. For a standard floor-standing vanity, the drain outlet is typically <a href="https://mybath.ca/blogs/vanities/bathroom-vanity-height-and-sizes-guide" rel="nofollow noopener noreferrer" target="_blank">18 to 20 inches from the floor to its centre, with supply stops at 20 to 24 inches</a>. For a floating vanity, the drain comes out of the wall above the bottom of the cabinet, typically 20 to 24 inches, with supplies at 22 to 26 inches. If you’re swapping a 31 inch vanity for a 36 inch one and the rough-in doesn’t change, the drain and supplies can land inside the drawer space or behind the wrong part of the cabinet. This is the usual reason a “simple swap” turns into a plumbing job.</p>
+<p>The floor space in front matters as well. One Canadian home-centre guide gives a <a href="https://www.rona.ca/en/workshop/tips/your-bathroom-renovation-measured-for-perfection" rel="nofollow noopener noreferrer" target="_blank">minimum of 21 inches clear in front of the vanity, with 30 inches recommended</a>, and at least 15 inches from the drain’s centre to a side wall, ideally 20. Before you order anything, measure:</p>
+<ol>
+<li>Floor to the top of the existing counter, and the same measurement on the wall in two or three places.</li>
+<li>Drain centre and supply heights from the finished floor.</li>
+<li>Space in front of the vanity and from the drain centre to the nearest wall.</li>
+<li>Where the faucet, mirror and light fixtures will sit, so they relate to the new counter height and not the old one.</li>
+</ol>
+<p>A taller vanity usually means a taller backsplash line and a mirror hung a little higher, and wall lights or outlets that were placed for a 32 inch counter can end up too close to the new one. It’s much cheaper to move a box while the walls are open.</p>
+<h2>Our view on vanity height</h2>
+<blockquote>
+<p>Most people choose a vanity height from a catalogue label and find out what they bought once the top is installed. We’d rather settle it early, with a tape measure and the people who’ll use the room.</p>
+<p>For most Calgary households we lean toward 34 to 36 inches finished, because that’s where adults are comfortable and it matches the kitchen. We’d go lower for a kids’ bathroom or a guest bath used mostly by shorter people, and we’d go to the accessibility ranges if anyone in the home needs them.</p>
+<p>What we care about is that the number is decided once, in writing, before the framing is closed up. Design is included with our builds, so the vanity height, plumbing rough-in, mirror and lighting are planned together and not discovered one trade at a time. We handle permit management, and we manage each project directly with daily communication, so you aren’t chasing anyone to find out what’s happening.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Planning the vanity as part of a bathroom renovation</h2>
+<p>If you’re replacing only the vanity, the measurements above are usually enough. If the bathroom is being renovated, vanity height should be set together with the shower, niche, fan and flooring, because they all depend on the same layout. Our <a href="https://stateracontracting.com/blog/bathroom-remodel-ideas-your-2026-alberta-guide" target="_blank" rel="noopener">bathroom remodel ideas for Alberta</a> guide shows how those choices fit together, and our pages on <a href="https://stateracontracting.com/blog/shower-niche-height" target="_blank" rel="noopener">shower niche height</a> and <a href="https://stateracontracting.com/blog/bathroom-fan-sizing" target="_blank" rel="noopener">bathroom fan sizing</a> go into the two details people most often leave until too late.</p>
+<p>Statera Contracting is a family-owned, licensed and insured renovation company in Calgary that also works in Airdrie, Cochrane and Okotoks. Our <a href="https://stateracontracting.com/services/bathroom-renovation-calgary" target="_blank" rel="noopener">bathroom renovation service</a> is fixed-price general contracting, with design included and permits handled by us.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<p>If you’re planning a bathroom, a basement bath or a full renovation and want the vanity height, plumbing and layout settled before work starts, <a href="https://stateracontracting.com" target="_blank" rel="noopener">get in touch with Statera Contracting</a> to book a consultation. We also build <a href="https://stateracontracting.com/services/basement-living-spaces-calgary" target="_blank" rel="noopener">basement and living spaces</a> and <a href="https://stateracontracting.com/services/home-additions-calgary" target="_blank" rel="noopener">home additions</a> that include new bathrooms.</p>
+<h2>FAQ</h2>
+<h3>What is the standard bathroom vanity height?</h3>
+<p>Traditional vanities are 30 to 32 inches tall, and comfort-height vanities are 34 to 36 inches to the top of the counter. Many suppliers now treat about 34 inches as the average. Check whether a listed figure includes the countertop.</p>
+<h3>Is a comfort-height vanity worth choosing?</h3>
+<p>For most adults, yes. A comfort-height vanity matches kitchen counters and means less bending at the sink. It suits people about 5’8" and taller best. If young children are the main users, a lower height or a step stool is the better fit.</p>
+<h3>How high should a floating vanity be?</h3>
+<p>Set the finished counter height first, usually 34 to 36 inches for adults with an undermount sink. The gap under the cabinet follows from that. Measure your floor at several points and use the highest one as your reference, so the clearance is even.</p>
+<h3>How tall should a vanity be with a vessel sink?</h3>
+<p>The cabinet should be shorter, around 30 to 31 inches, because the bowl adds its own height on top. Choose the sink before the cabinet so the rim lands at a comfortable height.</p>
+<h3>What vanity height is recommended for accessibility?</h3>
+<p>CMHC’s guidance recommends 860 mm (34 inches) for children, shorter people and wheelchair users, and 915 mm (36 inches) for taller users, with open knee space below. For a wheelchair user, the countertop should be kept thin so the front edge stays low.</p>
+<p><strong>Discuss Your Bathroom Plans.</strong> Tell Statera Contracting about your bathroom renovation and ask about the options for your Calgary home. Call <a href="tel:+14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a>, message us on <a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">WhatsApp</a>, or email <a href="mailto:statera.contracting@gmail.com" rel="nofollow noopener noreferrer" target="_blank">statera.contracting@gmail.com</a>.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.lxhausys.com/ca-fr/inspiration/design-ideas-detail/bathroom-vanity-height-guide/511577" rel="nofollow noopener noreferrer" target="_blank">Bathroom Vanity Height Guide, LX Hausys Canada</a></li>
+<li><a href="https://mybath.ca/blogs/vanities/bathroom-vanity-height-and-sizes-guide" rel="nofollow noopener noreferrer" target="_blank">Bathroom vanity height, width and depth guide</a></li>
+<li><a href="https://www.canac.ca/canac/en/2/blog/pour-que-tout-soit-a-la-bonne-hauteur" rel="nofollow noopener noreferrer" target="_blank">Making sure everything is at the right height</a></li>
+<li><a href="https://ccsupply.ca/blogs/ccsupply-blog/what-is-the-perfect-height-for-your-bathroom-vanity-1" rel="nofollow noopener noreferrer" target="_blank">What is the perfect height for your bathroom vanity?</a></li>
+<li><a href="https://www.zen-living.ca/blog/how-to-choose-your-bathroom-vanity-height-size-guide/" rel="nofollow noopener noreferrer" target="_blank">Bathroom vanity guide: height and size tips</a></li>
+<li><a href="https://www.deslaurier.com/en-ca/learning-centre/how-to-choose-your-bathroom-vanity-height" rel="nofollow noopener noreferrer" target="_blank">How to choose your bathroom vanity height</a></li>
+<li><a href="https://oaresource.library.carleton.ca/wcl/2017/20170822/NH18-24-63F-2016-eng.pdf" rel="nofollow noopener noreferrer" target="_blank">CMHC, Accessible Housing by Design: Bathrooms</a></li>
+<li><a href="https://www.csagroup.org/wp-content/uploads/2430606.pdf" rel="nofollow noopener noreferrer" target="_blank">CSA/ASC B652:23, Accessible dwellings</a></li>
+<li><a href="https://bathgems.com/blogs/the-journal/floating-vanity-height" rel="nofollow noopener noreferrer" target="_blank">Floating vanity height: how high to mount it</a></li>
+<li><a href="https://www.bathify.ca/blogs/inspo/how-to-install-bathroom-vanity-canada" rel="nofollow noopener noreferrer" target="_blank">How to install a bathroom vanity in Canada</a></li>
+<li><a href="https://www.rona.ca/en/workshop/tips/your-bathroom-renovation-measured-for-perfection" rel="nofollow noopener noreferrer" target="_blank">Your bathroom renovation: measured for perfection</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/double-vanity-sizes" target="_blank" rel="noopener">Double Vanity Sizes: Standard Widths and What Fits Your Bathroom</a></li>
+<li><a href="https://stateracontracting.com/blog/universal-design-bathroom" target="_blank" rel="noopener">Universal Design Bathroom: Layout, Dimensions and Calgary Rules</a></li>
+<li><a href="https://stateracontracting.com/blog/shower-niche-height" target="_blank" rel="noopener">Shower Niche Height: Where to Place It and How Tall to Make It</a></li>
+<li><a href="https://stateracontracting.com/blog/bathroom-remodeling-for-seniors-a-safety-first-guide" target="_blank" rel="noopener">Bathroom Remodeling for Seniors: A Safety-First Guide</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
