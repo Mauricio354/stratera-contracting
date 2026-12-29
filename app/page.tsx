@@ -113,6 +113,12 @@ const testimonials = [
     role: "Real Estate Investor",
     text: "I\u2019ve used Statera on many different occasions and have found their work to be both innovative and creative. Their crew is professional to work with in all aspects. I would have no hesitation or reservation in utilizing their services again in the future or recommending them to anyone needing renovation work.",
   },
+  {
+    initials: "WV",
+    name: "Wayne & Vera",
+    role: "Ensuite Renovation, Calgary, AB",
+    text: "We give Statera Contracting 5 out of 5 rating for the recent renovation of our bedroom ensuite. The planning, design, and creativity enhanced the ensuite that combines practicality with show-room outcomes. The workmanship was first-rate, and the staff gave attention to details. Importantly, the original estimate came in on budget. We highly recommend Statera Contracting.",
+  },
 ];
 
 const galleryItems = [
