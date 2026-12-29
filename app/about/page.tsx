@@ -255,7 +255,7 @@ export default function AboutPage() {
                     <svg key={i} className="w-4 h-4 fill-accent" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
                   ))}
                 </div>
-                <p className="text-white/75 text-sm leading-relaxed italic mb-6 line-clamp-6">&ldquo;{t.text}&rdquo;</p>
+                <p className="text-white/75 text-sm leading-relaxed italic mb-6">&ldquo;{t.text}&rdquo;</p>
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-full bg-accent flex items-center justify-center font-bold text-primary text-xs">{t.initials}</div>
                   <div>
