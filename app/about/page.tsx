@@ -84,6 +84,12 @@ const testimonials = [
     role: "Real Estate Investor",
     text: "I\u2019ve used Statera on many different occasions and have found their work to be both innovative and creative. Their crew is professional to work with in all aspects. I would have no hesitation or reservation in utilizing their services again in the future or recommending them to anyone needing renovation work.",
   },
+  {
+    initials: "WV",
+    name: "Wayne & Vera",
+    role: "Ensuite Renovation, Calgary, AB",
+    text: "We give Statera Contracting 5 out of 5 rating for the recent renovation of our bedroom ensuite. The planning, design, and creativity enhanced the ensuite that combines practicality with show-room outcomes. The workmanship was first-rate, and the staff gave attention to details. Importantly, the original estimate came in on budget. We highly recommend Statera Contracting.",
+  },
 ];
 
 export default function AboutPage() {
@@ -249,7 +255,7 @@ export default function AboutPage() {
                     <svg key={i} className="w-4 h-4 fill-accent" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
                   ))}
                 </div>
-                <p className="text-white/75 text-sm leading-relaxed italic mb-6 line-clamp-6">&ldquo;{t.text}&rdquo;</p>
+                <p className="text-white/75 text-sm leading-relaxed italic mb-6">&ldquo;{t.text}&rdquo;</p>
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-full bg-accent flex items-center justify-center font-bold text-primary text-xs">{t.initials}</div>
                   <div>
