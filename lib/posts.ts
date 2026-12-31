@@ -29774,6 +29774,127 @@ Statera ContractingTalk Through Your Basement PlansContact Statera Contracting t
       },
     ],
   },
+  {
+    slug: "kitchen-layout-mistakes",
+    title: "Kitchen Layout Mistakes to Avoid Before You Renovate",
+    excerpt: "Most kitchen layout mistakes are measurement mistakes: cheap to fix on paper, expensive once cabinets are installed. Here are the ones that matter most, with real measurements to check your plan against.",
+    date: "2026-12-31",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1798264926174_Calgary-kitchen-showing-sink-fridge-and-cooktop.jpeg",
+    coverAlt: "Kitchen Layout Mistakes to Avoid Before You Renovate",
+    category: "Industry News",
+    readingTime: "12 min read",
+    metaTitle: "Kitchen Layout Mistakes to Avoid Before You Renovate",
+    metaDescription: "The kitchen layout mistakes that cost Calgary homeowners the most, from work triangle and aisle widths to islands and landing space, with real measurements.",
+    content: [
+      {
+        type: "html",
+        html: `<p>Most kitchen layout mistakes are measurement mistakes. The fridge ends up too far from the sink, an island squeezes the aisle, or there’s nowhere to set a hot pan down beside the stove. They’re cheap to fix on paper and very expensive once cabinets are installed, which is why we draw and check the layout, with permits and design included, before any demolition starts on a Calgary <a href="https://stateracontracting.com/services/kitchen-renovation-calgary" target="_blank" rel="noopener">kitchen renovation</a>.</p>
+<p>Below are the layout errors that matter most, with the published measurements to check them against, a worked example you can run on your own kitchen, and a short section for restaurant owners, whose layout rules are stricter.</p>
+<p><strong>Plan Your Kitchen Layout With Care.</strong> Statera Contracting renovates kitchens in Calgary and nearby areas, with design and permits included before demolition starts. <a href="https://stateracontracting.com/services/kitchen-renovation-calgary">Kitchen Renovation</a></p>
+<h2>TL;DR</h2>
+<ul>
+<li>Keep the three main work areas (sink, fridge, cooktop) close but not cramped: the three legs of the work triangle should total no more than 26 ft, and no single leg should be under 4 ft or over 9 ft.</li>
+<li>Leave a work aisle of at least 42 in for one cook and 48 in for two.</li>
+<li>Size the island to the room: about 25% of the floor space at most, and a 4 ft corridor between the island and the sink.</li>
+<li>Plan landing space beside the fridge, the cooktop and the sink, or every meal turns into a juggling act.</li>
+<li>Settle ventilation and lighting at layout stage. Changing them later means opening finished walls and ceilings.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#work-triangle-mistakes">Work triangle mistakes</a></li>
+<li><a href="#aisles-that-are-too-tight">Aisles that are too tight</a></li>
+<li><a href="#the-oversized-or-badly-placed-island">The oversized or badly placed island</a></li>
+<li><a href="#no-landing-space-where-you-need-it">No landing space where you need it</a></li>
+<li><a href="#ventilation-and-lighting-decided-too-late">Ventilation and lighting decided too late</a></li>
+<li><a href="#if-youre-renovating-a-restaurant-or-bar-kitchen">If you’re renovating a restaurant or bar kitchen</a></li>
+<li><a href="#our-view-draw-it-then-check-it-against-how-you-cook">Our view: draw it, then check it against how you cook</a></li>
+<li><a href="#planning-a-kitchen-in-calgary-or-nearby">Planning a kitchen in Calgary or nearby</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>Work triangle mistakes</h2>
+<p>The work triangle is the imaginary line between the sink, the refrigerator and the cooktop. Kitchen designers still use it because it measures something real: how many steps you take while cooking.</p>
+<p>The National Kitchen &amp; Bath Association (NKBA), the trade body whose planning guidelines most Canadian designers work from, says the three legs <a href="https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf" rel="nofollow noopener noreferrer" target="_blank">should add up to no more than 26 ft, with no leg shorter than 4 ft or longer than 9 ft</a>. Those numbers catch two opposite errors.</p>
+<p>In a very large kitchen the fridge ends up a long walk from the sink, and you cross the room carrying wet vegetables or a full pot. In a tight kitchen the appliances sit so close that two people can’t work at once, and the oven door hits the dishwasher door.</p>
+<p>Here’s a worked example. Say the sink to the fridge is 5 ft, the fridge to the cooktop is 8 ft, and the cooktop to the sink is 6 ft. That’s 19 ft in total, every leg is between 4 and 9 ft, so the triangle works. Now push the fridge to the far end of a long wall so that leg becomes 11 ft. The total is 22 ft, which looks fine, but one leg is over the limit and you’ll feel it every time you reach for milk.</p>
+<p>Three specific habits break the triangle even when the numbers add up:</p>
+<ul>
+<li>An island or tall cabinet cutting through a leg. The NKBA guidance says no leg should <a href="https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf" rel="nofollow noopener noreferrer" target="_blank">cut into an island or obstacle by more than 12 in</a>.</li>
+<li>Foot traffic crossing the triangle. The same guidelines say <a href="https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf" rel="nofollow noopener noreferrer" target="_blank">no major traffic pattern should cross it</a>. A back door or a hallway to the family room that runs between the sink and the stove is the usual culprit.</li>
+<li>A full-height obstacle, such as a tall pantry or oven tower, between two main work areas. The NKBA treats this as an accessibility problem as well as a convenience one.</li>
+</ul>
+<p>If your plan has a door swing, a doorway or a walkway inside the triangle, redraw it before you order cabinets.</p>
+<h2>Aisles that are too tight</h2>
+<p>Aisle width is the mistake homeowners notice last on drawings and first in daily life. The NKBA recommends a work aisle of <a href="https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf" rel="nofollow noopener noreferrer" target="_blank">at least 42 in for one cook and 48 in for multiple cooks</a>, measured between counter fronts, tall cabinets and appliances.</p>
+<p>The usual trap is a galley or L-shaped kitchen where a new island, a deeper fridge or a bigger range has eaten six inches here and there. Each change looks harmless on its own. Together they leave a 36 in aisle, which works when you’re alone but not when the dishwasher is open and someone else is reaching into the fridge.</p>
+<p>When you check your plan, measure with every door and drawer open. An open dishwasher door adds roughly the depth of the door to the footprint of the appliance, and the aisle has to still be passable with it down. Do the same for the oven door, the fridge door and any corner cabinet with a swinging door.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1798264920017_Open-dishwasher-door-narrowing-a-kitchen-aisle.jpeg" alt="Open dishwasher door narrowing a kitchen aisle" /></p>
+<p>If you’re also planning a patio cooking area, the same aisle logic applies to an <a href="https://grillhaus.gr/exoteriki-koyzina-schediasmos" target="_blank" rel="nofollow noopener noreferrer">outdoor kitchen layout</a>, where grills, prep space and walkways compete for room.</p>
+<h2>The oversized or badly placed island</h2>
+<p>Everyone wants an island, and many kitchens can’t carry one. Johnny Grey, a kitchen designer writing in Fine Home Building, advises that an island <a href="https://www.finehomebuilding.com/membership/pdf/19840/021183090.pdf" rel="nofollow noopener noreferrer" target="_blank">should take up at most about 25% of the floor space, or 15% in a confined room</a>. On a 12 ft by 14 ft kitchen, which is 168 sq ft, 25% is about 42 sq ft. That’s an island of roughly 4 ft by 10 ft at the absolute maximum, and you’d have to count the aisles around it before deciding it fits.</p>
+<p>The same article says kitchens narrower than 14 ft are often better served by a peninsula or a worktable, and that the heavily used corridor between the island and the sink should be <a href="https://www.finehomebuilding.com/membership/pdf/19840/021183090.pdf" rel="nofollow noopener noreferrer" target="_blank">at least 4 ft wide, with an extra foot near doorways, tables or ovens</a>. So if your sink run is across from the island and a doorway sits at the end, plan on about 5 ft there, not 3.5.</p>
+<p>The other common mistake is seating. Stools need knee space and a clear path behind them. If people sit at the island, nobody can walk past without asking them to shuffle forward, so the aisle behind the stools has to be added on top of the counter overhang. We cover the dimensions in more detail in our guide to <a href="https://stateracontracting.com/blog/kitchen-island-size" target="_blank" rel="noopener">kitchen island size, aisles and seating</a>.</p>
+<p>Putting the cooktop in the island is a layout choice to think hard about. It moves the ventilation problem into the middle of the room and often forces a hood that blocks sightlines. It can be done well, but it needs the ventilation planned first, not as an afterthought.</p>
+<h2>No landing space where you need it</h2>
+<p>A kitchen can pass every triangle test and still feel unworkable because there’s nowhere to put things down. Landing space is the counter next to an appliance, and the NKBA sets minimums for it:</p>
+<ul>
+<li>Refrigerator: at least <a href="https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf" rel="nofollow noopener noreferrer" target="_blank">15 in on the handle side</a>.</li>
+<li>Cooktop: 12 in on one side and 15 in on the other.</li>
+<li>Sink: 24 in on one side and 18 in on the other.</li>
+</ul>
+<p>The most frequent violation is a cooktop pushed into a corner or against a tall cabinet. You end up with one side of the pan having nowhere to go, and hot pots get set on the floor or on the stove top. A fridge placed against a wall with the door opening into the wall has the same problem: you take out the groceries and have to carry them somewhere.</p>
+<p>Storage deserves the same arithmetic. The NKBA suggests total shelf and drawer frontage of <a href="https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf" rel="nofollow noopener noreferrer" target="_blank">1,400 in for kitchens under 150 sq ft, 1,700 in for 151 to 350 sq ft, and 2,000 in above that</a>, and recommends keeping frequently used items between 15 and 48 in above the floor. A layout that puts the everyday dishes in a corner cabinet at ankle height fails that second test even if the total is generous.</p>
+<p>If storage is the real pressure point, a walk-in or cabinet pantry can take it off the main run; our <a href="https://stateracontracting.com/blog/pantry-design-ideas" target="_blank" rel="noopener">pantry design guide</a> covers layouts and sizes. Open shelving looks good but changes what you can store and how much you need to dust, so read the <a href="https://stateracontracting.com/blog/open-shelving-kitchen" target="_blank" rel="noopener">open shelving planning guide</a> before you drop upper cabinets from the plan. Even handle position matters when drawers collide with each other at corners, which is why <a href="https://stateracontracting.com/blog/cabinet-hardware-placement" target="_blank" rel="noopener">cabinet hardware placement</a> belongs on the drawing too.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1798264974446_No-landing-space-where-you-need-it.jpeg" alt="No landing space where you need it" /></p>
+<h2>Ventilation and lighting decided too late</h2>
+<p>Both are layout decisions that get treated as finishing touches. Ventilation is the more expensive one to get wrong. The hood location sets where a duct has to run, whether it passes through a joist space, and how far it travels to an exterior wall or the roof. If the cooktop moves after the framing is done, so does all of that.</p>
+<p>So choose the range and decide whether the hood vents outside or recirculates before the cabinets are finalized. Our comparison of <a href="https://stateracontracting.com/blog/ducted-vs-recirculating-hood" target="_blank" rel="noopener">ducted vs recirculating range hoods</a> lays out what each needs from the layout.</p>
+<p>Electrical work follows the same rule. New circuits for an induction range, a relocated oven or under-cabinet lighting need to be planned with the layout, and in Alberta electrical work is done under a permit. We handle permits as part of the project, so the drawings and the permit application describe the same kitchen.</p>
+<p>Lighting needs its own plan: general light for the room, task light over the counters and the sink, and a switch location that makes sense for how you enter. The mistake is relying on a few ceiling pots and discovering that you’re working in your own shadow at the counter. Placing lights after the cabinets are chosen means they fit the room as built, not the room as imagined.</p>
+<h2>If you’re renovating a restaurant or bar kitchen</h2>
+<p>Commercial kitchens follow the same logic of short paths and clear aisles, but the rules are stricter and the cost of a mistake is higher. The City of Calgary explains that under the 2023 Alberta Edition of the National Building Code, cooking that can produce grease-laden vapours or smoke, such as frying, griddles, woks and fryers, requires <a href="https://www.calgary.ca/for-business/licences/food-establishment-building-code.html" rel="nofollow noopener noreferrer" target="_blank">NFPA 96 ventilation hoods and automatic fire suppression</a>. Boiling, baking or warming pre-cooked food needs only a mechanical ventilation system.</p>
+<p>That means the cooking line decides the ventilation, and the ventilation decides the layout. The City also says NFPA 96 exhaust ducts must end at least 10 ft from property lines, air intakes and opening windows or doors, and that Alberta Health Services requires light fixtures in food preparation areas to have shatterproof covers or be positioned so broken glass can’t reach the food. Both rules can eliminate a plan that looked fine on a floor plan.</p>
+<p>The practical consequence is to lock the equipment list and the position of the cooking line before anything is ordered or built. Moving a fryer after the hood is sized is a mechanical change, not a cosmetic one. We go through the common errors in <a href="https://stateracontracting.com/blog/restaurant-layout-mistakes" target="_blank" rel="noopener">restaurant layout mistakes that fail permits in Calgary</a> and the code side in our <a href="https://stateracontracting.com/blog/commercial-kitchen-ventilation-alberta" target="_blank" rel="noopener">commercial kitchen ventilation guide for Alberta</a>.</p>
+<h2>Our view: draw it, then check it against how you cook</h2>
+<blockquote>
+<p>We start every kitchen with how the household actually uses the room: who cooks, who’s in the way, where the groceries come in, and where the dishes go. Then we put that on a drawing with the real appliance sizes before any cabinet is ordered.</p>
+<p>Because design is included with our builds, the layout isn’t a separate bill you’re tempted to skip. We check the work triangle, the aisles, the landing space and the ventilation path against the measurements above, and we review them with you before demolition. Permits and code compliance are part of the job, so the plan that gets approved is the plan that gets built.</p>
+<p>We’re a family-owned team in Calgary, licensed and insured, and we manage each project directly with daily communication. If a door swing or an island size looks wrong on paper, you hear about it then, when changing it costs nothing.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Planning a kitchen in Calgary or nearby</h2>
+<p>We renovate kitchens in Calgary, Airdrie, Cochrane and Okotoks, and we also build out restaurants, pubs and bars. A kitchen project with us includes design, permit handling and a fixed-price agreement, so you see the layout checked before the work starts. If you want your plan reviewed against the numbers in this article, you can <a href="https://stateracontracting.com/services/kitchen-renovation-calgary" target="_blank" rel="noopener">book a kitchen renovation consultation</a>.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<p>Business owners can start with our <a href="https://stateracontracting.com/services/commercial-renovation-calgary" target="_blank" rel="noopener">commercial renovation service</a>. For budget and ideas that fit Alberta homes, the <a href="https://stateracontracting.com/blog/kitchen-renovation-ideas-for-alberta-homeowners-2026-guide" target="_blank" rel="noopener">Alberta kitchen renovation guide</a> is a good place to continue.</p>
+<h2>FAQ</h2>
+<h3>Is the work triangle still relevant with an island?</h3>
+<p>Yes, but the island shouldn’t cut through it. The NKBA guidance allows a leg to run into an island or obstacle by no more than 12 in. Put the island beside the triangle, not in the middle of it, and keep the aisle around it at the widths above.</p>
+<h3>How wide should the aisle in a kitchen be?</h3>
+<p>At least 42 in for one cook and 48 in where two people cook, measured between counter fronts, tall cabinets and appliances. Add room if a doorway or table sits at the end of the aisle, and measure with the dishwasher and oven doors open.</p>
+<h3>How much counter space should be next to the stove and fridge?</h3>
+<p>The NKBA recommends 12 in on one side of the cooktop and 15 in on the other, and at least 15 in on the handle side of the fridge. These are minimums, and a kitchen that cooks for a family usually benefits from more beside the cooktop.</p>
+<h3>Can I fix a layout mistake after the cabinets are in?</h3>
+<p>Sometimes, but it’s costly. Moving a sink, cooktop or hood means plumbing, electrical and ducting changes, and those often need permits. It’s far cheaper to correct the drawing before ordering, which is why the layout stage matters.</p>
+<p><strong>Talk Through Your Kitchen Plans.</strong> Share your renovation questions with Statera Contracting and discuss kitchen projects in Calgary and surrounding areas. WhatsApp <a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a>, call <a href="tel:+14035128755">+1-403-512-8755</a> or email <a href="mailto:statera.contracting@gmail.com">statera.contracting@gmail.com</a>.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf" rel="nofollow noopener noreferrer" target="_blank">NKBA Kitchen Planning Guidelines with Access</a></li>
+<li><a href="https://www.finehomebuilding.com/membership/pdf/19840/021183090.pdf" rel="nofollow noopener noreferrer" target="_blank">Getting the Most From a Kitchen Island, Fine Home Building</a></li>
+<li><a href="https://www.calgary.ca/for-business/licences/food-establishment-building-code.html" rel="nofollow noopener noreferrer" target="_blank">City of Calgary: National Building Code 2023 Alberta Edition for food establishments</a></li>
+<li><a href="https://grillhaus.gr/exoteriki-koyzina-schediasmos" target="_blank" rel="nofollow noopener noreferrer">Outdoor kitchen layout guide</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/planning-kitchen-renovation-calgary" target="_blank" rel="noopener">Planning a Kitchen Renovation in Calgary</a></li>
+<li><a href="https://stateracontracting.com/blog/kitchen-renovation-ideas-for-alberta-homeowners-2026-guide" target="_blank" rel="noopener">Kitchen Renovation Ideas for Alberta Homeowners: 2026 Guide</a></li>
+<li><a href="https://stateracontracting.com/blog/pantry-design-ideas" target="_blank" rel="noopener">Pantry Design Ideas: Layouts, Shelving and Sizes That Work</a></li>
+<li><a href="https://stateracontracting.com/blog/open-shelving-kitchen" target="_blank" rel="noopener">Open Shelving in the Kitchen: Sizes, Layouts and What to Plan</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
