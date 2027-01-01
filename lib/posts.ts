@@ -29895,6 +29895,121 @@ Statera ContractingTalk Through Your Basement PlansContact Statera Contracting t
       },
     ],
   },
+  {
+    slug: "epoxy-grout-vs-cement",
+    title: "Epoxy Grout vs Cement Grout: Which to Choose for Your Calgary Home",
+    excerpt: "Epoxy grout is the better choice for shower floors, shower walls, commercial kitchens and any joint that stays wet. Cement grout suits dry, low-traffic walls and floors where budget matters. Here is how they compare.",
+    date: "2027-01-01",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1798347751521_Tile-grout-joints-in-a-Calgary-home-shower.jpeg",
+    coverAlt: "Epoxy Grout vs Cement Grout: Which to Choose for Your Calgary Home",
+    category: "Industry News",
+    readingTime: "11 min read",
+    metaTitle: "Epoxy Grout vs Cement Grout: Which to Choose for Your Calgary Home",
+    metaDescription: "Epoxy vs cement grout compared on stains, water, cost, curing and repair, with where each belongs in a Calgary bathroom, kitchen or restaurant.",
+    content: [
+      {
+        type: "html",
+        html: `<p>Epoxy grout is the better choice for shower floors, shower walls, commercial kitchens and any joint that stays wet or gets hit with strong cleaners. Cement grout is the better choice for dry, low-traffic walls and floors where budget matters and you don’t mind sealing it now and then. The price gap is real, but so is the cost of regrouting a shower in five years, so the decision depends on where the tile goes. When we plan a bathroom, kitchen or restaurant renovation, grout is one of the small decisions that decides how the room looks and behaves ten years later.</p>
+<p><strong>Plan Grout for the Room.</strong> Statera Contracting renovates bathrooms, kitchens and commercial spaces in Calgary, where grout choices can shape how a tiled room performs. <a href="https://stateracontracting.com/services/bathroom-renovation-calgary">Bathroom Renovation</a></p>
+<h2>TL;DR</h2>
+<ul>
+<li>Cement grout is porous, so it needs sealing and eventually stains, cracks or powders in wet areas. Epoxy cures non-porous and generally doesn’t need sealing.</li>
+<li>Epoxy generally costs <a href="https://tcnatile.com/resource-center/faq/epoxy-mortar/" rel="nofollow noopener noreferrer" target="_blank">three to eight times as much as cement grout</a> per bag, but grout is a small part of a tile budget.</li>
+<li>Use epoxy in showers, steam areas, commercial kitchens and bars. Use cement grout on dry backsplashes, bedroom floors and similar low-wear spots.</li>
+<li>Epoxy sets fast and is very hard to remove, so it’s a job for an experienced tile setter, not a weekend experiment.</li>
+<li>If your cement grout keeps cracking along one line, fix the movement problem before changing grout.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#what-actually-separates-the-two">What actually separates the two</a></li>
+<li><a href="#cost-what-the-multiplier-really-means">Cost: what the multiplier really means</a></li>
+<li><a href="#where-each-one-belongs">Where each one belongs</a></li>
+<li><a href="#installation-curing-and-repair">Installation, curing and repair</a></li>
+<li><a href="#when-the-grout-keeps-cracking">When the grout keeps cracking</a></li>
+<li><a href="#a-note-on-epoxy-floors-polished-concrete-and-sealed-concrete">A note on epoxy floors, polished concrete and sealed concrete</a></li>
+<li><a href="#our-view-on-grout">Our view on grout</a></li>
+<li><a href="#planning-grout-into-your-renovation">Planning grout into your renovation</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>What actually separates the two</h2>
+<p>Cement grout is a mix of Portland cement, water and sometimes sand. <a href="https://www.mapei.com/ca/en-ca/training-and-technical-service/tech-talk-blog/detail/mapei-blog/2024/10/10/choosing-the-right-grout-cement-vs-epoxy" rel="nofollow noopener noreferrer" target="_blank">Mapei Canada describes it</a> as porous: it absorbs water and stains, can crack, and needs regular sealing. Epoxy grout is a two-part product, resin plus hardener, that cures non-porous. It resists water, stains and chemicals and usually needs no sealer.</p>
+<p>The porosity is what you notice in daily life. Spilled red wine, coffee or the soap film in a shower soaks into unsealed cement joints, which is why grout lines darken long before the tile shows any wear. <a href="https://www.custombuildingproducts.com/media/61571170/WP148_Grout_Choices_10-20.pdf" rel="nofollow noopener noreferrer" target="_blank">Custom Building Products</a> classes standard cement grout (the ANSI A118.6 standard) as the most economical and most porous option. It says sealers need reapplying every two to three years, depending on sealer quality, how often you clean and which cleaner you use. The same paper calls epoxy (ANSI A118.3) the most chemical-resistant grout you can buy over the counter.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1798347791762_Cement-and-epoxy-grout-property-comparison.jpeg" alt="Cement and epoxy grout property comparison" /></p>
+<p>One thing worth knowing before you trust any grout with your shower: <a href="https://www.laticrete.com/blog/2025/june/everything-you-need-to-know-about-epoxy-grout" rel="nofollow noopener noreferrer" target="_blank">no grout, epoxy included, waterproofs a wall or floor</a>. The membrane under the tile does that job. If you’re planning a shower, our guide to <a href="https://stateracontracting.com/blog/bathroom-waterproofing-methods" target="_blank" rel="noopener">how a shower is sealed</a> explains what sits behind the tile, and that layer matters more than the grout colour.</p>
+<h2>Cost: what the multiplier really means</h2>
+<p>TCNA, the North American tile industry body, puts epoxy at three to eight times the price of cementitious grout, and notes it takes days longer to cure and is harder for installers to use. Custom Building Products rates standard cement at one dollar sign and epoxy at five on its cost scale, and <a href="https://www.custombuildingproducts.com/wp-content/uploads/Grout_Article_-AG624_6-24.pdf" rel="nofollow noopener noreferrer" target="_blank">adds that upgrading to a high-performance cement grout</a> costs only about five cents more per square foot than standard.</p>
+<p>Here’s a worked example. A 60-square-foot shower and bathroom floor needs a few bags of grout. Even at eight times the material price, the difference is a few hundred dollars at most. The larger number is labour: epoxy takes longer to install and clean, so the tile setter bills more time. Set that against regrouting a shower, which means grinding out old joints, re-cleaning and often repairing tile edges, and the premium looks small in rooms that get wet every day. In a guest-room floor that never sees water, it won’t pay back.</p>
+<p>For a sense of what a whole tiled shower costs in Calgary, including the labour and waterproofing that dwarf the grout line, see our breakdown of <a href="https://stateracontracting.com/blog/tile-shower-cost-calgary" target="_blank" rel="noopener">Calgary tile shower costs</a>.</p>
+<h2>Where each one belongs</h2>
+<h3>Showers and wet bathrooms</h3>
+<p>Epoxy is the pick. Joints are under water, soap and cleaner every day, and cement grout there is the usual source of dark, crumbling lines. Mapei Canada recommends epoxy for showers for its water resistance. If you’re planning a curbless or wet-room layout, where water spends more time on the floor, epoxy joints are even easier to justify. Our pieces on <a href="https://stateracontracting.com/blog/curbless-shower-pros-cons" target="_blank" rel="noopener">curbless showers</a> and <a href="https://stateracontracting.com/blog/wet-room-bathroom" target="_blank" rel="noopener">wet room bathrooms</a> cover the slope and waterproofing that go with them.</p>
+<p>One caveat for tile that needs sealing, such as some natural stone: LATICRETE says to let epoxy grout <a href="https://www.laticrete.com/support-and-training/downloads-and-faq/faqs/planning-a-job/epoxy-grouts" rel="nofollow noopener noreferrer" target="_blank">cure fully for 10 days</a> before sealing the tile itself.</p>
+<h3>Kitchens and backsplashes</h3>
+<p>A backsplash sees splatter, not standing water, so a well-sealed, high-performance cement grout does the job and costs less. Epoxy earns its place on a kitchen floor with heavy traffic, or when the family cooks a lot and wants joints that wipe clean without scrubbing. White or pale grout is the hardest to keep clean, and epoxy is the way to keep a pale joint pale.</p>
+<h3>Restaurants, pubs and commercial kitchens</h3>
+<p>This is where cement grout loses outright. <a href="https://www.custombuildingproducts.com/media/736033/WhitePaper_EpoxyGrout_WP102.pdf" rel="nofollow noopener noreferrer" target="_blank">Custom Building Products notes</a> that cement grout can break down when exposed to acids in foods and cleaning products, and it calls epoxy the fit for commercial kitchens, breweries and similar installations. A Canadian tile specification from <a href="https://www.tecspecialty.com/hbfuller-media/8349/tec-2023-tile-setting-and-surface-preparation-div-09-canadian-format.pdf" rel="nofollow noopener noreferrer" target="_blank">TEC Specialty</a> says a 100% solids epoxy grout suits commercial kitchens where enzymatic cleaners would destroy cement grout, and advises checking for an industrial-grade epoxy in fat-fryer areas. Mapei Canada adds that its industrial-grade epoxy tolerates very high temperatures, so steam cleaning is possible.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1798347750571_Grout-joints-and-drain-in-a-restaurant-kitchen.jpeg" alt="Grout joints and drain in a restaurant kitchen" /></p>
+<p>A health inspector will look at floors and walls first, and grout lines that trap grease are what fail. For the whole-floor picture, including drains, slip resistance and coving, read our guide to <a href="https://stateracontracting.com/blog/commercial-kitchen-flooring-options" target="_blank" rel="noopener">commercial kitchen flooring options for Calgary restaurants</a>.</p>
+<h3>Dry living areas and basements</h3>
+<p>Hallways, bedrooms and dry basement floors are fine with cement grout. Choose a polymer-modified or high-performance cement grout and seal it. You’ll lose very little and save on both material and labour.</p>
+<h2>Installation, curing and repair</h2>
+<p>Epoxy is demanding to install. It sets on a chemical clock rather than by drying. Working time is often well under an hour in warm rooms, according to the <a href="https://flooringinstitute.org/guides/grout-and-sealing-basics.html" rel="nofollow noopener noreferrer" target="_blank">Flooring Institute</a>, and a cold or hot room changes it again. The installer has to mix small batches, pack the joints and clean haze off the tile before it hardens. Miss that window and the film on the tile surface can be very difficult to remove. This is why Mapei Canada calls it challenging for DIY, and it’s why we’d treat it as a trade job.</p>
+<p>Curing times vary by product, so follow the data sheet. As examples, LATICRETE says its SPECTRALOCK PRO Premium makes a shower usable in <a href="https://www.laticrete.com/support-and-training/downloads-and-faq/faqs/planning-a-job/epoxy-grouts" rel="nofollow noopener noreferrer" target="_blank">48 to 72 hours at 70°F</a>, while full stain resistance takes seven days. Cement grout is usually ready for traffic much sooner. If you’re living in a house with one bathroom, build that into the schedule.</p>
+<p>Repair is the part people overlook. Cement grout can be ground out in sections and replaced with ordinary tools. Epoxy is, in practice, <a href="https://groutatlas.com/compare/epoxy-vs-cement-grout/" rel="nofollow noopener noreferrer" target="_blank">very hard to remove</a>, so a chipped tile or a colour you regret means real work. Pick the colour with a full sample board in your own bathroom light before the day grouting starts. Some epoxy colours are also <a href="https://www.custombuildingproducts.com/media/61571170/WP148_Grout_Choices_10-20.pdf" rel="nofollow noopener noreferrer" target="_blank">not UV stable</a>, which matters beside a big south-facing window or a sunroom.</p>
+<h2>When the grout keeps cracking</h2>
+<p>If the same joint cracks in cement grout every couple of years, the grout probably isn’t the problem. Common causes are a missing movement joint where the floor meets a wall, or a subfloor that flexes. Swapping in stronger epoxy can <a href="https://groutatlas.com/compare/epoxy-vs-cement-grout/" rel="nofollow noopener noreferrer" target="_blank">move the crack into the tile</a> instead of fixing it. Calgary’s dry winter air and sudden chinook temperature swings put extra stress on rigid materials, so soft joints at corners and changes of plane are worth getting right. Look at the floor structure first, then choose the grout.</p>
+<h2>A note on epoxy floors, polished concrete and sealed concrete</h2>
+<p>People searching this topic often mean floors, not grout: an epoxy coating, polished concrete or sealed concrete in a garage, basement or shop. It’s a different decision, because polished concrete is the slab itself, ground and finished, while epoxy is a coating on top of it. The Concrete Floor Contractors Association of Canada’s <a href="https://www.concretefloors.ca/wp-content/uploads/2016/10/sg2016.pdf" rel="nofollow noopener noreferrer" target="_blank">Specifier’s Guide</a> says epoxy coatings shouldn’t be used where temperatures go above 50°C, and that epoxy and urethane finishes both need the concrete mechanically abraded so they bond. It also says acid etching for prep is discouraged, and that sealer life depends on coating thickness, with acrylic sealers needing more upkeep than urethane or epoxy. In short, a coating is only as good as the slab prep underneath it. For a restaurant or bar, the whole floor system, not just the surface, is what we scope with you.</p>
+<h2>Our view on grout</h2>
+<blockquote>
+<p>Most grout problems we hear about start with a decision made in the last week of a project, when someone picks the cheapest option to save a small amount. Grout is a tiny share of the budget and the first thing you see fail.</p>
+<p>Our rule of thumb is simple. Anything that gets wet daily, or gets cleaned with strong products, gets epoxy. Dry walls and low-traffic floors can have good cement grout, sealed properly. The more important choice is the waterproofing behind the tile and the slope under it, because grout never does that job.</p>
+<p>We’re a family-owned team, licensed and insured, and we manage each project directly, with design included in our builds and permits handled for you. Grout and tile choices belong in that design conversation, before the schedule is set, so curing time and colour are decided calmly rather than on the day.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Planning grout into your renovation</h2>
+<p>If you’re renovating a bathroom, we can settle the tile, grout and waterproofing together as part of a fixed-price project. See our <a href="https://stateracontracting.com/services/bathroom-renovation-calgary" target="_blank" rel="noopener">bathroom renovation service</a> for how that works. For a restaurant, pub or bar, our <a href="https://stateracontracting.com/services/commercial-renovation-calgary" target="_blank" rel="noopener">commercial renovation service</a> covers the kitchen and dining floors in one scope.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<p>To talk through a project in Calgary, Airdrie, Cochrane or Okotoks, <a href="https://stateracontracting.com" target="_blank" rel="noopener">contact Statera Contracting</a>.</p>
+<h2>FAQ</h2>
+<h3>Is epoxy grout worth it in a shower?</h3>
+<p>Yes, in most showers. The joints stay wet, and epoxy is non-porous and resists water, stains and soap film, so it avoids the resealing cement needs. The extra cost is a small part of a tiled shower. Remember that it doesn’t waterproof anything, so the membrane behind the tile still matters.</p>
+<h3>Does epoxy grout need sealing?</h3>
+<p>No. Cured epoxy is non-porous, and manufacturers such as LATICRETE say their epoxy never needs sealing. Cement grout does need sealing, and sealers typically need reapplying every two to three years depending on the product and how you clean.</p>
+<h3>Can I put epoxy grout over existing cement grout?</h3>
+<p>The old joints have to be raked out first, since epoxy needs clean, open joints to bond. How deep and how clean depends on the product, so the data sheet governs. It’s a job where a tile setter’s experience shows.</p>
+<h3>Which is better for a restaurant kitchen floor?</h3>
+<p>Epoxy, and for fryer areas an industrial-grade epoxy. Cement grout breaks down under acidic foods and enzymatic cleaners, while epoxy is built for those cleaners and, in industrial grades, for steam cleaning.</p>
+<h3>Is polished concrete better than an epoxy floor?</h3>
+<p>They suit different jobs. Polished concrete is the slab ground and sealed, while epoxy is a coating that handles chemicals and vehicle traffic and comes in many colours. Slab preparation decides how long either lasts, so have the floor assessed before choosing.</p>
+<p><strong>Talk Through Your Grout Choices.</strong> Reach out to discuss how grout fits into a bathroom, kitchen or other renovation project with Statera Contracting. WhatsApp <a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a>, call <a href="tel:+14035128755">+1-403-512-8755</a> or email <a href="mailto:statera.contracting@gmail.com">statera.contracting@gmail.com</a>.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.mapei.com/ca/en-ca/training-and-technical-service/tech-talk-blog/detail/mapei-blog/2024/10/10/choosing-the-right-grout-cement-vs-epoxy" rel="nofollow noopener noreferrer" target="_blank">Choosing the Right Grout: Cement vs. Epoxy (Mapei Canada)</a></li>
+<li><a href="https://www.custombuildingproducts.com/media/61571170/WP148_Grout_Choices_10-20.pdf" rel="nofollow noopener noreferrer" target="_blank">Grout Choices for Designers (Custom Building Products, 2020)</a></li>
+<li><a href="https://www.custombuildingproducts.com/wp-content/uploads/Grout_Article_-AG624_6-24.pdf" rel="nofollow noopener noreferrer" target="_blank">Grout Choices for Designers (Custom Building Products, 2024)</a></li>
+<li><a href="https://www.custombuildingproducts.com/media/736033/WhitePaper_EpoxyGrout_WP102.pdf" rel="nofollow noopener noreferrer" target="_blank">Epoxy Grout white paper (Custom Building Products)</a></li>
+<li><a href="https://tcnatile.com/resource-center/faq/epoxy-mortar/" rel="nofollow noopener noreferrer" target="_blank">Epoxy Mortar (Tile Council of North America)</a></li>
+<li><a href="https://www.laticrete.com/blog/2025/june/everything-you-need-to-know-about-epoxy-grout" rel="nofollow noopener noreferrer" target="_blank">Epoxy Grout: Everything You Need to Know (LATICRETE)</a></li>
+<li><a href="https://www.laticrete.com/support-and-training/downloads-and-faq/faqs/planning-a-job/epoxy-grouts" rel="nofollow noopener noreferrer" target="_blank">Epoxy Grouts FAQ (LATICRETE)</a></li>
+<li><a href="https://www.tecspecialty.com/hbfuller-media/8349/tec-2023-tile-setting-and-surface-preparation-div-09-canadian-format.pdf" rel="nofollow noopener noreferrer" target="_blank">Suggested Specification for Ceramic Tiling (TEC Specialty, 2023)</a></li>
+<li><a href="https://flooringinstitute.org/guides/grout-and-sealing-basics.html" rel="nofollow noopener noreferrer" target="_blank">Grout and Sealing Basics (Flooring Institute)</a></li>
+<li><a href="https://groutatlas.com/compare/epoxy-vs-cement-grout/" rel="nofollow noopener noreferrer" target="_blank">Epoxy vs Cement Grout (Grout Atlas)</a></li>
+<li><a href="https://www.concretefloors.ca/wp-content/uploads/2016/10/sg2016.pdf" rel="nofollow noopener noreferrer" target="_blank">Specifier’s Guide to Interior Concrete Floors (Concrete Floor Contractors Association of Canada)</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/quartz-vs-marble" target="_blank" rel="noopener">Quartz vs Marble Countertops: Which Suits Your Calgary Home</a></li>
+<li><a href="https://stateracontracting.com/blog/hardwood-vs-engineered-flooring" target="_blank" rel="noopener">Hardwood vs Engineered Flooring: Which Should You Choose?</a></li>
+<li><a href="https://stateracontracting.com/blog/home-gym-flooring" target="_blank" rel="noopener">Home Gym Flooring: What to Choose for a Calgary Basement</a></li>
+<li><a href="https://stateracontracting.com/blog/acrylic-vs-cast-iron" target="_blank" rel="noopener">Acrylic vs Cast Iron Tubs: Which Suits Your Calgary Bathroom?</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 
