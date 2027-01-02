@@ -30010,6 +30010,172 @@ Statera ContractingTalk Through Your Basement PlansContact Statera Contracting t
       },
     ],
   },
+  {
+    slug: "bathroom-layout-ideas",
+    title: "Bathroom Layout Ideas for Calgary Homes: Sizes and Plans",
+    excerpt: "The layouts that work best in Calgary homes keep the toilet, vanity and tub or shower on as few walls as possible. Here are the floor plans, clearances, shower sizes and permit rules to plan around.",
+    date: "2027-01-02",
+    author: "Industry News",
+    coverImage: "https://media.ai-fast-cdn.com/blog-images/organization-42752/1798471861923_Compact-Calgary-bathroom-with-tub-toilet-and-vanity.jpeg",
+    coverAlt: "Bathroom Layout Ideas for Calgary Homes: Sizes and Plans",
+    category: "Industry News",
+    readingTime: "13 min read",
+    metaTitle: "Bathroom Layout Ideas for Calgary Homes: Sizes and Plans",
+    metaDescription: "Bathroom layout ideas for Calgary homes: floor plans for small, full and basement bathrooms, walk-in shower sizes, clearances and the permit rules that apply.",
+    content: [
+      {
+        type: "html",
+        html: `<p>The layouts that work best in Calgary homes keep the toilet, vanity and tub or shower on as few walls as possible. They give every fixture the clearance the code requires, and they respect where the drains already run. Most of the cost and most of the permit trouble in a bathroom renovation come from moving plumbing, so the layout decides the budget. If you’d like us to draw it with you and handle the permits, our <a href="https://stateracontracting.com/services/bathroom-renovation-calgary" target="_blank" rel="noopener">bathroom renovation service</a> covers design and build together.</p>
+<p><strong>Plan a Bathroom That Works.</strong> Statera Contracting handles bathroom renovations in Calgary, bringing design and build together for a layout shaped around your home. <a href="https://stateracontracting.com/services/bathroom-renovation-calgary">Bathroom Renovation</a></p>
+<h2>TL;DR</h2>
+<ul>
+<li>A one-wall plumbing layout (shower or tub, then toilet, then vanity) suits most small and standard bathrooms and is usually the least expensive to build.</li>
+<li>Code sets minimums, such as <a href="https://kb.nkba.org/uploads/2022/05/Bath-Planning-Guidelines.pdf" rel="nofollow noopener noreferrer" target="_blank">21 in of clear floor in front of a toilet, sink or tub and 24 in in front of a shower</a>. Design guidelines recommend 30 in, and the extra room is what makes a bathroom comfortable.</li>
+<li>A walk-in shower that is comfortable to use starts at 36 × 36 in. A barrier-free shower in Alberta is at least 1,500 mm × 900 mm.</li>
+<li>Moving or adding plumbing in Calgary needs a separate plumbing permit with rough and final inspections. Basement bathrooms also need backflow protection.</li>
+</ul>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#start-from-where-the-plumbing-is">Start from where the plumbing is</a></li>
+<li><a href="#standard-layouts-that-work">Standard layouts that work</a></li>
+<li><a href="#clearances-that-decide-whether-a-plan-works">Clearances that decide whether a plan works</a></li>
+<li><a href="#walk-in-shower-size-and-layout">Walk-in shower size and layout</a></li>
+<li><a href="#small-bathroom-layouts-that-gain-space">Small bathroom layouts that gain space</a></li>
+<li><a href="#basement-bathroom-layouts">Basement bathroom layouts</a></li>
+<li><a href="#permits-for-a-new-layout">Permits for a new layout</a></li>
+<li><a href="#our-perspective">Our perspective</a></li>
+<li><a href="#have-us-plan-your-bathroom-layout">Have us plan your bathroom layout</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+<h2>Start from where the plumbing is</h2>
+<p>Before you pick a floor plan, find the stack. The toilet drain is the largest in the house: the City of Calgary’s homeowner plumbing guide lists <a href="https://www-prd.calgary.ca/content/dam/www/pda/pd/documents/brochures/homeowner-plumbing-guide.pdf" rel="nofollow noopener noreferrer" target="_blank">3 in for a toilet, 1½ in for a tub or shower and 1¼ in for a sink</a>, and those pipes have to slope. Horizontal drains up to 3 in need a fall of at least ¼ in per foot, so a toilet moved a long way across a floor needs room below it for that slope.</p>
+<p>That is why the common advice holds. Put the fixtures on one wall, with the shower or tub at one end, the toilet next and the vanity last, and you share one vent and one supply run. A bathroom redesigned around the existing toilet position usually costs far less than one that relocates it. If you want the toilet in a different place, plan for opening the floor or the wall below, and plan for the permit.</p>
+<p>A sink or vanity is the easiest fixture to move. A shower is next, because its drain is smaller. The toilet is the one to leave alone unless the layout gains something real from moving it.</p>
+<h2>Standard layouts that work</h2>
+<p>These plans cover most Calgary bathrooms, from 1970s bungalows to new builds in Airdrie, Cochrane and Okotoks. The dimensions are room sizes; subtract wall thickness when you draw.</p>
+<h3>Half bath or powder room (about 3 × 6 ft to 4 × 5 ft)</h3>
+<p>A toilet and a small vanity. The toilet needs its centreline <a href="https://www.lilyanncabinets.com/cabinet-articles/small-bathroom-layouts-by-size/" rel="nofollow noopener noreferrer" target="_blank">at least 15 in from the side wall</a>, which is the dimension that most often rules out a narrow room. A 24 in vanity fits where a 30 in one does not. If the door swings into a closet-sized room, hang it to swing out, or use a pocket door, provided the wall it slides into has no pipes in it.</p>
+<h3>Full bath with a tub, 5 × 8 ft</h3>
+<p>This is the standard builder bathroom: a 60 in tub or tub-shower across the short wall, with the toilet and vanity along the long wall. On the 8 ft wall, about 30 in goes to the width of the tub, and the toilet and vanity share what’s left. It works because everything sits on one plumbing wall and the door opens onto the clear floor. If the toilet and vanity face each other across the 60 in width, you leave far less than the code’s 21 in in front of each, so don’t draw it that way.</p>
+<p>The usual upgrade is to swap the tub for a walk-in shower of the same footprint. You lose the bath, and you gain a shower you can step into without lifting your leg over the tub rim.</p>
+<h3>Three-quarter bath, 6 × 6 ft or 5 × 8 ft</h3>
+<p>No tub, so a corner shower of 36 in, a toilet and a 24 to 30 in vanity. This suits ensuites, basements and secondary bathrooms. A 36 in corner unit with a glass door that swings out or slides gives the most usable floor.</p>
+<h3>Larger full bath with a walk-in shower, 5 × 10 ft or bigger</h3>
+<p>A 60 in walk-in shower along one end, then the toilet and a 36 to 48 in vanity on the long wall. A freestanding tub fits when the room reaches roughly 7 × 8 ft or more, and only if you accept it takes the place of the shower or a second vanity. A 7 × 8 ft room, for instance, can take a 48 in double vanity and a 36 in shower on the back wall.</p>
+<h3>Ensuite with a separate toilet compartment</h3>
+<p>A compartment of 30 × 60 in is the typical minimum for a closed toilet room. It gives privacy when two people share the room, and it keeps the toilet away from the shower spray. Only do it if the bathroom is wide enough that the vanity and shower keep their clearances after the partition goes in.</p>
+<h2>Clearances that decide whether a plan works</h2>
+<p>The building code sets minimums, and the National Kitchen &amp; Bath Association (NKBA), the design body whose planning guidelines most designers use, recommends more. Both appear in the <a href="https://kb.nkba.org/uploads/2022/05/Bath-Planning-Guidelines.pdf" rel="nofollow noopener noreferrer" target="_blank">NKBA Bathroom Planning Guidelines</a>:</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Code minimum</th>
+<th>NKBA recommendation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Clear floor in front of toilet, sink or tub</td>
+<td>21 in (533 mm)</td>
+<td>30 in (762 mm)</td>
+</tr>
+<tr>
+<td>Clear floor in front of shower entry</td>
+<td>24 in (610 mm)</td>
+<td>30 in (762 mm)</td>
+</tr>
+<tr>
+<td>Shower interior</td>
+<td>30 × 30 in</td>
+<td>36 × 36 in</td>
+</tr>
+<tr>
+<td>Clear shower opening</td>
+<td>n/a</td>
+<td>22 in (559 mm)</td>
+</tr>
+</tbody>
+</table>
+<p>The NKBA publishes these figures for the United States, and they are good design practice rather than Alberta law. Your plans are reviewed against the National Building Code 2023 Alberta Edition, which <a href="https://open.alberta.ca/dataset/01db3b9a-680d-4559-a8f2-6c5cd7c2f213/resource/02a4cf89-5989-4e63-a2b9-b55c255823d9/download/ma-23-bce-001-errata.pdf" rel="nofollow noopener noreferrer" target="_blank">came into force on May 1, 2024</a>. We draw to the comfortable number where the room allows, and to the code number only where it doesn’t.</p>
+<p>The City of Calgary also says that <a href="https://www.calgary.ca/development/home-building/basements.html" rel="nofollow noopener noreferrer" target="_blank">washroom doorways should be at least 30 in wide</a> where a room has a tub, shower or toilet. A 28 in door left over from an old house can fail that on its own.</p>
+<p>A quick check on paper: a toilet and a 30 in vanity on the same wall need 15 in from the side wall to the toilet centre, 15 in from the toilet centre to the vanity, plus the vanity width. That adds up to 60 in, and anything shorter means a smaller vanity or a different wall.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1798471895663_Clearances-that-decide-whether-a-plan-works.jpeg" alt="Clearances that decide whether a plan works" /></p>
+<h2>Walk-in shower size and layout</h2>
+<p>The smallest shower the code allows is 30 × 30 in. Nobody enjoys that. At 36 × 36 in you can turn around and wash without touching the walls, and that’s the size we’d call the practical minimum for a shower you’ll use every day. A 48 × 36 in or 60 × 36 in walk-in gives room for a bench and a fixed glass panel in place of a door.</p>
+<p>A walk-in shower lays out best in one of three ways:</p>
+<ul>
+<li><strong>Along the end wall of a 5 ft room.</strong> A 60 × 32 in or 60 × 36 in base replaces the tub, the valve sits on the plumbing wall, and a single glass panel keeps the room open.</li>
+<li><strong>In a corner,</strong> 36 × 36 in, with a swing-out or sliding door. This saves the most floor in a small room.</li>
+<li><strong>Doorless, with a long entry.</strong> A shower 60 in or longer lets the entrance stay open without splashing the floor, but the entry should be away from the door and the vanity.</li>
+</ul>
+<h3>If you want it accessible or barrier-free</h3>
+<p>Alberta publishes dimensions for accessible showers in its <a href="https://www.calgary.ca/content/dam/www/pda/pd/documents/licence/ma-accessibility-design-guide-2024.pdf" rel="nofollow noopener noreferrer" target="_blank">Accessibility Design Guide 2024</a>: at least 1,500 mm wide by 900 mm deep, with 900 mm of clear floor at the entrance, a threshold no more than 13 mm high, two grab bars, a seat at least 450 mm wide, and a hand-held shower head on a hose of at least 1,800 mm. The same guide says the best practice is a curbless or zero-threshold shower. <a href="https://www.csagroup.org/wp-content/uploads/2430606.pdf" rel="nofollow noopener noreferrer" target="_blank">CSA B652:23</a> uses the same 900 × 1,500 mm interior and adds a floor sloping 1 to 2% toward the drain.</p>
+<p>If someone will use a wheelchair in the bathroom, CMHC’s <a href="https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/renovating-for-accessibility/bathrooms-en.pdf" rel="nofollow noopener noreferrer" target="_blank">Renovating for Accessibility: Bathrooms</a> recommends a 1,525 × 1,525 mm turning space, a wheel-in shower at least that size, and controls no higher than 1,220 mm. Even a 25 mm curb means most wheelchair users would need to transfer out of the chair. Many people who aren’t planning for a wheelchair still choose a curbless shower, because it’s easier on the knees and on ageing in place. Our guides to <a href="https://stateracontracting.com/blog/barrier-free-requirements-alberta" target="_blank" rel="noopener">barrier-free requirements in Alberta</a>, the <a href="https://stateracontracting.com/blog/universal-design-bathroom" target="_blank" rel="noopener">universal design bathroom</a> and the <a href="https://stateracontracting.com/blog/curbless-shower-pros-cons" target="_blank" rel="noopener">1/4 in slope that a curbless shower needs</a> go into the details.</p>
+<h2>Small bathroom layouts that gain space</h2>
+<p>In a small room, a few decisions return more than any finish:</p>
+<ol>
+<li>Swap the tub for a 36 in shower, or for a tub-length shower with a fixed glass panel. This frees the most usable floor.</li>
+<li>Change a swinging door to a pocket door or a door that opens outward, as long as the door doesn’t open into the path of the person on the toilet.</li>
+<li>Choose a vanity that’s shallower or narrower, or a wall-mounted one. Floating vanities show the floor and make the room read larger.</li>
+<li>Run storage up the wall: a recessed niche between studs, a mirrored cabinet, shelves above the toilet.</li>
+<li>Keep the plumbing on one wall unless there’s a clear gain.</li>
+</ol>
+<p>One trap is moving the door to “improve the flow” and then finding the swing now hits the toilet. Draw the door arc on the plan, to scale, before anything gets ordered.</p>
+<h2>Basement bathroom layouts</h2>
+<p>Basement bathrooms follow the same plans with extra rules underground. Use whatever rough-in is already in the slab: many newer Calgary-area homes have a capped toilet flange, a sink stub, and sometimes a shower drain, and a layout built around them avoids cutting the concrete. Without a rough-in, the choices are to cut the slab and run gravity drainage, or to use a pumped system. Either is a bigger job, and it makes the layout choice more important.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-42752/1798471860891_Capped-plumbing-rough-ins-in-a-Calgary-basement-slab.jpeg" alt="Capped plumbing rough-ins in a Calgary basement slab" /></p>
+<p>The City of Calgary notes that <a href="https://www-prd.calgary.ca/content/dam/www/pda/pd/documents/brochures/homeowner-plumbing-guide.pdf" rel="nofollow noopener noreferrer" target="_blank">all fixtures below grade must be protected from backflow</a> and that drain piping must be protected from freezing. A backwater valve is how that’s done, and the City says <a href="https://www.calgary.ca/property-owners/home-maintenance.html" rel="nofollow noopener noreferrer" target="_blank">full-port valves need annual servicing while branch valves don’t</a>. Ceiling height matters too. Winnipeg’s basement guide asks for <a href="https://www.winnipeg.ca/media/6349" rel="nofollow noopener noreferrer" target="_blank">2.1 m of ceiling over at least 2.2 m² of a basement bathroom</a>, and Calgary plans are checked against the Alberta code, so confirm the figure for your project, but the point stands: the shower is where you need the height, and a dropped duct above it can ruin an otherwise good plan.</p>
+<p>A basement bathroom with a kitchen also changes the category: the City says a <a href="https://www.calgary.ca/development/home-building/basements.html" rel="nofollow noopener noreferrer" target="_blank">basement kitchen plus a bathroom requires a secondary suite application</a>. If you’re finishing a lower level, our <a href="https://stateracontracting.com/services/basement-living-spaces-calgary" target="_blank" rel="noopener">basement and living spaces service</a> covers the bathroom as part of the whole plan.</p>
+<h2>Permits for a new layout</h2>
+<p>The City of Calgary says a <a href="https://www.calgary.ca/development/home-building/basements.html" rel="nofollow noopener noreferrer" target="_blank">separate plumbing permit is needed for all new plumbing and for extending or altering existing plumbing</a>. Replacing a faucet or a fixture in the same spot, or clearing a drain, doesn’t need one. So the moment your layout moves a toilet, adds a shower, or puts a sink on a new wall, a permit is part of the plan. The homeowner plumbing guide describes <a href="https://www-prd.calgary.ca/content/dam/www/pda/pd/documents/brochures/homeowner-plumbing-guide.pdf" rel="nofollow noopener noreferrer" target="_blank">two inspections, rough and final</a>, by a City safety codes officer.</p>
+<p>The usual rework happens when the drawing is rejected, or the walls are closed before the rough-in inspection. Our articles on <a href="https://stateracontracting.com/blog/bathroom-permit-calgary" target="_blank" rel="noopener">getting bathroom permits approved the first time</a> and <a href="https://stateracontracting.com/blog/renovation-permits-calgary" target="_blank" rel="noopener">checking Calgary renovation permits before demolition</a> walk through that sequence.</p>
+<h2>Our perspective</h2>
+<blockquote>
+<p>Most bathroom layouts we draw with homeowners start the same way: a photo from a magazine and a room that’s two feet narrower than the photo. The fix is rarely a different style. It’s moving one fixture, losing the tub, or changing which way the door swings.</p>
+<p>We treat the plumbing wall as the first line on the drawing, and we check clearances before anyone falls in love with a design. Design is included when you build with us, so the layout, the permit drawings and the construction come from one team instead of three. We’re a family-owned, licensed and insured company, and we manage each project directly with daily communication, so you hear about a layout problem while it’s still a line on paper.</p>
+<p>If your plan moves plumbing, we handle the permit management too, and we build to the code requirements for Calgary and the surrounding area.</p>
+<p><em>Patrick</em></p>
+</blockquote>
+<h2>Have us plan your bathroom layout</h2>
+<p>We renovate bathrooms in Calgary, Okotoks, Cochrane and Airdrie. We start with your room’s real dimensions and where the plumbing is, and then we draw the layout, handle the permit and build it, with design included in the build.</p>
+<p><a href="https://stateracontracting.com/contact" target="_blank" rel="noopener"><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-42752/1783356093621_stateracontracting.jpg" alt="Statera Contracting" /></a></p>
+<p>To talk through your room, see our <a href="https://stateracontracting.com/services/bathroom-renovation-calgary" target="_blank" rel="noopener">bathroom renovation page</a> and book a consultation. For more finish and style ideas, our <a href="https://stateracontracting.com/blog/bathroom-remodel-ideas-your-2026-alberta-guide" target="_blank" rel="noopener">2026 Alberta bathroom remodel guide</a> is a good next read.</p>
+<h2>FAQ</h2>
+<h3>What is the best layout for a small bathroom?</h3>
+<p>Put the shower or tub at one end, the toilet beside it and the vanity last, all on one wall. That keeps plumbing simple and leaves one open stretch of floor. Replace a tub with a 36 × 36 in corner shower if you need more room, and use an outward-swinging or pocket door.</p>
+<h3>How big should a walk-in shower be?</h3>
+<p>The code minimum interior is <a href="https://kb.nkba.org/uploads/2022/05/Bath-Planning-Guidelines.pdf" rel="nofollow noopener noreferrer" target="_blank">30 × 30 in</a>, but 36 × 36 in is the recommended size, and 60 × 36 in is comfortable with a bench or glass panel. A barrier-free shower in Alberta is at least 1,500 × 900 mm.</p>
+<h3>Do I need a permit to change a bathroom layout in Calgary?</h3>
+<p>Yes, if you add or move plumbing. Calgary requires a separate plumbing permit for new or altered plumbing, and we handle permit management for our projects. Replacing a fixture in the same location doesn’t need one.</p>
+<h3>Can I put a bathroom in my basement without a rough-in?</h3>
+<p>Yes. The slab can be cut for gravity drainage, or a pumped system can lift the waste to the sewer line. Both need a plumbing permit and backflow protection for fixtures below grade, so the layout should be settled before the concrete is touched.</p>
+<p><strong>Talk Through Your Bathroom Plans.</strong> Share your bathroom layout questions with Statera Contracting and discuss renovation design and build for your Calgary home. WhatsApp <a href="https://wa.me/14035128755" rel="nofollow noopener noreferrer" target="_blank">+1-403-512-8755</a>, call <a href="tel:+14035128755">+1-403-512-8755</a> or email <a href="mailto:statera.contracting@gmail.com">statera.contracting@gmail.com</a>.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://kb.nkba.org/uploads/2022/05/Bath-Planning-Guidelines.pdf" rel="nofollow noopener noreferrer" target="_blank">Bathroom Planning Guidelines (NKBA, 2022)</a></li>
+<li><a href="https://www-prd.calgary.ca/content/dam/www/pda/pd/documents/brochures/homeowner-plumbing-guide.pdf" rel="nofollow noopener noreferrer" target="_blank">Revised Homeowner plumbing guide (City of Calgary)</a></li>
+<li><a href="https://www.calgary.ca/development/home-building/basements.html" rel="nofollow noopener noreferrer" target="_blank">Home renovations and basements (City of Calgary)</a></li>
+<li><a href="https://www.calgary.ca/property-owners/home-maintenance.html" rel="nofollow noopener noreferrer" target="_blank">Home maintenance: electrical, plumbing and gas systems (City of Calgary)</a></li>
+<li><a href="https://www.calgary.ca/content/dam/www/pda/pd/documents/licence/ma-accessibility-design-guide-2024.pdf" rel="nofollow noopener noreferrer" target="_blank">Accessibility Design Guide 2024</a></li>
+<li><a href="https://www.csagroup.org/wp-content/uploads/2430606.pdf" rel="nofollow noopener noreferrer" target="_blank">CSA/ASC B652:23, Accessible dwellings</a></li>
+<li><a href="https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/renovating-for-accessibility/bathrooms-en.pdf" rel="nofollow noopener noreferrer" target="_blank">Renovating for Accessibility: Bathrooms (CMHC)</a></li>
+<li><a href="https://open.alberta.ca/dataset/01db3b9a-680d-4559-a8f2-6c5cd7c2f213/resource/02a4cf89-5989-4e63-a2b9-b55c255823d9/download/ma-23-bce-001-errata.pdf" rel="nofollow noopener noreferrer" target="_blank">23-BCE-001 Errata (Government of Alberta)</a></li>
+<li><a href="https://www.winnipeg.ca/media/6349" rel="nofollow noopener noreferrer" target="_blank">Basement/Lower Level Development (City of Winnipeg)</a></li>
+<li><a href="https://www.lilyanncabinets.com/cabinet-articles/small-bathroom-layouts-by-size/" rel="nofollow noopener noreferrer" target="_blank">Small Bathroom Layouts by Size</a></li>
+</ul>
+<h2>Recommended</h2>
+<ul>
+<li><a href="https://stateracontracting.com/blog/universal-design-bathroom" target="_blank" rel="noopener">Universal Design Bathroom: Layout, Dimensions and Calgary Rules</a></li>
+<li><a href="https://stateracontracting.com/blog/bathroom-remodel-ideas-your-2026-alberta-guide" target="_blank" rel="noopener">Bathroom remodel ideas: your 2026 Alberta guide</a></li>
+<li><a href="https://stateracontracting.com/blog/cost-to-renovate-a-small-bathroom" target="_blank" rel="noopener">Cost to renovate a small bathroom in Calgary: 2026 guide</a></li>
+<li><a href="https://stateracontracting.com/blog/wet-room-bathroom" target="_blank" rel="noopener">Wet Room Bathrooms: Design, Waterproofing and Cost in Calgary</a></li>
+</ul>
+`,
+      },
+    ],
+  },
 ];
 
 

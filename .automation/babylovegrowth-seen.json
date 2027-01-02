@@ -612,8 +612,8 @@
     "publishedAt": "2027-01-01"
   },
   "1533261": {
-    "status": "queued",
-    "reason": "calendar date not yet reached; webhook arrival, created_at 2026-12-30 + 3 days = 2027-01-02, estimated, not screenshot-confirmed"
+    "status": "published",
+    "publishedAt": "2027-01-02"
   },
   "1536376": {
     "status": "queued",
